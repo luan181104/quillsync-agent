@@ -759,22 +759,6 @@
     "source_url": "https://support.optisigns.com/hc/en-us/articles/6086986017299-How-to-use-OptiSigns-Screen-Capture-app",
     "updated_at": "2026-11-25T18:04:54Z"
   },
-  "6091289267475": {
-    "hash": "9cdd5056f24022832f933e38f6a4917c14f4b5a2e88b39df454815894afed462",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/6091289267475howtousethemat-tcfmvt3428xy",
-    "path": "articles/How-to-Use-the-Matterport-App.md",
-    "slug": "How-to-Use-the-Matterport-App",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/6091289267475-How-to-Use-the-Matterport-App",
-    "updated_at": "2026-11-25T18:04:50Z"
-  },
-  "6757989639827": {
-    "hash": "3715653e2be919e1a51873732b7c4eb3d55b6cba83d8a1e67b82ceebef02b3f0",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/6757989639827howtousethewea-k8otbv2am6lj",
-    "path": "articles/How-to-Use-the-Weather-Alert-App.md",
-    "slug": "How-to-Use-the-Weather-Alert-App",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/6757989639827-How-to-Use-the-Weather-Alert-App",
-    "updated_at": "2026-11-25T18:04:42Z"
-  },
   "56493703696659": {
     "hash": "57552b0c97365c1dbf53e25be732a64d7a5c712565335c768f57b89d117d4891",
     "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/56493703696659howtodisplayd-orfn5lndyk1f",
@@ -784,12 +768,12 @@
     "updated_at": "2026-12-01T04:08:56Z"
   },
   "58092679349907": {
-    "hash": "f3bff029178019ada650a13693d56e09bb48b0a9c070ccc71b6357106bd837c7",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/58092679349907howtousethe25-uz6lrgrhnru7",
+    "hash": "20e10c4f76607e5c3913c5f05371c6065360734f86fc9a9db8e1a9cf76f0ee39",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/58092679349907howtousethe25-5j02gqb4twq4",
     "path": "articles/How-to-Use-the-25Live-App.md",
     "slug": "How-to-Use-the-25Live-App",
     "source_url": "https://support.optisigns.com/hc/en-us/articles/58092679349907-How-to-Use-the-25Live-App",
-    "updated_at": "2026-11-30T20:36:41Z"
+    "updated_at": "2026-12-02T22:54:40Z"
   },
   "57946980891027": {
     "hash": "ab20af7e1fe590b036d70f91be1adb9b84428cfb90df7cbb20bd00e19380e574",
@@ -798,5 +782,21 @@
     "slug": "OptiSigns-Meeting-Viewer-for-Zoom",
     "source_url": "https://support.optisigns.com/hc/en-us/articles/57946980891027-OptiSigns-Meeting-Viewer-for-Zoom",
     "updated_at": "2026-11-30T17:51:01Z"
+  },
+  "360042736794": {
+    "hash": "a927a6e0bff8b8e61eb889261e519efb86f2b9f1360479b16f34c3e1477b872b",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360042736794howtosetanasset-n4tp2nawy5ca",
+    "path": "articles/How-to-Set-an-Asset-to-Go-Live-or-Expire-at-a-Specific-Time.md",
+    "slug": "How-to-Set-an-Asset-to-Go-Live-or-Expire-at-a-Specific-Time",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/360042736794-How-to-Set-an-Asset-to-Go-Live-or-Expire-at-a-Specific-Time",
+    "updated_at": "2026-12-02T23:02:29Z"
+  },
+  "35626165056787": {
+    "hash": "7f07df0d6918fa5b656739b37600dcebd90c8796a8e70da7571dfe105417132a",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/35626165056787howtocontacto-b1zt2byozxai",
+    "path": "articles/How-to-Contact-OptiSigns-Support.md",
+    "slug": "How-to-Contact-OptiSigns-Support",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/35626165056787-How-to-Contact-OptiSigns-Support",
+    "updated_at": "2026-12-02T20:43:43Z"
   }
 }

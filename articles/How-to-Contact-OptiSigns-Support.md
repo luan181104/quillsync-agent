@@ -2,7 +2,7 @@
 title: "How to Contact OptiSigns Support"
 article_id: 35626165056787
 source_url: https://support.optisigns.com/hc/en-us/articles/35626165056787-How-to-Contact-OptiSigns-Support
-updated_at: 2026-11-02T19:05:18Z
+updated_at: 2026-12-02T20:43:43Z
 ---
 
 # How to Contact OptiSigns Support
@@ -19,7 +19,7 @@ Article URL: https://support.optisigns.com/hc/en-us/articles/35626165056787-How-
 
 **WhatsApp Support:** \+1 (832\) 241\-9226
 
-**Phone Support Hours:** 7AM \- 7PM US CDT
+**Phone Support Hours:** 9AM \- 5PM US CDT
 
  
 
@@ -40,3 +40,15 @@ Support options are based on your [product plan](https://www.optisigns.com/prici
 | **Pro Plus** | ✔ | ✔ | ✔ |  |
 | **Engage** | ✔ | ✔ | ✔ |  |
 | **Enterprise** | ✔ | ✔ | ✔ | ✔ |
+
+ 
+
+---
+
+## Related Articles
+
+- [OptiSigns \- Getting Started Guide](https://support.optisigns.com/hc/en-us/articles/18823504383891?ref=related)
+- [Troubleshooting FAQs](https://support.optisigns.com/hc/en-us/articles/43365483390739?ref=related)
+- [OptiStick Troubleshooting Guide](https://support.optisigns.com/hc/en-us/articles/40147900639891?ref=related)
+- [How to get the most out of your Digital Signs](https://support.optisigns.com/hc/en-us/articles/25607930101907?ref=related)
+- [How to access the Troubleshooting page of the OptiSigns Player](https://support.optisigns.com/hc/en-us/articles/36501302096915?ref=related)
