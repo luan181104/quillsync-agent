@@ -2,234 +2,252 @@
 title: "Creating and Using Schedules with OptiSigns"
 article_id: 360016981853
 source_url: https://support.optisigns.com/hc/en-us/articles/360016981853-Creating-and-Using-Schedules-with-OptiSigns
-updated_at: 2026-03-31T22:14:33Z
+updated_at: 2026-12-03T21:04:31Z
 ---
 
 # Creating and Using Schedules with OptiSigns
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360016981853-Creating-and-Using-Schedules-with-OptiSigns
 
-### OptiSigns offers flexible and powerful scheduling options, allowing you to schedule your content on a calendar. Schedule events to recur daily, on specific days and times, or any way you wish.
+### In this article, we'll show you how to build a schedule, fill it with one\-time and repeating events, and put it on your screens.
 
-**In this article, we will cover:**
+- [What You'll Need and How It Works](#WhatYoullNeed)
+- [Create a Schedule](#CreateASchedule)
+- [Manage Your Schedule](#ManageYourSchedule)
+- [Assign a Schedule to Your Screens](#AssignAScheduleToYourScreens)
+- [Overlaps and Time Zones](#OverlapsAndTimeZones)
+- [Troubleshooting and Frequently Asked Questions](#TroubleshootingAndFAQ)
 
-- [Creating a Schedule](#Create)
-- [Generating a Recurring Schedule](#Generate)
-- [Copying a Schedule](#Copy)
-- [Handling Overlapping Schedules](#Overlapping)
-- [Scheduling Around Time Zones](#Time)
-- [Setting Live\-Expire for your Schedules](#Set)
-- [Assigning a Schedule to Your Screens](#Assign)
-- [Playlist Item Scheduling](#Playlist)
-- [Frequently Asked Questions About Schedules](#Common)
+A schedule plays the right content at the right time on every screen that uses it.
 
 ---
 
-## Creating a Schedule
+## What You'll Need
 
-- Click on the Schedule tab on the top navigation bar.
-- Click **Create Schedule**.
-- Rename the schedule by clicking on its name.
-- Add an event by clicking the **Add Event** button or by dragging and selecting the calendar view to create a schedule at your desired time.
-- Fill out the details of your schedule item:
-	- Use assets or playlists in your schedules.
-	- Fine\-tune the time and set it to repeat daily, weekly, etc., or not at all.
-- Click **Save**.
+- An OptiSigns account on the **Standard** plan or above. On the Free plan you can explore Schedules, but an upgrade banner appears and putting a schedule on a screen needs a paid plan. See [OptiSigns Pricing](https://www.optisigns.com/pricing).
+- At least one asset or playlist to schedule.
+- Permission to edit schedules, and permission to edit screens if you will assign the schedule yourself.
 
-| **OptiSigns 1\.0** |
+### How Schedules Work
+
+A schedule is a calendar of **events**. Each event plays one asset or one playlist from a start time to an end time, either once or on a repeating pattern. A screen set to a schedule plays whichever event is active at that moment. When no event is active, it plays the schedule's **default content**, or nothing if none is set.
+
+---
+
+## Create a Schedule
+
+Click **Schedules** in the top navigation bar, then click **Create Schedule** above your schedule list.
+
+![Create Schedule button on the Schedules page, under the Schedules tab of the top navigation bar](https://support.optisigns.com/hc/article_attachments/58226068192787)
+
+The **New Schedule** window opens. Type a name for your schedule, then click **Create**. The new schedule opens on its calendar, ready for events. You can rename it at any time by clicking its name above the calendar.
+
+![New Schedule window with a schedule name typed in and the Create button](https://support.optisigns.com/hc/article_attachments/58226068195219)
+
+### Add an Event
+
+Click **Add Event** in the toolbar above the calendar.
+
+![Add Event button in the toolbar above the schedule calendar](https://support.optisigns.com/hc/article_attachments/58226075304595)
+
+You can also click and drag across the calendar, over the days and hours you want. When you let go, the **Add Event** window opens with that start and end already filled in.
+
+![Add Event window with the start and end times filled in from a drag on the calendar](https://support.optisigns.com/hc/article_attachments/58226075308307)
+
+In the **Add Event** window, choose what the event plays:
+
+- **Asset** \- Click **Change** to open the asset library, select one asset, then click **Select**.
+- **Playlist** \- Click **Playlist**, then pick a playlist from the list.
+
+![Add Event window with Asset selected and the Change button to pick an asset](https://support.optisigns.com/hc/article_attachments/58226068203283)
+
+![Add Event window with Playlist selected and the playlist list to pick from](https://support.optisigns.com/hc/article_attachments/58226068203795)
+
+Next, set the rest of the event:
+
+- **Start** and **End** \- The date and time the event begins and ends.
+- **Repeat** \- Whether the event happens once or repeats. See [Make an Event Repeat](#MakeAnEventRepeat).
+- **Scale** \- For an asset, how it fills the screen: **None**, **Fit**, **Stretch** or **Zoom**.
+- **Event Color** \- The color the event shows on your calendar, so you can tell events apart at a glance. It does not change anything on your screens.
+
+Click **Save**. Your event appears on the calendar. Add as many events as you need.
+
+| **NOTE** |
 | --- |
-|  |
-| **OptiSigns 2\.0** |
-|  |
+| **Save** stays greyed out until you choose an asset or a playlist. |
 
-Your schedule item is created. You can edit the schedule item or add more schedule items as needed. It will look something like this:
+### Make an Event Repeat
 
-| **OptiSigns 1\.0** | **OptiSigns 2\.0** |
-| --- | --- |
-|  |  |
+Click the **Repeat** field in the event window. It starts on **Does not repeat**. Choose how often the event repeats. The choices follow the start date you picked, for example:
 
- 
+- **Daily**
+- **Weekly on** a day, such as **Weekly on Thursday**
+- **Monthly on the first** day, such as **Monthly on the first Thursday**, or on a date, such as **Monthly on the 3rd**
+- **Monthly on end of month**
+- **Every weekday (Monday to Friday)**
+- **Every Weekend**
+- **Custom…**
 
----
+![Repeat list in the Add Event window, with Custom at the bottom](https://support.optisigns.com/hc/article_attachments/58226075332755)
 
-## Generating a Recurring Schedule
+For any other pattern, such as every other day or every second Monday, click **Custom…**. In **Custom Recurrence**, set:
 
-Follow the steps in the "Create a Schedule" section.
+- **Repeat** \- **Daily**, **Weekly**, **Monthly** or **Yearly**.
+- **Every** \- How many days, weeks, months or years between repeats.
+- **Ends** \- **Never**, **On** a date, or **After** a number of occurrences.
 
-- **Set Recurrence:**
-	- Choose from options like:
-		- Repeat Daily
-		- Repeat Weekly (you can select specific days like Sunday, Monday, etc.)
-		- Repeat Monthly (on a specific date each month)
-	- Create a Custom Recurrence:
-		- Scroll down to and click on the **Custom** option.
-		- Set up a more tailored schedule, such as repeating every other day, or specific days of the week on a bi\-weekly basis.
-		- Define the recurrence pattern according to your needs.
-- Save the Recurring Schedule: After setting the recurrence pattern, click **Save** to finalize the recurring schedule.
+The **Preview** line spells out the pattern in words. Click **Done**, then click **Save** in the event window.
 
-| **OptiSigns 1\.0** | **OptiSigns 2\.0** |
-| --- | --- |
-|  |  |
+![Custom Recurrence window with Repeat, Every, Ends and Preview, and the Done button](https://support.optisigns.com/hc/article_attachments/58226075335059)
 
 ---
 
-## Copying a Schedule
+## Manage Your Schedule
 
-- Navigate to Schedules: Click on **Schedules** from the menu.
-- Select a Schedule: Choose the schedule you want to copy from the list.
-- Copy Schedule: Click on the **Duplicate Schedule** button located at the top of the schedule.
-- A copy of the schedule will populate. You can modify the copied schedule as desired.
+### Edit, Move or Delete an Event
 
-| **OptiSigns 1\.0** | **OptiSigns 2\.0** |
-| --- | --- |
-|  |  |
+Click any event on the calendar to open it in **Edit Event**. Change what you need and click **Save**, or click **Delete** to remove the event.
 
----
+![Edit Event window for an existing daily event, with the Delete button](https://support.optisigns.com/hc/article_attachments/58226075335955)
 
-## Handling Overlapping Schedules
+You can also drag an event to a new time, or drag its edge to make it longer or shorter.
 
-When creating or editing schedules, OptiSigns will notify you of any overlaps.
+When you change or delete an event that repeats, OptiSigns asks whether the change applies to **This event only** or to **All events** in the series.
 
-**Types of Overlaps:**
+### Change the Calendar View
 
-- **Unintentional Overlaps:**
-	- Adjust the start and end times of the schedules to ensure there are no conflicts.
-- **Intentional Overlaps:**
-	- The last updated schedule will take priority during the conflicted time.
+Use the view menu above the calendar to switch between **Month**, **Week** and **Day**. Click **Today** to jump back to the current date, and use the arrows to move forward or back.
 
-| **OptiSigns 1\.0** | **OptiSigns 2\.0** |
-| --- | --- |
-|  |  |
+![View menu above the calendar with Month, Week and Day](https://support.optisigns.com/hc/article_attachments/58226075337619)
 
----
+### Duplicate, Move or Delete a Schedule
 
-## Scheduling Around Time Zones
+Click **More actions** (the three dots) at the right of the toolbar. From here you can:
 
-The screens/devices will play according to their local time zones.
+- **Schedule options** \- Choose the schedule's default content. See [Set What Plays Between Events](#SetWhatPlaysBetweenEvents).
+- **Move to folder** \- Move the schedule into one of your folders.
+- **Duplicate schedule** \- Make a copy you can change without touching the original.
+- **Move to Trash** \- Delete the schedule. You can restore it from **Trash** for 30 days.
 
-**Example:**
+![More actions menu with Schedule options, Move to folder, Duplicate schedule and Move to Trash](https://support.optisigns.com/hc/article_attachments/58226068211987)
 
-- You (and your computer) are in the CST time zone (GMT \- 6\).
-- Device 1 is in the EST time zone (GMT \- 5\).
-- Device 2 is in the PST time zone (GMT \- 8\).
+When you choose **Move to folder**, pick a folder (or click **New Folder**), then click the **Move to** button.
 
-You set a schedule item to play from 10 AM to 11 AM on 1/1/20XX.
+![Move to folder window with the folder list, New Folder and the Move to button](https://support.optisigns.com/hc/article_attachments/58226068213779)
 
-- Device 1 will play the schedule item from 10 AM to 11 AM on 1/1/20XX in its local time (EST).
-- Device 2 will play the schedule item from 10 AM to 11 AM on 1/1/20XX in its local time (PST).
+To move or delete several schedules at once, tick them in the schedule list, then use **Move to** or **Move to Trash** in the bar that appears.
 
-Daylight saving time adjustments will be handled automatically.
+### Set What Plays Between Events
 
- 
+If nothing is scheduled at a given moment, the screen shows its schedule's default content. With no default content, the screen goes black.
 
----
+To set it for one schedule, click **More actions**, then **Schedule options**. Choose:
 
-## Setting Live\-Expire for Your Schedules
+- **None** \- Nothing plays between events.
+- **Use Account Default** \- Plays your account\-wide default content (below).
+- **Asset** or **Playlist** \- Plays the asset or playlist you pick.
 
-You can use the [Set Asset to Live \& Expire](https://support.optisigns.com/hc/en-us/articles/360042736794) feature to schedule content to go live or expire on specific dates.
+Click **Save**.
 
----
+![Default Content window for a schedule with None, Use Account Default, Asset and Playlist](https://support.optisigns.com/hc/article_attachments/58226068215187)
 
-## Assigning a Schedule to Your Screens
+To set the account\-wide default, click **Global default settings** (the wrench icon) next to the schedule search.
 
-There are two ways to assign a schedule to your screens.
+![Global default settings wrench button next to the schedule search](https://support.optisigns.com/hc/article_attachments/58226068218387)
 
-**Method 1:**
+In **Global Default Content**, choose **None**, **Asset** or **Playlist**, then click **Save**. Schedules set to **Use Account Default** play it. For more detail, see [Assign Default Content for Schedules](https://support.optisigns.com/hc/en-us/articles/360040943374).
 
-- Navigate to Screens: Click on the **Screens** tab.
-- Select Screen: Click **Edit** on the screens you'd like to assign the schedule to.
-
-| **OptiSigns 1\.0** | **OptiSigns 2\.0** |
-| --- | --- |
-|  |  |
-
-- Assign Schedule: In the Edit Screen modal:
-	- Select **Type \= Schedule**.
-	- Select the schedule you just created from the list of available schedules.
-
-| **OptiSigns 1\.0** | **OptiSigns 2\.0** |
-| --- | --- |
-|  |  |
-
-- Click **Save**.
-
- 
-
-**Method 2:**
-
-- Navigate to Schedule: Click on the **Schedules** tab.
-- Select Schedule: Select the schedule you would like to push to the screen(s).
-- Push to Screen: Click on the **Push to Screen** icon on the top menu of your schedule.
-
-| **OptiSigns 1\.0** | **OptiSigns 2\.0** |
-| --- | --- |
-|  |  |
+![Global Default Content window with the content type list and Save](https://support.optisigns.com/hc/article_attachments/58226075348243)
 
 ---
 
-## Playlist Item Scheduling
+## Assign a Schedule to Your Screens
 
-Playlist item scheduling is a great tool for tailoring your content to different times of the day, week, or even specific dates.
+There are two ways to put a schedule on your screens. Either way, the screen plays the schedule until you assign it something else.
 
-- Create or Edit Playlist: Select the playlist you want to manage.
-- Schedule Items: For each item in the playlist, set specific start and end times or days when they should be displayed.
-- Save Playlist: Click **Save** to apply the item\-specific scheduling.
+### Push It From the Schedule
 
- 
+Open the schedule and click **Push To Screens** in the toolbar.
 
----
+![Push To Screens button in the schedule toolbar](https://support.optisigns.com/hc/article_attachments/58226068224531)
 
-## Frequently Asked Questions About Schedules
+Under **Screens**, pick the screens that should play this schedule. Leave **Push Now** selected to send it straight away, then click **Push**.
 
-**What if there is a one\-time schedule overlapping a recurring schedule?**
+![Push To Screens window with the Screens picker and Push Now, Schedule and Temporarily options](https://support.optisigns.com/hc/article_attachments/58226068238867)
 
-The one\-time schedule will take priority.
+### Set It on the Screen
 
-**Example:**
+Click **Screens** in the top navigation bar, then click **Edit** on the screen. In **Content Type**, choose **Schedule**.
 
-- Recurring schedule A (9 AM \- 5 PM daily) overlaps with a one\-time schedule B (10 AM \- 11 AM) today.
+![Content Type list in the Edit Screen window, with Schedule highlighted](https://support.optisigns.com/hc/article_attachments/58226068245139)
 
-**Playback Order:**
+In **Selected Schedule**, pick your schedule, then click **Save**.
 
-- 9 AM \- 10 AM: Recurring schedule A
-- 10 AM \- 11 AM: Single schedule B
-- 11 AM \- 5 PM: Recurring schedule A resumes
+![Edit Screen window with Content Type set to Schedule, a schedule selected, and the Save button](https://support.optisigns.com/hc/article_attachments/58226075363603)
 
-**What if there are two recurring schedules overlapping?**
-
-The most recently created/ updated schedule will take priority.
-
-**What happens when there's nothing scheduled?**
-
-If there is no scheduled content, the screen will display a black screen by default. To avoid this, you can set default content. There are two ways to do this:
-
-- **At the Schedule Level:** Edit the specific schedule, click on **Settings**, and select your preferred default content (None, Account Default, Asset, or Playlist).
-
-| **OptiSigns 1\.0** | **OptiSigns 2\.0** |
-| --- | --- |
-|  |  |
-
-- **At the Account Level:** Apply a default content setting that will apply to all newly created schedules. The schedule\-level setting will take priority if both are set.
-
-| **OptiSigns 1\.0** | **OptiSigns 2\.0** |
-| --- | --- |
-|  |  |
-
-For detailed information, visit: [Assign Default Content for Schedules](https://support.optisigns.com/hc/en-us/articles/360040943374)
-
-**Can I move an existing schedule to a folder I created?**  
-Yes. 
-
-On **OptiSigns 1\.0** you can click on **Move Schedule** on the top of the Schedule menu and then select the folder you wish to move the schedule to. On **OptiSigns 2\.0**, you'll need to select the schedule you wish to move, then hit the **Move to** button which appears. You may then select the folder to move the schedule to.
-
-| **OptiSigns 1\.0** | **OptiSigns 2\.0** |
-| --- | --- |
-|  |  |
-
-**Is it possible to manage schedules for multiple locations from a single interface?**
-
-Yes, users can manage schedules for multiple locations from a central interface. This is particularly useful for organizations with screens in different geographical areas.
+| **TIP** |
+| --- |
+| Schedules decide what content plays. To turn a screen on and off, or change its volume or input on a timetable, see [How To Create and Use Operational Schedules (HDMI\-CEC, RS\-232\)](https://support.optisigns.com/hc/en-us/articles/28598173096723). |
 
 ---
 
-**That's it!**
+## Overlaps and Time Zones
+
+### Overlapping Events
+
+When you save an event that overlaps another, OptiSigns shows an **Event Overlap** warning listing the events it collides with. Click **Adjust Times** to go back and change the times, or **Save Anyway** to keep the overlap. If you keep it, the most recently updated event plays during the overlapping time.
+
+### Time Zones
+
+Event times are clock times, not tied to the time zone of the computer you schedule from. Each screen plays the schedule in its own local time. For example, an event set for 10 AM to 11 AM plays from 10 AM to 11 AM Eastern on a screen in New York, and from 10 AM to 11 AM Pacific on a screen in Los Angeles. One schedule can therefore serve screens in several time zones.
+
+### Other Ways to Time Your Content
+
+- To make a single asset start or stop playing on a date, see [How to Set an Asset to Live or Expire at a Specific Time](https://support.optisigns.com/hc/en-us/articles/360042736794).
+- To play some items of a playlist only at certain times, see [How to Control and Schedule Playlist Items](https://support.optisigns.com/hc/en-us/articles/20062273670163).
+
+---
+
+## Troubleshooting and FAQ
+
+Here are a few of the more common questions our customers have when using schedules, and how to solve them.
+
+#### Why does my screen go black between events?
+
+The schedule has no default content. Set it in **Schedule options**, or set an account\-wide default with **Global default settings**. See [Set What Plays Between Events](#SetWhatPlaysBetweenEvents).
+
+#### Why is Save greyed out in the event window?
+
+Choose an asset or a playlist first. If you see "End time must be after start time", move the end later than the start.
+
+#### Why can't I create a schedule?
+
+You can only create schedules and folders from **Home** in the schedule list, not from **Shared**, **Favorites** or **Trash**. Without permission to edit schedules, the create and edit buttons are unavailable; ask your account admin.
+
+#### What if two events overlap?
+
+The most recently updated event plays during the overlap. To avoid surprises, adjust the times when the **Event Overlap** warning appears.
+
+#### Can I restore a schedule I deleted?
+
+Yes, for 30 days. Open **Trash** in the schedule list and restore it from there.
+
+#### Can I manage schedules for several locations in one place?
+
+Yes. All your schedules live on the **Schedules** page, and each screen plays its schedule in its own local time, so one schedule can serve screens in different time zones.
+
+---
+
+## Contact Support
+
+Visit the [OptiSigns Help Center](https://support.optisigns.com/hc/en-us) or contact [support@optisigns.com](mailto:support@optisigns.com) for additional help with schedules.
+
+---
+
+## Related Articles
+
+- [Assign Default Content for Schedules](https://support.optisigns.com/hc/en-us/articles/360040943374)
+- [How to set an asset to Live or Expire at specific time](https://support.optisigns.com/hc/en-us/articles/360042736794)
+- [How to Create \& Use Playlists](https://support.optisigns.com/hc/en-us/articles/28295104605843)
+- [How To Create and Use Operational Schedules (HDMI\-CEC, RS\-232\)](https://support.optisigns.com/hc/en-us/articles/28598173096723)
+- [How to Control and Schedule Playlist Items](https://support.optisigns.com/hc/en-us/articles/20062273670163)

@@ -40,12 +40,12 @@
     "updated_at": "2026-11-25T18:08:55Z"
   },
   "28295104605843": {
-    "hash": "b5a1a504f6fae88b5643c4e319e5a9635d0e46a8adf499fb837a42dd11c660ac",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/28295104605843howtocreateus-kwyvjhbzswh3",
+    "hash": "77cf0eec6991dfa6198c5e1cf58f6c8a24cb09cb4634c343e1bc60828434b456",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/28295104605843howtocreateus-p2rhzlnd83zu",
     "path": "articles/How-to-Create-Use-Playlists.md",
     "slug": "How-to-Create-Use-Playlists",
     "source_url": "https://support.optisigns.com/hc/en-us/articles/28295104605843-How-to-Create-Use-Playlists",
-    "updated_at": "2026-11-25T20:16:44Z"
+    "updated_at": "2026-12-03T20:32:10Z"
   },
   "360016254994": {
     "hash": "b7a587e86a50b1dcc5b6fd7030ca2a3cb3bb0043e62167bc5009afc151b18875",
@@ -166,14 +166,6 @@
     "slug": "OptiDev-Add-on-Free-Trial-and-Pricing",
     "source_url": "https://support.optisigns.com/hc/en-us/articles/54095075680275-OptiDev-Add-on-Free-Trial-and-Pricing",
     "updated_at": "2026-11-25T18:11:48Z"
-  },
-  "4414539282067": {
-    "hash": "ffbaa7c88383a5570df2143ac6f479b3c6fcc25a40245f6575c71e340f912505",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/4414539282067displayingshar-7uasb8dehy5s",
-    "path": "articles/Displaying-SharePoint-Sites-on-OptiSigns.md",
-    "slug": "Displaying-SharePoint-Sites-on-OptiSigns",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/4414539282067-Displaying-SharePoint-Sites-on-OptiSigns",
-    "updated_at": "2026-11-25T18:05:11Z"
   },
   "360056977214": {
     "hash": "3ed5914eb671e6ba7c00d7ca40adfacbe5a59c7fb53a1e7df793df6cd1323c3d",
@@ -727,38 +719,6 @@
     "source_url": "https://support.optisigns.com/hc/en-us/articles/4411530012307-How-to-Use-Microsoft-Teams-Live-app-with-OptiSigns",
     "updated_at": "2026-11-25T18:05:20Z"
   },
-  "4414355658899": {
-    "hash": "3e5881a6c6b6ecee72bb806596c8fff2d8fa98a110d6e3c9a35015b4afb4df2e",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/4414355658899howtousemicros-bgdd8yc9polv",
-    "path": "articles/How-to-Use-Microsoft-PowerPoint-with-OptiSigns.md",
-    "slug": "How-to-Use-Microsoft-PowerPoint-with-OptiSigns",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/4414355658899-How-to-Use-Microsoft-PowerPoint-with-OptiSigns",
-    "updated_at": "2026-11-25T18:05:16Z"
-  },
-  "4529298306963": {
-    "hash": "22730d73dcbc25594904a963776ca6fe7ea31eac0be18fb71c000b98424c3d4f",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/4529298306963howtousemicros-iczv3j1icq2c",
-    "path": "articles/How-to-Use-Microsoft-Excel-Online-with-OptiSigns.md",
-    "slug": "How-to-Use-Microsoft-Excel-Online-with-OptiSigns",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/4529298306963-How-to-Use-Microsoft-Excel-Online-with-OptiSigns",
-    "updated_at": "2026-11-25T18:05:03Z"
-  },
-  "5119724468371": {
-    "hash": "04b0b61c3f0f93d43d9e7472e14ef71966ffd426ec6a541a62880d2bd1b27f05",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/5119724468371howtousethenot-kkh6pmg84vht",
-    "path": "articles/How-to-Use-the-Notion-App.md",
-    "slug": "How-to-Use-the-Notion-App",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/5119724468371-How-to-Use-the-Notion-App",
-    "updated_at": "2026-11-25T18:04:59Z"
-  },
-  "6086986017299": {
-    "hash": "6f551b74bc6a2f72d50731d0e75ad9174b4fc95338def98b1ffa3e768d9e1553",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/6086986017299howtouseoptisi-ju3vhmfzerpe",
-    "path": "articles/How-to-use-OptiSigns-Screen-Capture-app.md",
-    "slug": "How-to-use-OptiSigns-Screen-Capture-app",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/6086986017299-How-to-use-OptiSigns-Screen-Capture-app",
-    "updated_at": "2026-11-25T18:04:54Z"
-  },
   "56493703696659": {
     "hash": "57552b0c97365c1dbf53e25be732a64d7a5c712565335c768f57b89d117d4891",
     "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/56493703696659howtodisplayd-orfn5lndyk1f",
@@ -768,12 +728,12 @@
     "updated_at": "2026-12-01T04:08:56Z"
   },
   "58092679349907": {
-    "hash": "20e10c4f76607e5c3913c5f05371c6065360734f86fc9a9db8e1a9cf76f0ee39",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/58092679349907howtousethe25-5j02gqb4twq4",
+    "hash": "0a02a09477d74c1360a6a09745a04aa2d26d05473513bc4c4d65520110fb7d57",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/58092679349907howtousethe25-27cs9uncjf6y",
     "path": "articles/How-to-Use-the-25Live-App.md",
     "slug": "How-to-Use-the-25Live-App",
     "source_url": "https://support.optisigns.com/hc/en-us/articles/58092679349907-How-to-Use-the-25Live-App",
-    "updated_at": "2026-12-02T22:54:40Z"
+    "updated_at": "2026-12-03T20:25:00Z"
   },
   "57946980891027": {
     "hash": "ab20af7e1fe590b036d70f91be1adb9b84428cfb90df7cbb20bd00e19380e574",
@@ -792,11 +752,51 @@
     "updated_at": "2026-12-02T23:02:29Z"
   },
   "35626165056787": {
-    "hash": "7f07df0d6918fa5b656739b37600dcebd90c8796a8e70da7571dfe105417132a",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/35626165056787howtocontacto-b1zt2byozxai",
+    "hash": "494307015f1e223794bb86a9332c928a889c4131ba641dd049c9f18dc4d6d034",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/35626165056787howtocontacto-3qh4hkzbxshx",
     "path": "articles/How-to-Contact-OptiSigns-Support.md",
     "slug": "How-to-Contact-OptiSigns-Support",
     "source_url": "https://support.optisigns.com/hc/en-us/articles/35626165056787-How-to-Contact-OptiSigns-Support",
-    "updated_at": "2026-12-02T20:43:43Z"
+    "updated_at": "2026-12-03T05:34:42Z"
+  },
+  "360016981853": {
+    "hash": "88ba9f6d4397b7cbc9b7f9a20d2b15b0543f52b7a83826be2f639f048fb49b20",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360016981853creatingandusin-s6gbkyj912su",
+    "path": "articles/Creating-and-Using-Schedules-with-OptiSigns.md",
+    "slug": "Creating-and-Using-Schedules-with-OptiSigns",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/360016981853-Creating-and-Using-Schedules-with-OptiSigns",
+    "updated_at": "2026-12-03T21:04:31Z"
+  },
+  "1500012522362": {
+    "hash": "caaa293dcf68066790e1b7274c28a412ab4166d887351ff81585dbf8e32206bd",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/1500012522362howtousetheweb-i158gknwbefx",
+    "path": "articles/How-to-Use-the-Web-Scripting-App.md",
+    "slug": "How-to-Use-the-Web-Scripting-App",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/1500012522362-How-to-Use-the-Web-Scripting-App",
+    "updated_at": "2026-12-03T20:41:16Z"
+  },
+  "18823504383891": {
+    "hash": "b3dd9dfda458a3683ac8f38f1b5d310782065302ddbc69c5aae2f5b6f9c7549d",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/18823504383891optisignsgett-noeckb5j069b",
+    "path": "articles/OptiSigns-Getting-Started-Guide.md",
+    "slug": "OptiSigns-Getting-Started-Guide",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/18823504383891-OptiSigns-Getting-Started-Guide",
+    "updated_at": "2026-12-03T20:34:50Z"
+  },
+  "16364134190355": {
+    "hash": "16df40fb2ca2bf254db0e36c00a426232eabcfcb30162d142b9695e6bebdc6a5",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/16364134190355howtousestrea-5izrumyix0pj",
+    "path": "articles/How-to-use-Streaming-App-with-OptiSigns.md",
+    "slug": "How-to-use-Streaming-App-with-OptiSigns",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/16364134190355-How-to-use-Streaming-App-with-OptiSigns",
+    "updated_at": "2026-12-03T20:24:52Z"
+  },
+  "360047275934": {
+    "hash": "d5abc8e430d8558368d686c16a231171e6a8c156570c880ee83b3d4f2d4e05c4",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360047275934whitelistoptisi-hkrwnvf4bc47",
+    "path": "articles/Whitelist-OptiSigns-IP-Addresses-Ports.md",
+    "slug": "Whitelist-OptiSigns-IP-Addresses-Ports",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/360047275934-Whitelist-OptiSigns-IP-Addresses-Ports",
+    "updated_at": "2026-12-03T18:04:36Z"
   }
 }

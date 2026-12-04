@@ -2,7 +2,7 @@
 title: "How to Use the 25Live App"
 article_id: 58092679349907
 source_url: https://support.optisigns.com/hc/en-us/articles/58092679349907-How-to-Use-the-25Live-App
-updated_at: 2026-12-02T22:54:40Z
+updated_at: 2026-12-03T20:25:00Z
 ---
 
 # How to Use the 25Live App

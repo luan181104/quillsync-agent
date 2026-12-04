@@ -2,34 +2,36 @@
 title: "Whitelist OptiSigns IP Addresses & Ports"
 article_id: 360047275934
 source_url: https://support.optisigns.com/hc/en-us/articles/360047275934-Whitelist-OptiSigns-IP-Addresses-Ports
-updated_at: 2026-10-30T16:09:57Z
+updated_at: 2026-12-03T18:04:36Z
 ---
 
 # Whitelist OptiSigns IP Addresses & Ports
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360047275934-Whitelist-OptiSigns-IP-Addresses-Ports
 
-### In this article, you'll find every address, IP and port your firewall needs to allow, in lists you can copy and paste straight into your firewall.
+### In this article, you'll find every address, IP and port your firewall needs to allow for OptiSigns.
 
-- [Ports](#Ports)
+- [What You'll Need and How It Works](#WhatYoullNeed)
 - [Option 1: Allow by Domain (Recommended)](#Option1AllowByDomainRecommended)
 - [Option 2: Allow Exact Domains](#Option2AllowExactDomains)
-	- [Player Updates](#PlayerUpdates)
 - [Option 3: Allow by IP Address](#Option3AllowByIPAddress)
-- [Features](#Features)
-- [Third\-Party Services](#ThirdPartyServices)
-- [Let OptiSigns Reach Content Behind Your Firewall](#LetOptiSignsReachContentBehindYourFirewall)
-- [What Each Address Is For](#WhatEachAddressIsFor)
-- [If Your Screen Is Online but Shows a Black Screen](#IfYourScreenIsOnlineButShowsABlackScreen)
-- [Next Steps](#NextSteps)
+- [Features and Third\-Party Services](#Features)
+- [Troubleshooting and Frequently Asked Questions](#TroubleshootingAndFAQ)
 
 If your network restricts outgoing traffic, allow the addresses below so your screens can download content and your team can use the OptiSigns portal. Each list is one address per line, so you can copy it and paste it straight into your firewall.
 
 ---
 
-## Ports
+## What You'll Need
 
-Allow outgoing traffic on this port:
+- Access to your firewall, proxy or web filter settings, or someone on your IT team who can change them.
+- A list of the OptiSigns features and player types you use, so you add only the lists you need.
+
+---
+
+## How It Works
+
+Your screens and the portal only make outgoing connections to OptiSigns. Allow outgoing traffic on this port:
 
 ```
 443/TCP (HTTPS and secure WebSocket)
@@ -40,6 +42,8 @@ OptiSigns doesn't need any incoming ports opened on your network.
 | **NOTE** |
 | --- |
 | Screens keep a live secure WebSocket connection open to OptiSigns, so they update as soon as you change content. If your firewall inspects or cuts off long\-lived HTTPS connections, exclude the OptiSigns addresses from that inspection. |
+
+Pick one of the three options below, depending on what your firewall supports. Then add the lists under **Features** and **Third\-Party Services** for anything you use.
 
 ---
 
@@ -57,7 +61,6 @@ identitytoolkit.googleapis.com
 securetoken.googleapis.com
 
 ```
-Then add the lists under **Features** and **Third\-Party Services** for anything you use.
 
 ---
 
@@ -79,6 +82,7 @@ smallapp.optisigns.com
 smallapp-api.prod.optisignsapp.com
 analytic-api.optisignsapp.com
 signagecloud-prd.nyc3.cdn.digitaloceanspaces.com
+media.optisigns-cdn.com
 cdn.optisigns.com
 links.optisigns.com
 app.optisigns.com
@@ -260,13 +264,44 @@ present.aericast.com
 apps-api-prd.aericast.com
 
 ```
-**Note:** Apps that show content from social media and other online services, such as Facebook, Instagram, YouTube and Google Calendar, connect to those services directly. They don't publish a fixed set of addresses, so if you restrict HTTPS by IP address, those apps may not work.
+
+| **NOTE** |
+| --- |
+| Apps that show content from social media and other online services, such as Facebook, Instagram, YouTube and Google Calendar, connect to those services directly. They don't publish a fixed set of addresses, so if you restrict HTTPS by IP address, those apps may not work. |
 
 ---
 
-## Let OptiSigns Reach Content Behind Your Firewall
+## Troubleshooting and FAQ
 
-Some apps can fetch your content from a fixed OptiSigns IP address. This helps when the content sits behind a firewall or an IP allow\-list. When you turn on the **Static IP** option for that content in OptiSigns, we fetch it from this address. Allow it on the server that hosts your content:
+Here are a few of the more common issues our customers may face when allowing OptiSigns through a firewall, and how to solve them.
+
+#### My Screen Is Online but Shows a Black Screen
+
+OptiSigns uses a content delivery network (CDN) to get files to your screens quickly. Some firewalls block CDNs. If your screen shows as online but stays black after you assign content, it may not be able to download your files.
+
+First, check that your firewall allows every address in Option 1 or Option 2\. If it still doesn't work, contact us at support@optisigns.com and we can turn off the CDN for your account. This requires the Engage plan or above.
+
+#### What Is Each Address For?
+
+If your security team needs to know why each address is on the list:
+
+- **api.optisignsapp.com, api.optisigns.com and api\-prod\-2 to api\-prod\-5 (206\.189\.255\.219, 45\.55\.107\.209, 143\.244\.213\.107\)** \- The OptiSigns service your screens talk to.
+- **ws\-prod\-1 to ws\-prod\-3 (159\.203\.156\.36, 143\.244\.202\.223, 146\.190\.198\.241\)** \- The live connection that pushes content changes to your screens.
+- **smallapp.optisigns.com and smallapp\-api.prod.optisignsapp.com (157\.230\.201\.46\)** \- Apps and file downloads.
+- **analytic\-api.optisignsapp.com (137\.184\.240\.154\)** \- Proof\-of\-play and screen analytics.
+- **media.optisigns\-cdn.com, signagecloud\-prd.nyc3\.cdn.digitaloceanspaces.com and cdn.optisigns.com** \- Your uploaded files and shared player files.
+- **links.optisigns.com (67\.199\.248\.12, 67\.199\.248\.13\)** \- Download, update and share links.
+- **app.optisigns.com, app1\.optisigns.com (24\.199\.67\.135\) and static.optisigns.com** \- The OptiSigns portal.
+- **prd\-api\-1 and prd\-api\-2 (167\.172\.3\.79, 209\.38\.62\.216\)** \- The portal's services.
+- **auth.optisigns.com, identitytoolkit.googleapis.com and securetoken.googleapis.com** \- Logging in.
+- **smallapp\-request\-apis, canvas, canvas\-v3, design and social\-player** \- Data sources, the Designer, the AI Designer, social media apps and the audit log.
+- **transforge\-api.optisigns.com (138\.197\.240\.53\)** \- File uploads.
+- **optisigns\-download.nyc3\.digitaloceanspaces.com (162\.243\.189\.2\) and download.optisignsapp.com** \- Player app updates.
+- **software\-update, software\-download (167\.172\.2\.10, 159\.65\.38\.66, 138\.197\.50\.84\) and download.optisigns\-cdn.com** \- ProPlayer updates.
+
+#### Can OptiSigns Reach Content That Sits Behind My Firewall?
+
+Yes. Some apps can fetch your content from a fixed OptiSigns IP address, which helps when the content sits behind a firewall or an IP allow\-list. When you turn on the **Static IP** option for that content in OptiSigns, we fetch it from this address. Allow it on the server that hosts your content:
 
 ```
 178.128.134.248
@@ -276,41 +311,15 @@ The static IP connects over HTTPS on port 443 only.
 
 ---
 
-## What Each Address Is For
+## Contact Support
 
-If your security team needs to know why each address is on the list:
-
-- **api.optisignsapp.com, api.optisigns.com and api\-prod\-2 to api\-prod\-5 (206\.189\.255\.219, 45\.55\.107\.209, 143\.244\.213\.107\):** the OptiSigns service your screens talk to.
-- **ws\-prod\-1 to ws\-prod\-3 (159\.203\.156\.36, 143\.244\.202\.223, 146\.190\.198\.241\):** the live connection that pushes content changes to your screens.
-- **smallapp.optisigns.com and smallapp\-api.prod.optisignsapp.com (157\.230\.201\.46\):** apps and file downloads.
-- **analytic\-api.optisignsapp.com (137\.184\.240\.154\):** proof\-of\-play and screen analytics.
-- **signagecloud\-prd.nyc3\.cdn.digitaloceanspaces.com and cdn.optisigns.com:** your uploaded files and shared player files.
-- **links.optisigns.com (67\.199\.248\.12, 67\.199\.248\.13\):** download, update and share links.
-- **app.optisigns.com, app1\.optisigns.com (24\.199\.67\.135\) and static.optisigns.com:** the OptiSigns portal.
-- **prd\-api\-1 and prd\-api\-2 (167\.172\.3\.79, 209\.38\.62\.216\):** the portal's services.
-- **auth.optisigns.com, identitytoolkit.googleapis.com and securetoken.googleapis.com:** logging in.
-- **smallapp\-request\-apis, canvas, canvas\-v3, design and social\-player:** data sources, the Designer, the AI Designer, social media apps and the audit log.
-- **transforge\-api.optisigns.com (138\.197\.240\.53\):** file uploads.
-- **optisigns\-download.nyc3\.digitaloceanspaces.com (162\.243\.189\.2\) and download.optisignsapp.com:** player app updates.
-- **software\-update, software\-download (167\.172\.2\.10, 159\.65\.38\.66, 138\.197\.50\.84\) and download.optisigns\-cdn.com:** ProPlayer updates.
+Visit the [OptiSigns Help Center](https://support.optisigns.com/hc/en-us) or contact [support@optisigns.com](mailto:support@optisigns.com) for additional help with allowing OptiSigns through your firewall.
 
 ---
 
-## If Your Screen Is Online but Shows a Black Screen
+## Related Articles
 
-OptiSigns uses a content delivery network (CDN) to get files to your screens quickly. Some firewalls block CDNs. If your screen shows as online but stays black after you assign content, it may not be able to download your files.
-
-First, check that your firewall allows every address in Option 1 or Option 2\. If it still doesn't work, contact us at support@optisigns.com and we can turn off the CDN for your account. This requires the Engage plan or above.
-
----
-
-## Next Steps
-
-- [Set up \& add a screen](https://support.optisigns.com/hc/en-us/articles/360016374813)
+- [Set Up, Add, or Unpair a Screen](https://support.optisigns.com/hc/en-us/articles/360016374813)
 - [How to Upload \& Manage Your Files/ Assets](https://support.optisigns.com/hc/en-us/articles/360016247974)
-
-If you have questions or feedback, contact our support team at support@optisigns.com.
-
-### That’s all!
-
-OptiSigns is the leader in [digital signage software](https://www.optisigns.com/). If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com).
+- [Using an Enterprise Network (802\.1x) with OptiSigns](https://support.optisigns.com/hc/en-us/articles/44890229616403)
+- [What happen if internet connection is lost?](https://support.optisigns.com/hc/en-us/articles/360016376793)
