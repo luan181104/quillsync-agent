@@ -2,7 +2,7 @@
 title: "What hardware and devices are supported?"
 article_id: 360021855653
 source_url: https://support.optisigns.com/hc/en-us/articles/360021855653-What-hardware-and-devices-are-supported
-updated_at: 2026-11-06T21:19:25Z
+updated_at: 2026-12-04T20:39:51Z
 ---
 
 # What hardware and devices are supported?
@@ -19,7 +19,7 @@ Article URL: https://support.optisigns.com/hc/en-us/articles/360021855653-What-h
 - Android or Amazon devices
 - [Windows](https://support.optisigns.com/hc/en-us/articles/360034379293), [Mac](https://support.optisigns.com/hc/en-us/articles/360041501494), [Linux](https://support.optisigns.com/hc/en-us/articles/360034379573) PCs
 - [Raspberry Pi](https://support.optisigns.com/hc/en-us/articles/360034379693)
-- [ChromeOS](https://support.optisigns.com/hc/en-us/articles/360054033374)
+- [ChromeOS](https://support.optisigns.com/hc/en-us/articles/49039295567891-ChromeOS-PWA-Instructions)
 - [BrightSign](https://support.optisigns.com/hc/en-us/articles/5090125683219)
 - [LG Commercial TVs](https://support.optisigns.com/hc/en-us/articles/4414496579475)
 - [Apple TV](https://support.optisigns.com/hc/en-us/articles/6636047009427)
@@ -60,7 +60,7 @@ Article URL: https://support.optisigns.com/hc/en-us/articles/360021855653-What-h
 - [Windows 7, 8, 10\. 32bit or 64bit](https://support.optisigns.com/hc/en-us/articles/360034379293)
 - [Linux all major distros](https://support.optisigns.com/hc/en-us/articles/360034379573) (Ubuntu, Debian, CentOS, Red Hat, etc.)
 - [Raspberry Pi](https://support.optisigns.com/hc/en-us/articles/360034379693) (we recommend Raspberry Pi 3 or newer)
-- [ChromeOS: Chromebox, Chromebit, Chromebooks](https://support.optisigns.com/hc/en-us/articles/360054033374)
+- [ChromeOS: Chromebox, Chromebit, Chromebooks](https://support.optisigns.com/hc/en-us/articles/49039295567891-ChromeOS-PWA-Instructions)
 - [BrightSign](https://support.optisigns.com/hc/en-us/articles/5090125683219)
 - [LG WebOS Signage Commercial TVs](https://support.optisigns.com/hc/en-us/articles/4414496579475)
 - [Roku](https://support.optisigns.com/hc/en-us/articles/360039566974)
@@ -70,3 +70,13 @@ Article URL: https://support.optisigns.com/hc/en-us/articles/360021855653-What-h
 ---
 
 If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
+
+---
+
+## Related Articles
+
+- [Where to Buy OptiSigns Devices](https://support.optisigns.com/hc/en-us/articles/32129032857875?ref=related)
+- [OptiStick](https://support.optisigns.com/hc/en-us/articles/27267311796243?ref=related)
+- [Setting Up Your Samsung Smart Signage Platform (SSSP \- Commercial Grade)](https://support.optisigns.com/hc/en-us/articles/11116333259283?ref=related)
+- [LG WebOS Signage (Commercial Grade)](https://support.optisigns.com/hc/en-us/articles/4414496579475?ref=related)
+- [Set Up, Add, or Unpair a Screen](https://support.optisigns.com/hc/en-us/articles/360016374813?ref=related)

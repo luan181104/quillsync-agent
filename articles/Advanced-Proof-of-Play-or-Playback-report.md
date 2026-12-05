@@ -2,7 +2,7 @@
 title: "Advanced: Proof of Play (or Playback report)"
 article_id: 360058936513
 source_url: https://support.optisigns.com/hc/en-us/articles/360058936513-Advanced-Proof-of-Play-or-Playback-report
-updated_at: 2026-02-26T18:04:23Z
+updated_at: 2026-12-04T20:40:08Z
 ---
 
 # Advanced: Proof of Play (or Playback report)
@@ -69,8 +69,8 @@ You can now go to Analytics tab to view the report.
 
 This step is optional, but it's usually useful for you to set tags for your screens and assets it will make reporting, grouping data later on easier.
 
-- To set Tags for Screens, just go to Screens tab, Edit your screens and type in Tags. [Read this article for more details.](https://support.optisigns.com/hc/en-us/articles/360051746974)
-- To set Tags for Assets, just go to Files/Assets tab, select the Assets and click the tags button, then type in your tags. [Read this article for more details.](https://support.optisigns.com/hc/en-us/articles/360056397634)
+- To set Tags for Screens, just go to Screens tab, Edit your screens and type in Tags. [Read this article for more details.](https://support.optisigns.com/hc/en-us/articles/38062664690195-Tagging-in-OptiSigns)
+- To set Tags for Assets, just go to Files/Assets tab, select the Assets and click the tags button, then type in your tags. [Read this article for more details.](https://support.optisigns.com/hc/en-us/articles/38062664690195-Tagging-in-OptiSigns)
 
 You can changes, update your tags any time and use them right away in report, data export.  
 If you change, update tags; data, report that already exported will not have the changes, but you can re\-run the report, data export to include the new tagging changes.
@@ -137,4 +137,20 @@ Here's how a data export looks like:
 
 OptiSigns' Proof of play or Playback Report give you real\-time insight into playback of your assets on screens. You have the flexibility of slice \& dice the data in your the Portal or schedule raw data export for your own analysis.
 
-You can also schedule report to be automatically sent to your emails.
+You can also schedule report to be automatically sent to your emails.  
+
+ 
+
+ 
+
+ 
+
+---
+
+## Related Articles
+
+- [How to set up Monitoring Alert feature](https://support.optisigns.com/hc/en-us/articles/4403306341523?ref=related)
+- [Advanced Playlist Item Playback Control \& Campaign Management](https://support.optisigns.com/hc/en-us/articles/22474034993043?ref=related)
+- [Remotely Control and Command OptiSigns Devices](https://support.optisigns.com/hc/en-us/articles/360055486554?ref=related)
+- [Setting Up Audit Logging](https://support.optisigns.com/hc/en-us/articles/4403332894867?ref=related)
+- [Broadcast: Send Scheduled Snapshots of Your Dashboards](https://support.optisigns.com/hc/en-us/articles/55416185869331?ref=related)

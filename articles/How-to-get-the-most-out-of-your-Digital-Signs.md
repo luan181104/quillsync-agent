@@ -2,7 +2,7 @@
 title: "How to get the most out of your Digital Signs"
 article_id: 25607930101907
 source_url: https://support.optisigns.com/hc/en-us/articles/25607930101907-How-to-get-the-most-out-of-your-Digital-Signs
-updated_at: 2026-10-06T21:57:44Z
+updated_at: 2026-12-04T20:39:42Z
 ---
 
 # How to get the most out of your Digital Signs
@@ -12,7 +12,7 @@ Article URL: https://support.optisigns.com/hc/en-us/articles/25607930101907-How-
 Here is a quick list of ideas and things you can achieve with OptiSigns to get the most out of your digital signs:
 
 - Besides images and videos, you can also upload any [PDF, PowerPoint, and many other file types](https://support.optisigns.com/hc/en-us/articles/360016342373-What-types-of-files-are-supported)
-- Display a Website. This can be an [ordinary website](https://support.optisigns.com/hc/en-us/articles/360016382473-How-to-use-a-Website-link-with-OptiSigns), a more [advanced website](https://support.optisigns.com/hc/en-us/articles/5149077938835-How-to-use-Advanced-Website-App), a [scrolling website](https://support.optisigns.com/hc/en-us/articles/360056356414-How-to-use-Scrolling-Website-App), or a [website/dashboard requiring a login](https://support.optisigns.com/hc/en-us/articles/1500012522362-How-to-use-the-Web-Scripting-App). We can even handle [websites needing 2FA](https://support.optisigns.com/hc/en-us/articles/19145077187859-How-to-use-Web-Scripting-App-with-2FA).
+- Display a Website. This can be an [ordinary website](https://support.optisigns.com/hc/en-us/articles/360016382473-How-to-use-a-Website-link-with-OptiSigns), a more [advanced website](https://support.optisigns.com/hc/en-us/articles/5149077938835-How-to-use-Advanced-Website-App), a [scrolling website](https://support.optisigns.com/hc/en-us/articles/360056356414-How-to-use-Scrolling-Website-App), or a [website/dashboard requiring a login](https://support.optisigns.com/hc/en-us/articles/1500012522362-How-to-use-the-Web-Scripting-App). We can even handle [websites needing 2FA](https://support.optisigns.com/hc/en-us/articles/1500012522362-How-to-Use-the-Web-Scripting-App).
 - [Add QR Codes](https://support.optisigns.com/hc/en-us/articles/25127398699667-How-to-add-a-QR-Code-in-designs-using-OptiSigns-Canvas) to your screens
 - [Use our Templates](https://support.optisigns.com/hc/en-us/articles/20425113117459) to save time creating content
 - [Use Push to Screens](https://support.optisigns.com/hc/en-us/articles/18988049363859-Push-Contents-to-your-Screens) feature to easily schedule content changes or temporary take over
@@ -24,3 +24,13 @@ Here is a quick list of ideas and things you can achieve with OptiSigns to get t
 Trying to do something else? Search our [knowledge base, we have 400\+ articles](https://support.optisigns.com/hc/en-us) covering many use cases, scenarios.
 
 Still haven't found what you're looking for? We really do want to learn more \& help you, just email us at [support@optisigns.com.](mailto:support%40optisigns.com "support@optisigns.com")
+
+---
+
+## Related Articles
+
+- [OptiSigns \- Getting Started Guide](https://support.optisigns.com/hc/en-us/articles/18823504383891?ref=related)
+- [Guide for Creating Content with OptiSigns](https://support.optisigns.com/hc/en-us/articles/29792081890323?ref=related)
+- [What types of files are supported?](https://support.optisigns.com/hc/en-us/articles/360016342373?ref=related)
+- [Navigating Through OptiSigns' Template Library](https://support.optisigns.com/hc/en-us/articles/20425113117459?ref=related)
+- [Push Contents to your Screens](https://support.optisigns.com/hc/en-us/articles/18988049363859?ref=related)

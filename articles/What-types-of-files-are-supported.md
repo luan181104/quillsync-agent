@@ -2,7 +2,7 @@
 title: "What types of files are supported?"
 article_id: 360016342373
 source_url: https://support.optisigns.com/hc/en-us/articles/360016342373-What-types-of-files-are-supported
-updated_at: 2026-10-13T01:42:44Z
+updated_at: 2026-12-04T20:39:49Z
 ---
 
 # What types of files are supported?
@@ -31,7 +31,7 @@ OptiSigns supports a wide range of files for playback. Follow **[this guide](htt
 
 | **NOTE** |
 | --- |
-| Additional video codecs may be supported depending on your hardware used. However, for ease of use, we recommend videos be encoded in H264 in MP4 format. See our article on re\-encoding for instructions:- [How to Re\-Encode Video Files for Better Compatibility on Devices](https://support.optisigns.com/hc/en-us/articles/360042143753-How-to-re-encode-video-files-for-better-compatibility-on-your-devices) |
+| Additional video codecs may be supported depending on your hardware used. However, for ease of use, we recommend videos be encoded in H264 in MP4 format. See our article on re\-encoding for instructions:- [How to Re\-Encode Video Files for Better Compatibility on Devices](https://support.optisigns.com/hc/en-us/articles/360038992973-Video-Codec-or-Video-Playback-Issues-and-How-to-Re-encode-Videos) |
 
 **Document:** 
 - PDF
@@ -69,3 +69,13 @@ Televisions compatible with OptiSigns are of the following resolutions:
  
 
 If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
+
+---
+
+## Related Articles
+
+- [How to Upload \& Manage Your Files/ Assets](https://support.optisigns.com/hc/en-us/articles/360016247974?ref=related)
+- [How to use a PDF with OptiSigns](https://support.optisigns.com/hc/en-us/articles/360024310813?ref=related)
+- [How to Create \& Use Playlists](https://support.optisigns.com/hc/en-us/articles/28295104605843?ref=related)
+- [Guide for Creating Content with OptiSigns](https://support.optisigns.com/hc/en-us/articles/29792081890323?ref=related)
+- [Screen Calibration: Fix Content Bleeding off the Screen](https://support.optisigns.com/hc/en-us/articles/360041570153?ref=related)

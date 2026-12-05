@@ -2,7 +2,7 @@
 title: "How to Integrate API and Publish API Data via OptiSync"
 article_id: 22875592994195
 source_url: https://support.optisigns.com/hc/en-us/articles/22875592994195-How-to-Integrate-API-and-Publish-API-Data-via-OptiSync
-updated_at: 2026-09-10T09:50:23Z
+updated_at: 2026-12-04T20:39:37Z
 ---
 
 # How to Integrate API and Publish API Data via OptiSync
@@ -315,7 +315,17 @@ If you'd like more detail on API integration use cases, we have several addition
 - [Displaying Event Schedules](https://support.optisigns.com/hc/en-us/articles/33468569218067-How-to-Display-Dynamic-Event-Schedules-Using-OptiSync)
 - [Integrating Toast API Systems](https://support.optisigns.com/hc/en-us/articles/31113088917907-How-to-use-Toast-API-data-with-OptiSigns)
 - Custom RSS Feeds
-- [Dynamic Data\-Mapping](https://support.optisigns.com/hc/en-us/articles/4404511767571-How-to-use-Dynamic-Data-Mapping-feature-with-Google-Sheets)
+- [Dynamic Data\-Mapping](https://support.optisigns.com/hc/en-us/articles/29217646663187-How-to-Set-Up-Dynamic-Data-Mapping-with-OptiSync)
+
+---
+
+## Related Articles
+
+- [How to Set Up Dynamic Data Mapping with OptiSync](https://support.optisigns.com/hc/en-us/articles/29217646663187?ref=related)
+- [Handle OAuth Authentication using API Gateway Pre\-request Configuration](https://support.optisigns.com/hc/en-us/articles/39080869746067?ref=related)
+- [How to Use Toast API Data with OptiSigns](https://support.optisigns.com/hc/en-us/articles/31113088917907?ref=related)
+- [Integrating Point\-of\-Sale (POS) Systems to Build Digital Menu Boards with OptiSync](https://support.optisigns.com/hc/en-us/articles/31860170199955?ref=related)
+- [Get Started with OptiSigns API](https://support.optisigns.com/hc/en-us/articles/4414563863827?ref=related)
 
 ---
 

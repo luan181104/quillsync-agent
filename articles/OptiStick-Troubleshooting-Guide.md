@@ -2,7 +2,7 @@
 title: "OptiStick Troubleshooting Guide"
 article_id: 40147900639891
 source_url: https://support.optisigns.com/hc/en-us/articles/40147900639891-OptiStick-Troubleshooting-Guide
-updated_at: 2026-06-26T13:52:36Z
+updated_at: 2026-12-04T20:40:12Z
 ---
 
 # OptiStick Troubleshooting Guide
@@ -265,7 +265,6 @@ To display a website as you would see it on a Desktop or PC, change Device Scali
 For more information, see the relevant article on Device Scaling:
 
 - [**Gen 3 Device Scaling**](https://support.optisigns.com/hc/en-us/articles/28026588373139-How-to-Fix-The-Scaling-Issue-on-OptiSigns-Android-Device-Gen-3)
-- [**Gen 2 Device Scaling**](https://support.optisigns.com/hc/en-us/articles/27607906766483-How-to-Fix-The-Scaling-Issue-on-OptiSigns-Android-Device)
 
 ### Designer or Template Sizing Issues
 

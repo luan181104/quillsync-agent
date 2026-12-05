@@ -2,7 +2,7 @@
 title: "How to Control and Schedule Playlist Items"
 article_id: 20062273670163
 source_url: https://support.optisigns.com/hc/en-us/articles/20062273670163-How-to-Control-and-Schedule-Playlist-Items
-updated_at: 2026-09-10T09:50:02Z
+updated_at: 2026-12-04T14:34:18Z
 ---
 
 # How to Control and Schedule Playlist Items
@@ -55,6 +55,16 @@ Click on the "Item Schedule", then click on "\+New". It will pop up the schedule
 ![](https://support.optisigns.com/hc/article_attachments/20923983648915)
 
  
+
+---
+
+## Related Articles
+
+- [Creating and Using Schedules with OptiSigns](https://support.optisigns.com/hc/en-us/articles/360016981853?ref=related)
+- [How to set an asset to Live or Expire at specific time](https://support.optisigns.com/hc/en-us/articles/360042736794?ref=related)
+- [How to Use Content Tags in The Playlist](https://support.optisigns.com/hc/en-us/articles/20879903340947?ref=related)
+- [Advanced Playlist Item Playback Control \& Campaign Management](https://support.optisigns.com/hc/en-us/articles/22474034993043?ref=related)
+- [How to Manage and Edit Your Playlist Settings](https://support.optisigns.com/hc/en-us/articles/28295074995859?ref=related)
 
 **That's all!**
 

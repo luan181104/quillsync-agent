@@ -2,7 +2,7 @@
 title: "Creating and Using Schedules with OptiSigns"
 article_id: 360016981853
 source_url: https://support.optisigns.com/hc/en-us/articles/360016981853-Creating-and-Using-Schedules-with-OptiSigns
-updated_at: 2026-12-03T21:04:31Z
+updated_at: 2026-12-04T22:27:29Z
 ---
 
 # Creating and Using Schedules with OptiSigns

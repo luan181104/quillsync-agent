@@ -2,7 +2,7 @@
 title: "Amazon TV / FireStick Troubleshooting Guide"
 article_id: 27463953562899
 source_url: https://support.optisigns.com/hc/en-us/articles/27463953562899-Amazon-TV-FireStick-Troubleshooting-Guide
-updated_at: 2026-11-22T17:46:38Z
+updated_at: 2026-12-04T20:39:45Z
 ---
 
 # Amazon TV / FireStick Troubleshooting Guide
@@ -64,4 +64,12 @@ If you already have a newer model and still want to try to use it, and you can 
 
 **Factory Reset:**
 
-Lastly, you can try [Factory Reset the device](https://support.optisigns.com/hc/en-us/articles/360054298754-How-to-Factory-Reset-Your-Fire-Stick-device).
+Lastly, you can try [Factory Reset the device](https://support.optisigns.com/hc/en-us/articles/360016174554-How-to-Set-Up-and-Manage-OptiSigns-on-Amazon-FireTV-and-Firesticks).
+
+---
+
+## Related Articles
+
+- [How to enable auto\-start on FireOS 8 devices like Amazon Fire TV Stick 4K Gen 2 (2023 model)](https://support.optisigns.com/hc/en-us/articles/23274673797139?ref=related)
+- [How to Set Up and Manage OptiSigns on Amazon FireTV and Firesticks](https://support.optisigns.com/hc/en-us/articles/360016174554?ref=related)
+- [How to access the Troubleshooting page of the OptiSigns Player](https://support.optisigns.com/hc/en-us/articles/36501302096915?ref=related)
