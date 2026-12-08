@@ -2,244 +2,197 @@
 title: "OptiSigns IoT Sensor Add-on - Quick Start"
 article_id: 13097501958291
 source_url: https://support.optisigns.com/hc/en-us/articles/13097501958291-OptiSigns-IoT-Sensor-Add-on-Quick-Start
-updated_at: 2026-09-14T18:49:07Z
+updated_at: 2026-12-07T21:30:16Z
 ---
 
 # OptiSigns IoT Sensor Add-on - Quick Start
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/13097501958291-OptiSigns-IoT-Sensor-Add-on-Quick-Start
 
-### How to quickly get your IoT sensors up and running on any screens you wish.
+### In this article, we'll show you how to connect an IoT sensor to your screens and change their content when it detects something.
 
-In this article:
+- [What You'll Need and How It Works](#WhatYoullNeed)
+- [Set Up the Serial Connection](#SetUpTheSerialConnection)
+- [Create a Lift and Learn App](#CreateALiftAndLearnApp)
+- [Turn On the Sensor Add\-on for a Screen](#TurnOnTheSensorAddOnForAScreen)
+- [Send Commands to Other Devices](#SendCommandsToOtherDevices)
 
-- [Set Up Serial Communication Channel](#Serial)
-- [Set Up IoT Sensor via Lift and Learn](#Lift)
-- [Assign the IoT Sensor to a Screen](#assign)
-	- [Option 1: Through Lift and Learn](#1)
-	- [Option 2: Through Edit Screen Menu](#2)
-- [Advanced Settings](#Advanced)
+The OptiSigns IoT Sensor Add\-on connects sensors that talk over a serial connection to your screens, so the content can react to what happens around them. With it, you can:
 
-| **NOTE:** This feature requires the **Engage plan** or higher. |
-| --- |
+- Read sensor data about the surroundings, such as motion, temperature, humidity, or a product being lifted up or put back.
+- Change what plays on the screen when the player receives a sensor event.
+- Send commands to other devices, for example to turn on accent lighting or turn a monitor on or off.
 
----
+In the example below, a temperature sensor sends its readings to the player. The screen shows the live temperature, and when it goes above 30°C the screen switches to an overheat alert.
 
-The OptiSigns IoT Sensor Add\-on allows you to use any IoT sensors that work with serial communication to interact with your screens. You'll be able to:
+![Two signage screens: a safety notice with the live sensor temperature, and a red Equipment Overheated alert](https://support.optisigns.com/hc/article_attachments/58344227141523)
 
-1. Detect and monitor sensor data about the surroundings, such as motion, temperature and humidity, object liftup/placedown.
-2. Responsively display different content based on the sensor event that was received by the player connected to the screen.
-3. Send command to other IoT devices to control its behavior, e.g. turn on the atmosphere light, turn on/off the screen monitor.
-
-Our YouTube video shows how it supports the lift and learn use cases using a Nexmosphere brand sensor.
-
-*This feature supports Windows, Linux , MacOS, BrightSigns Player, and our pre\-configured Android Stick.*
+This video shows the same setup for a lift\-and\-learn display with a Nexmosphere sensor.
 
 ---
 
-## **Quick Start Guide for OptiSigns IoT Sensor Add\-on**
+## What You'll Need
 
-For the following example, we will use a temperature sensor with an **Arduino** board to demonstrate how it works. ***Your board may have slightly different connection options \- we will note instances where this may be the case.***
-
-**EDITOR’S NOTE — PRIVACY: the first screenshot (repeated as the last image) shows a real person photo, full name and social handle, readable at full size. Recommend replacing or blurring it. It is also the same image twice, opening and closing the article. (delete before publishing)**
-
-The temperature sensor will send data in its own format to the OptiSigns player through serial communication. The temperature data can be displayed on the screen in realtime, and when the defined condition met, the screen content will change to show overheat status. 
-
-![Two signage screens side by side: a safety notice with live sensor temperature, and a red Equipment Overheated alert.](https://support.optisigns.com/hc/article_attachments/13110301584531)
-
-Setting up the IoT sensor add\-on will take three steps:
-
-1. Set up the serial communication channel.
-2. Set up IoT sensor via Lift and Learn
-3. Activate the IoT sensor on the screen and assign the IoT sensor addon app to it.
-
-From there you can modify the set up to fit your need.
+- An OptiSigns **Engage** plan or higher. See [OptiSigns Pricing](https://www.optisigns.com/pricing).
+- Admin rights on the account, to set up External Communications.
+- A player with a USB port that runs on Windows, Linux, macOS, BrightSign or an OptiSigns Android Stick.
+- An IoT sensor or controller that communicates over a serial connection, for example an Arduino board or a Nexmosphere controller, and its documentation.
 
 ---
 
-## **1\. Set Up Serial Communication Channel**
+## How It Works
 
-In the top right corner, click on the account name.
+The setup has three parts:
 
-Then, click **Personal Profile →** Look to the left hand column.
+- A **serial connection** tells the player how to talk to the sensor: the port it is plugged into and its communication settings.
+- A **Lift and Learn** app holds your rules: when the sensor sends a certain message, play this content.
+- The **Sensor Add\-on** on the screen links the two, so that screen's player listens to the sensor and follows the rules.
 
-See **"Advanced" →** **"External Communications"**.
+---
 
-![OptiSigns settings sidebar with External Communications highlighted under the Advanced group.](https://support.optisigns.com/hc/article_attachments/55404711435027)
+## Set Up the Serial Connection
 
- 
+Go to **External Communications (RS232\)**. In your account settings it is under **Advanced** in the left menu, or you can open it directly at [app.optisigns.com/app/s/external\-coms](https://app.optisigns.com/app/s/external-coms). On the **Connections** tab, click **Add New**.
 
-*You can also go the the page using this link:* [***https://app.optisigns.com/app/s/external\-coms***](https://app.optisigns.com/app/s/external-coms)
+![External Communications (RS232) page on the Connections tab with Add New highlighted](https://support.optisigns.com/hc/article_attachments/58344214589203)
 
-![External Communications (RS232) page, Connections tab, with the Add New button highlighted.](https://support.optisigns.com/hc/article_attachments/55404711437075)
+The **Add Connection** window opens.
 
- 
-
-Click **"Add New"** in the **Connections** tab to bring up the **Add Connection** page, where you can define the parameters for the serial communication.![The Add Connection dialog: Name, COM port, Baud rate, Data bits, Stop bits, Parity and encoding fields.](https://support.optisigns.com/hc/article_attachments/55404728356499)
-
-| **NOTE:** Most of the required settings will depend on your device. Please see your device's documentation for specific information. |
-| --- |
-
-We are only going to cover three main settings off this screen: **Name, COM Port,** and **Baud Rate.**
-
-- **Name:** A quick name for your sensor. Enter whatever you'd like.
-- **COM port:** Designates which serial port the serial communication channel will enter from.  
-Please note, different systems will organize the serial port differently.
-	- **Windows:** Normally represented as "COM\#". This will depend on the port you've plugged the sensor into.
-	- **Linux:** Normally represented as something like "/dev/ttyUSB0" or "/dev/ttyACM0".
-	- **Brightsigns:** Normally represented as "1" or "2"
-	- **OptiSigns Preconfigured Android Sticks:** Usually is "USB0"
+![Add Connection window with Name, COM port, Baud rate, Data bits, Stop bits, Parity, Flow Controls and encoding fields](https://support.optisigns.com/hc/article_attachments/58344227149331)
 
 | **NOTE** |
 | --- |
-| You can find your COM Port by navigating to the **Trigger Event Viewer**page on your screen and clicking on "Show": The player's Trigger Event Viewer showing Sensor port: COM3 - not open, above the Send Command row. |
+| The right settings depend on your sensor. Check its documentation. |
 
-- **Baud Rate:** This is a device specific number. For this example, we're using a Baud rate of 9600 for the communication with Arduino board. When using Nexmosphere sensors, the baud rate is always 115200\.
+Most sensors only need these three fields:
 
-Also note, both Arduino board and Nexmosphere controller are using USB port, please make sure the media player you use comes with USB port.
+- **Name** \- Any name that helps you recognize the sensor.
+- **COM port** \- The serial port the sensor is plugged into. Each system names its ports differently:
+- **Windows** \- Usually "COM" and a number, such as "COM3".
+- **Linux** \- Usually something like "/dev/ttyUSB0" or "/dev/ttyACM0".
+- **BrightSign** \- Usually "1" or "2".
+- **OptiSigns Android Stick** \- Usually "USB0".
+- **Baud rate** \- The speed the sensor communicates at, from its documentation. The default is 9600, which is what the Arduino board in our example uses. Nexmosphere controllers always use 115200\.
 
-The other options (Data Bits, Stop Bits, Parity, Flow Controls, Receive Line Ending (EOL), Receive Encoding) are highly advanced and **are best left at default** unless your device specifies otherwise.
+Leave **Data bits**, **Stop bits**, **Parity**, **Flow Controls**, **Receive Line Ending (EOL)** and **Receive Encoding** at their defaults unless your sensor's documentation says otherwise. Click **Save**.
 
-**Save** the connection once the configuration is complete and then it is ready for use.
+To find the COM port, open the OptiSigns side menu on the player, select **Trigger Event Viewer** and click **Show** next to **Available Serial Ports**. The viewer lists the port the sensor is on.
 
-| **NOTE:** If you wish to set up custom commands to send to your sensor now, see the ***Set Up Custom Sensor Commands*** section of this guide. |
+![The player's Trigger Event Viewer showing Sensor port: COM3 - not open under Available Serial Ports](https://support.optisigns.com/hc/article_attachments/58344227150483)
+
+---
+
+## Create a Lift and Learn App
+
+Your sensor rules live in a **Lift and Learn** app. Go to **Engage** and click **New App**.
+
+![Engage page with the New App button highlighted in the left sidebar](https://support.optisigns.com/hc/article_attachments/58344214598931)
+
+Select **Lift and Learn** in the list on the left, then click **Build**.
+
+![Engage new app window with Lift and Learn selected and the Build button highlighted](https://support.optisigns.com/hc/article_attachments/58344214599443)
+
+The build form opens.
+
+![Lift and Learn build form with Name, Change content, Play for at least, Rest for and the Play rules table](https://support.optisigns.com/hc/article_attachments/58344214601875)
+
+- **Name** \- A name for this app, shown in your assets lists.
+- **Change content** \- How quickly the screen switches when a rule fires: **Immediately**, or after a **Delay** in milliseconds.
+- **Play for at least** \- When a rule fires, its content plays for at least this many seconds. The default of 3 seconds keeps the screen from flickering when the sensor fires often.
+- **Rest for** \- When no rule is firing, the screen goes back to its regular content for at least this many seconds. The default is 3 seconds.
+
+### Play Rules
+
+Each row of **Play rules** says what to play when the sensor sends a certain message. Click **Add Rule** to add more rows; there is no limit.
+
+- **Effective Time** \- The hours and days the rule is active: **every day**, **every weekday**, weekends, or a **Custom** schedule.
+- **If Detected** \- The sensor message that fires the rule.
+- **Tag picked up** \- A product is lifted off the sensor. Fills in the Nexmosphere message XR\[PU001].
+- **Tag placed back** \- A product is put back on the sensor. Fills in the Nexmosphere message XR\[PB001].
+- **Full command** \- Type the sensor's whole message yourself.
+- **Play Content** \- What happens when the rule fires: play an **Asset** or a **Playlist**, or **Stop Playing**.
+- **Commands** \- Commands to send to other devices when the rule fires. Most sensor setups don't need this. See [Send Commands to Other Devices](#SendCommandsToOtherDevices).
+- **Action** \- Move the rule up or down in the list, or remove it.
+
+![Play rules row with the If Detected list open showing Tag picked up, Tag placed back and Full command](https://support.optisigns.com/hc/article_attachments/58344214603283)
+
+For a sensor that sends values rather than fixed messages, click the **\<\>** button next to **If Detected**. It opens a **JavaScript** editor where you can process the incoming data, for example to pull the temperature out of the Arduino's message and fire the rule above 30°C. Click **Update** to keep your code.
+
+![JavaScript editor with the default process(value) function and Close and Update buttons](https://support.optisigns.com/hc/article_attachments/58344227155603)
+
+### Find Your Sensor's Messages
+
+We strongly recommend copying the exact message your sensor sends into **If Detected**. On the player, open the OptiSigns side menu and select **Trigger Event Viewer**.
+
+![The player's side menu with Trigger Event Viewer circled](https://support.optisigns.com/hc/article_attachments/58344227157011)
+
+When the sensor is connected, the viewer shows its COM port. Trigger the sensor, for example by lifting a product, and its message appears under **Live events**. Choose **Full command** in **If Detected** and type the message exactly as shown. It is case\-sensitive. This is the easiest way to get the messages of sensors other than Nexmosphere; your sensor's manufacturer may also list them.
+
+### Assign the App to Screens
+
+When your rules are ready, click **Assign**. This saves the app. Under **Screen Configuration**, set **Target** to **Screens** or **Tags**, pick the screens or tags whose players have the sensor connected, and click **Push**.
+
+![Assign step with Screen Configuration, Target set to Screens and a screen picker](https://support.optisigns.com/hc/article_attachments/58344214609683)
+
+---
+
+## Turn On the Sensor Add\-on for a Screen
+
+Last, tell the screen which sensor connection and app to use. Go to **Screens** and click **Edit** on the screen the sensor is connected to. Make sure its regular content is set: this is what plays when no rule is firing. In our example it is the safety notice that shows the live temperature. Then click **Advanced**.
+
+![Edit Screen window with the Advanced section highlighted](https://support.optisigns.com/hc/article_attachments/58344227159059)
+
+Click **More**. Next to **Sensor Add\-on**, click **Activate**.
+
+![Edit Screen more settings with the Activate button next to Sensor Add-on highlighted](https://support.optisigns.com/hc/article_attachments/58344214612371)
+
+More settings appear:
+
+- **Sensor Add\-on** \- The Lift and Learn app to use. Click **Change** to pick another one.
+- **COM Connection** \- The serial connection you created in the first part.
+- **COM Command Template** \- A set of commands to send to other devices. Leave it empty if you only read from the sensor.
+
+Click **Save**. Now connect the sensor to the player and you are ready to go. In our example, the screen shows the temperature in real time and switches to the overheat alert when it goes above 30°C.
+
+| **NOTE** |
 | --- |
-
- 
-
----
-
-## **2\. Set Up IoT sensor via Lift and Learn**
-
-The IoT sensor is configured through our **Engage** tab. Click **New App,** then find **Lift and Learn**.
-
-**EDITOR’S NOTE — Engage has been redesigned. The builder now starts from the "New App" button in the Engage sidebar, and the wizard runs Category \-\> Select App \-\> Build \-\> Assign. (delete before publishing)**
-
-![The Engage page with the New App button highlighted in the left sidebar.](https://support.optisigns.com/hc/article_attachments/55404711439379)
-
- 
-
-Once you've selected Lift and Learn, click **Build.**
-
-![Engage app picker with Lift and Learn selected and the Build button highlighted.](https://support.optisigns.com/hc/article_attachments/55404728360595)
-
- 
-
-![The Lift and Learn build form: Name, Change content, Play for at least, Rest for, and the Play rules table.](https://support.optisigns.com/hc/article_attachments/55404728362899)
-
-| **NOTE:** In the case of custom commands, these are often device specific. Your user manual may have several basic commands. More commands can be determined through OptiSigns; however, the rest of the setup process will need to be completed first. |
-| --- |
-
-- **Name:** This is an internally facing name that will help you organize your IoT devices. Type whatever you wish.
-- **Change Content:** Switch between "Immediately" and a "Delay" of your choice in milliseconds.
-- **Play for at least:** When triggered, the app will play the content corresponding to the play rule for as many seconds as you select here. We recommend keeping this at 3 seconds to give a smoother experience, just in case the triggering events are met frequently.
-- **Rest for:** When the triggering condition is not met, the device will resume playing the content assigned to it for this number of seconds. We recommend keeping this at 3 seconds to give a smoother experience, just in case the triggering events are met frequently.
-- **Play Rules:** Set content you want to play when the corresponding trigger event fires.
-	- **Effective Time:** Determines the time at which the IoT sensor is active. You can select times and days of the week, or a customized schedule.
-	- **If Detected:** Sets the command trigger for the rule. This can be one of two preset options, or a custom command. This is a command *received* from the sensor.
-		- **Tag picked up:** If something is placed on the sensor and then picked up, this will trigger the rule. This gives a Default value specifically for Nexmosphere sensors. Please see the below sectionto get the exact command for your sensor.
-		- **Tag placed back:** If something is put down on the sensor, this will trigger the rule. This gives a Default value made for Nexmosphere sensors. Please see the below section to get the exact command for your sensor.
-		- **Full Command:** A custom command can be input below.
-	- **"\<\>":** A Javascript\-based function where you can apply the needed logic to process the incoming command and derive the needed result. In the below example, the Ardunio board will send the temperature data from the sensor in a string, the processing rule extracts the temperature value and determine when the "TOOHOT30" custom command triggers the event. This is Disabled if "If Detected" is set to "Full command".
-
-![The processing-rule code editor with a default process(value) function, and Close and Update buttons.](https://support.optisigns.com/hc/article_attachments/55404728364307)
-
-- **Play Content:** Determines what content plays (or stops) when trigger conditions are met. Options are "Asset," "Playlist," or "Stop Playing."
-- **Commands:** Allows you to send out commands to sensors instead of just receiving them. If you're using a typical IoT sensor, **you most likely won't need to use this**. These are typically used for other types of devices, such as atmospheric lighting or speakers. These commands are created in the "Commands" section of the "External Communications (RS232\)" section from before. We will be returning to this later in the article.
-- **Action:** Allows you to move a Rule's place in the list, or delete them.
-- **Add Rule:** Allows the creation of more rules, with no maximum. These can be deleted or organized via the Action setting.
-
-We ***strongly recommend*** obtaining a string command and inputting it into the **Play Rules**section. This will reduce or eliminate any potential issues.
-
-To do this, boot up your screen and navigate to the OptiSigns main menu. Scroll down until you see **Trigger Event Viewer**.
-
-![The player's on-screen menu with Trigger Event Viewer circled.](https://support.optisigns.com/hc/article_attachments/42985157371027)
-
-When your sensor is properly configured, you will be able to see it mapped to a COM port. By placing pressure on the sensor, a **string** will appear on the right side of your screen. By typing this **case\-sensitive** string into your **If Detected** area, your issues will likely resolve.
-
-![A Play rules row with If Detected set to Full command, beside the code-editor button.](https://support.optisigns.com/hc/article_attachments/55404711448595)
-
-This is the easiest way to get these command strings for non\-Nexmosphere brand sensors. You can also find these command strings by looking at your manufacturer's website.
-
-Once you've got everything set up to your liking, hit **Assign** to move to the next step.
+| **External COM**, just below **Sensor Add\-on**, is for sending commands out to another device over a second serial connection. Leave it unchecked unless you need it. |
 
 ---
 
-## **3\. Assign the IoT Sensor Add\-on app to a Screen**
+## Send Commands to Other Devices
 
-There are two options for assigning your Sensor Add\-On to a screen.
+A rule can also send a command to another device, such as a light or a speaker, when it fires. Regular sensor setups don't need this.
 
-### Option 1: Through Lift and Learn
+Go to **External Communications (RS232\)**, open the **Commands** tab and click **Add New**.
 
-![The wizard's Assign step: Screen Configuration, with Target set to Screens and a screen picker.](https://support.optisigns.com/hc/article_attachments/55404711451667)
+![External Communications (RS232) page on the Commands tab with the tab highlighted](https://support.optisigns.com/hc/article_attachments/58344214613011)
 
-Once you've created the parameters for your IoT sensor, you can assign it directly to one of your screens. There are two options:
+![Add Command window with Name, Encoding, Value and Line Ending (EOL) fields](https://support.optisigns.com/hc/article_attachments/58344214614163)
 
-- **Target \-** Select between Screens and Tags. Selecting one or the other will change the next option to either Screens or Tags, depending on which you select here.
-- **Screens / Tags** \- Select which screen or tag will be associated with the sensor. This determines where your content will appear.
+- **Name** \- The name you pick the command by later.
+- **Encoding** \- How the value is sent: **ascii** or **hex**.
+- **Value** \- The command itself, from the device's documentation.
+- **Line Ending (EOL)** \- What is sent after the value: **None**, **CR**, **LF** or **CR\+LF**. The default is **CR\+LF**.
 
-### Option 2: Through the Edit Screen Menu
+Click **Save**. Then open your Lift and Learn app in **Engage**, and in the rule's **Commands** column, choose the command from the list.
 
-You can also assign your completed Sensor app to a screen through the [Edit Screen Menu.](https://support.optisigns.com/hc/en-us/articles/360048914673-Edit-Screen-What-does-each-option-do)
+![Play rules row with the Commands list open below Select commands](https://support.optisigns.com/hc/article_attachments/58344214615443)
 
-To get there, go to Screen Management and click Edit the screen you want to add this Add\-on to.
-
-Click **Advanced** **→** **More** **→** **Sensor Add\-on → Activate** to open up more options.
-
- 
-
-![The Edit Screen dialog with the Advanced section highlighted, below Operational Schedule and Background Music.](https://support.optisigns.com/hc/article_attachments/55404728370835)
-
-![Edit Screen advanced settings with the Activate button on the Sensor Add-on row highlighted.](https://support.optisigns.com/hc/article_attachments/55404711454355)
-
-- **Sensor Add\-on \-** This is the IoT Sensor Add\-on we created earlier. You can cycle through your created apps here.
-- **Sensor COM Connection** \- This is the serial communication channel we created in the first step. Select it here!
-- **Sensor Commands Template \-** This sets an external command template. If you're using an IoT sensor, you **should not need to use this device**.
-- **External COM \-** This for when you need to send a command out. Most users will want to leave this unchecked.
-
-On the screen, you should also select the standard content that should be played on the screen in the normal, in this case we use the "Heat Sensor \- Normal" asset that display the standard content and also data from temperature sensor in real time.
-
-Once IoT Sensor Addon is activated, you can assign the IoT sensor Add\-on app that was created earlier, in this case it is called "Sensor". And also select the sensor connection that was created in the first step, in this case it is "Arduino \- Win". Since we are only receiving commands from sensors, we will leave the sensor commands template as "None"
-
- 
+When that rule fires, the player sends the command to the device.
 
 ---
 
-## **Advanced Settings**
+## Contact Support
 
-| **Use Case** |
-| --- |
-| In special cases when you need to send commands back to external devices, such as a light source or speaker, these options are for you. These options are not needed for those using ordinary IoT sensor devices. |
-
-First, navigate to **External Communications (RS232\) → Add New**
-
-![External Communications (RS232) page with the Commands tab highlighted.](https://support.optisigns.com/hc/article_attachments/55404728374931)
-
-This screen will come up:
-
-![The Add Command dialog with Name, Encoding, Value and Line Ending (EOL) fields.](https://support.optisigns.com/hc/article_attachments/55404728376595)
-
-Here you'll see four options:
-
-- **Name \-** What you'll call this command. This comes out in the form of a Tag.
-- **Encoding** \- The type of coding being sent to your device. Choose between "ascii" and "hex."
-- **Value** \- The actual command string being input. These will vary depending on use case and device.
-- **Line Ending (EOL)** \- The code for your line ending. Options are "None," "CR," "LF," and "CR \+ LF." We recommend leaving it at "CR\+LF."
-
-Once you've configured your Command, press **Save**.
-
-Next, navigate back to **Lift and Learn** and click on your IoT app to edit it. Click the empty box under **"Commands"** and you should be able to select your tag:
-
-![A Play rules row with the command tag Temperature Control selected in the Commands column.](https://support.optisigns.com/hc/article_attachments/32208926902675)
-
-As long as everything is configured correctly, this will allow you to send commands to external devices.
+Visit the [OptiSigns Help Center](https://support.optisigns.com/hc/en-us) or contact [support@optisigns.com](mailto:support@optisigns.com) for additional help with the IoT Sensor Add\-on.
 
 ---
 
-**That's all!**
+## Related Articles
 
-Now you have completed all the needed configurations to use the IoT sensors add\-on, just connect the sensors and controller to your screen(media player), then you are ready to go. In this case, the screen will play the standard content like the one on the left with real time data from the temperature sensor, and when the temperature surpasses 30 degrees in Celsius, it will trigger the overheat content on the screen like the one on the right. 
-
-![Two signage screens side by side: a safety notice with live sensor temperature, and a red Equipment Overheated alert.](https://support.optisigns.com/hc/article_attachments/13110301584531)
-
-If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
+- [Event logging and analytics for External Communication(RS\-232\)](https://support.optisigns.com/hc/en-us/articles/17342932920211?ref=related)
+- [AI Camera App \- Quick Start](https://support.optisigns.com/hc/en-us/articles/27690296225555?ref=related)
+- [Audience Intelligence (AI Camera) FAQs](https://support.optisigns.com/hc/en-us/articles/360058259834?ref=related)
+- [How to use the QR Scan\-to\-Interact (Touchless QR) app](https://support.optisigns.com/hc/en-us/articles/8899727608083?ref=related)
+- [How to use Kiosk Lite (formerly known as Interactive Kiosk app)](https://support.optisigns.com/hc/en-us/articles/360053993934?ref=related)

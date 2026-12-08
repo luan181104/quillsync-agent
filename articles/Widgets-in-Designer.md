@@ -2,7 +2,7 @@
 title: "Widgets in Designer"
 article_id: 42436941395475
 source_url: https://support.optisigns.com/hc/en-us/articles/42436941395475-Widgets-in-Designer
-updated_at: 2026-12-04T20:40:17Z
+updated_at: 2026-12-07T20:01:44Z
 ---
 
 # Widgets in Designer
