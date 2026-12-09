@@ -2,7 +2,7 @@
 title: "How to Use the CountUp App"
 article_id: 360041222994
 source_url: https://support.optisigns.com/hc/en-us/articles/360041222994-How-to-Use-the-CountUp-App
-updated_at: 2026-12-07T18:20:38Z
+updated_at: 2026-12-08T22:50:40Z
 ---
 
 # How to Use the CountUp App

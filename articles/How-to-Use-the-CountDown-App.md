@@ -2,7 +2,7 @@
 title: "How to Use the CountDown App"
 article_id: 360041638433
 source_url: https://support.optisigns.com/hc/en-us/articles/360041638433-How-to-Use-the-CountDown-App
-updated_at: 2026-12-07T20:02:09Z
+updated_at: 2026-12-08T23:17:25Z
 ---
 
 # How to Use the CountDown App

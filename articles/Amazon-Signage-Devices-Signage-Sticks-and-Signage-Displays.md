@@ -2,7 +2,7 @@
 title: "Amazon Signage Devices: Signage Sticks and Signage Displays"
 article_id: 34087061669523
 source_url: https://support.optisigns.com/hc/en-us/articles/34087061669523-Amazon-Signage-Devices-Signage-Sticks-and-Signage-Displays
-updated_at: 2026-12-07T17:12:08Z
+updated_at: 2026-12-08T23:09:28Z
 ---
 
 # Amazon Signage Devices: Signage Sticks and Signage Displays

@@ -2,7 +2,7 @@
 title: "OptiSigns Pro Player Advanced Features"
 article_id: 35577511423635
 source_url: https://support.optisigns.com/hc/en-us/articles/35577511423635-OptiSigns-Pro-Player-Advanced-Features
-updated_at: 2026-12-07T21:32:17Z
+updated_at: 2026-12-08T23:31:51Z
 ---
 
 # OptiSigns Pro Player Advanced Features

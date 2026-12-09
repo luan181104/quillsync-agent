@@ -2,7 +2,7 @@
 title: "Where to Buy OptiSigns Devices"
 article_id: 32129032857875
 source_url: https://support.optisigns.com/hc/en-us/articles/32129032857875-Where-to-Buy-OptiSigns-Devices
-updated_at: 2026-12-07T17:13:19Z
+updated_at: 2026-12-08T23:26:03Z
 ---
 
 # Where to Buy OptiSigns Devices

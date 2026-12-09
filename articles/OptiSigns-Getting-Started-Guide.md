@@ -2,7 +2,7 @@
 title: "OptiSigns - Getting Started Guide"
 article_id: 18823504383891
 source_url: https://support.optisigns.com/hc/en-us/articles/18823504383891-OptiSigns-Getting-Started-Guide
-updated_at: 2026-12-04T22:33:40Z
+updated_at: 2026-12-08T23:06:48Z
 ---
 
 # OptiSigns - Getting Started Guide

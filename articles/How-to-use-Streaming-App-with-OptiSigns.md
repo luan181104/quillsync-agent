@@ -2,7 +2,7 @@
 title: "How to use Streaming App with OptiSigns"
 article_id: 16364134190355
 source_url: https://support.optisigns.com/hc/en-us/articles/16364134190355-How-to-use-Streaming-App-with-OptiSigns
-updated_at: 2026-12-04T22:32:54Z
+updated_at: 2026-12-08T23:04:56Z
 ---
 
 # How to use Streaming App with OptiSigns
