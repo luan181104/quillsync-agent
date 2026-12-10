@@ -2,7 +2,7 @@
 title: "What happen if internet connection is lost?"
 article_id: 360016376793
 source_url: https://support.optisigns.com/hc/en-us/articles/360016376793-What-happen-if-internet-connection-is-lost
-updated_at: 2026-09-10T15:27:50Z
+updated_at: 2026-12-10T14:31:15Z
 ---
 
 # What happen if internet connection is lost?
@@ -29,4 +29,14 @@ These changes will be cached, when the device comes online, it will receive the 
 
  
 
-If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com)
+If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com) 
+
+---
+
+## Related Articles
+
+- [Whitelist OptiSigns IP Addresses \& Ports](https://support.optisigns.com/hc/en-us/articles/360047275934?ref=related)
+- [Why Does My Screen Show as "Offline" on the Web Portal?](https://support.optisigns.com/hc/en-us/articles/360016484473?ref=related)
+- [Show Offline Indicator Feature](https://support.optisigns.com/hc/en-us/articles/12498801963027?ref=related)
+- [OptiStick Troubleshooting Guide](https://support.optisigns.com/hc/en-us/articles/40147900639891?ref=related)
+- [How to get the MAC Address on your media player](https://support.optisigns.com/hc/en-us/articles/8099928867475?ref=related)

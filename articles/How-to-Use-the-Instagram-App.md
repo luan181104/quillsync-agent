@@ -2,7 +2,7 @@
 title: "How to Use the Instagram App"
 article_id: 360016388733
 source_url: https://support.optisigns.com/hc/en-us/articles/360016388733-How-to-Use-the-Instagram-App
-updated_at: 2026-10-30T20:24:26Z
+updated_at: 2026-12-10T00:52:38Z
 ---
 
 # How to Use the Instagram App
@@ -131,6 +131,16 @@ The **Select Asset** window will open. Search for your Instagram app, click it, 
 Back in **Edit Screen**, hit **Save**. Your Instagram posts will now display on your screen.
 
 Your Instagram app can also be displayed in a Playlist or Schedule, or as one zone of a [Split Screen](https://support.optisigns.com/hc/en-us/articles/360026559573).
+
+---
+
+## Related Articles
+
+- [How to Set up an Instagram Business/Creator account](https://support.optisigns.com/hc/en-us/articles/360051745633?ref=related)
+- [How to Use the Instagram Business App](https://support.optisigns.com/hc/en-us/articles/360051495193?ref=related)
+- [How to Use the Facebook Page App](https://support.optisigns.com/hc/en-us/articles/360023848334?ref=related)
+- [How to Moderate Your Social Media Feeds](https://support.optisigns.com/hc/en-us/articles/4403015887763?ref=related)
+- [How to Use the LinkedIn App](https://support.optisigns.com/hc/en-us/articles/4406180781203?ref=related)
 
 ### That’s all!
 

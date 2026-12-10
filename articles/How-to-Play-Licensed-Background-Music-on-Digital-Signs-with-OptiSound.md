@@ -2,7 +2,7 @@
 title: "How to Play Licensed Background Music on Digital Signs with OptiSound"
 article_id: 40671590645651
 source_url: https://support.optisigns.com/hc/en-us/articles/40671590645651-How-to-Play-Licensed-Background-Music-on-Digital-Signs-with-OptiSound
-updated_at: 2026-10-14T21:03:18Z
+updated_at: 2026-12-09T16:45:02Z
 ---
 
 # How to Play Licensed Background Music on Digital Signs with OptiSound
@@ -44,7 +44,7 @@ With OptiSound, you can stream curated background music legally in commercial en
 - OptiSound Add\-on
 	- Standard Plan: $15\.00/zone/month
 	- Pro Plan: $25\.00/zone/month
-- An Android, OptiSigns Pro/ProMax, or Apple TV device
+- An Android, OptiSigns Pro/ProMax, or Apple TV device, or a Windows, Mac or Linux computer running OptiSigns 5\.7\.2 or later
 - Speaker / audio set up with bluetooth or wired connection capabilities
 - An **Owner** or **Super Admin** login, to open the **OptiSound** tab
 
@@ -176,6 +176,16 @@ To play the music through your business’s sound system you can either:
 - Pair the device via **Bluetooth** to your speaker setup.
 
 Double\-check your device’s audio output settings to make sure it matches your connection type.
+
+---
+
+## Related Articles
+
+- [Push Contents to your Screens](https://support.optisigns.com/hc/en-us/articles/18988049363859?ref=related)
+- [How to Manage and Edit Your Playlist Settings](https://support.optisigns.com/hc/en-us/articles/28295074995859?ref=related)
+- [How to Use Overlay layers with OptiSigns](https://support.optisigns.com/hc/en-us/articles/360050602413?ref=related)
+- [Making a Video Wall with OptiSigns (Video Wall App)](https://support.optisigns.com/hc/en-us/articles/33382537925267?ref=related)
+- [How to Use the OptiSigns Mobile Admin App](https://support.optisigns.com/hc/en-us/articles/30003143806099?ref=related)
 
 ### That’s all!
 

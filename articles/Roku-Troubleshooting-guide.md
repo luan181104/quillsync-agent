@@ -2,7 +2,7 @@
 title: "Roku Troubleshooting guide"
 article_id: 28421615261971
 source_url: https://support.optisigns.com/hc/en-us/articles/28421615261971-Roku-Troubleshooting-guide
-updated_at: 2026-09-10T09:51:05Z
+updated_at: 2026-12-10T16:36:12Z
 ---
 
 # Roku Troubleshooting guide

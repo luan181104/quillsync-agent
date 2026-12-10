@@ -2,7 +2,7 @@
 title: "Roku Release Notes & Limitation"
 article_id: 360042143333
 source_url: https://support.optisigns.com/hc/en-us/articles/360042143333-Roku-Release-Notes-Limitation
-updated_at: 2026-07-30T14:35:18Z
+updated_at: 2026-12-10T12:26:44Z
 ---
 
 # Roku Release Notes & Limitation

@@ -47,14 +47,6 @@
     "source_url": "https://support.optisigns.com/hc/en-us/articles/360016254994-How-to-Display-Vimeo-Videos-with-OptiSigns",
     "updated_at": "2026-11-25T18:10:02Z"
   },
-  "360049875794": {
-    "hash": "cac7b2b99c1a2cde62249775be9252d8627e4678cc7002b038bf517a709c6b29",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360049875794howtousethefoll-gpd3fnh2d6fk",
-    "path": "articles/How-to-Use-the-Follow-Us-App.md",
-    "slug": "How-to-Use-the-Follow-Us-App",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/360049875794-How-to-Use-the-Follow-Us-App",
-    "updated_at": "2026-11-25T18:07:35Z"
-  },
   "360041638433": {
     "hash": "7e66c59f3dba41b9db102615d95c6de65740dfafa525370a429f34588d9bc418",
     "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360041638433howtousethecoun-6vkh7tn7ll77",
@@ -70,22 +62,6 @@
     "slug": "How-to-Use-the-Google-Reviews-App",
     "source_url": "https://support.optisigns.com/hc/en-us/articles/360037463934-How-to-Use-the-Google-Reviews-App",
     "updated_at": "2026-11-25T18:09:25Z"
-  },
-  "360049518313": {
-    "hash": "2b92f57ca39465644d80d8448ac6ec4a3853935ff31f8d40a02442143c5b344d",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360049518313howtousethegoog-2ddf2fbdnekt",
-    "path": "articles/How-to-Use-the-Google-Drive-App.md",
-    "slug": "How-to-Use-the-Google-Drive-App",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/360049518313-How-to-Use-the-Google-Drive-App",
-    "updated_at": "2026-11-25T18:08:09Z"
-  },
-  "360049159814": {
-    "hash": "96cfa5fb9b8e251dd221b573ecbddac21925c4cbe84a85cb7ac743eb8fc4eb0b",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360049159814howtousethewall-yh4xwuq3o8uq",
-    "path": "articles/How-to-Use-the-Walls-io-App.md",
-    "slug": "How-to-Use-the-Walls-io-App",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/360049159814-How-to-Use-the-Walls-io-App",
-    "updated_at": "2026-11-25T18:07:55Z"
   },
   "360041587014": {
     "hash": "b4631874749e06a7dd9433aa2a1e7c0ca9d045915f15c4277ba979b118db69e9",
@@ -399,70 +375,6 @@
     "source_url": "https://support.optisigns.com/hc/en-us/articles/360046859534-How-to-Use-the-Twitch-App",
     "updated_at": "2026-11-25T18:08:25Z"
   },
-  "360047499893": {
-    "hash": "714853b823d0cf43a00287fc327261966c4e109a983a7dcf86060a9dadba5bd2",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360047499893howtousegooglet-848ay04ibi2k",
-    "path": "articles/How-to-use-Google-Traffic-App.md",
-    "slug": "How-to-use-Google-Traffic-App",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/360047499893-How-to-use-Google-Traffic-App",
-    "updated_at": "2026-11-25T18:08:21Z"
-  },
-  "360047501233": {
-    "hash": "e71756be4436249dade36bdf375e3ac178057127afb99cde18a3b45fcb8c6239",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360047501233howtouseinstagr-hbnskn12wyhx",
-    "path": "articles/How-to-use-Instagram-Counter-App.md",
-    "slug": "How-to-use-Instagram-Counter-App",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/360047501233-How-to-use-Instagram-Counter-App",
-    "updated_at": "2026-11-25T18:08:18Z"
-  },
-  "360048660813": {
-    "hash": "dc948d21a9b8dd9618d5797e361e3846bf06bf8aa99eda890a6a23ff7d66492e",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360048660813howtousefaceboo-9bnu0vo9a2m8",
-    "path": "articles/How-to-use-Facebook-Live-Stream-App.md",
-    "slug": "How-to-use-Facebook-Live-Stream-App",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/360048660813-How-to-use-Facebook-Live-Stream-App",
-    "updated_at": "2026-11-25T18:08:14Z"
-  },
-  "360049155994": {
-    "hash": "39d93ba726e882b37975b24606be4f3c0a84fe0413bcbb5570efa93d856d2940",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360049155994howtousemarketi-m87x6foxw596",
-    "path": "articles/How-to-use-Market-Index-App.md",
-    "slug": "How-to-use-Market-Index-App",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/360049155994-How-to-use-Market-Index-App",
-    "updated_at": "2026-11-25T18:08:05Z"
-  },
-  "360049919933": {
-    "hash": "2605970c6a599666d551180e4ebbf0ad9519f5a0941fd52f9c0fe81288d5a542",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360049919933howtousethecryp-k3pk64ithtfw",
-    "path": "articles/How-to-Use-the-Crypto-Index-Crypto-Exchange-App.md",
-    "slug": "How-to-Use-the-Crypto-Index-Crypto-Exchange-App",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/360049919933-How-to-Use-the-Crypto-Index-Crypto-Exchange-App",
-    "updated_at": "2026-11-25T18:08:02Z"
-  },
-  "360049156234": {
-    "hash": "31f28e7df0de5dabe426e1a54ce33165d68a0edff84b09a69d7cf4f000fc2c31",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360049156234howtousethecurr-sio0c3qvi8va",
-    "path": "articles/How-to-Use-the-Currency-Exchange-App.md",
-    "slug": "How-to-Use-the-Currency-Exchange-App",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/360049156234-How-to-Use-the-Currency-Exchange-App",
-    "updated_at": "2026-11-25T18:07:58Z"
-  },
-  "360050664913": {
-    "hash": "5765db9319584714b731890ef88091a203fc29d06d904b72247d792d490b319d",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360050664913howtousegooglet-voibpoovs9wm",
-    "path": "articles/How-to-use-Google-Trends-App.md",
-    "slug": "How-to-use-Google-Trends-App",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/360050664913-How-to-use-Google-Trends-App",
-    "updated_at": "2026-11-25T18:07:51Z"
-  },
-  "360049872414": {
-    "hash": "6233edaa0c8767e0b54b626bf6961e366f9e2dbda28092defefe144f925a97f6",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360049872414howtousefaceboo-dvoc3ks2ozzc",
-    "path": "articles/How-to-use-Facebook-Video-App.md",
-    "slug": "How-to-use-Facebook-Video-App",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/360049872414-How-to-use-Facebook-Video-App",
-    "updated_at": "2026-11-25T18:07:39Z"
-  },
   "360052827713": {
     "hash": "9c48bffb96bd757ee341525e29193eaa00c415abd45f31a15c55949ab99ac17d",
     "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360052827713howtousetheflas-hkao2q1akp93",
@@ -480,12 +392,12 @@
     "updated_at": "2026-12-01T04:08:56Z"
   },
   "58092679349907": {
-    "hash": "09fadd65e36fba9e2743ab2938665e000d32537b826a13e7f84927e45eeda002",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/58092679349907howtousethe25-7pl8zxayv8hy",
+    "hash": "fb20387669d77d9a37ed716f71ca8626cfba281839e80b1e58ab78a1ed007c95",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/58092679349907howtousethe25-mbugvz7l80q8",
     "path": "articles/How-to-Use-the-25Live-App.md",
     "slug": "How-to-Use-the-25Live-App",
     "source_url": "https://support.optisigns.com/hc/en-us/articles/58092679349907-How-to-Use-the-25Live-App",
-    "updated_at": "2026-12-08T22:59:42Z"
+    "updated_at": "2026-12-09T18:21:27Z"
   },
   "57946980891027": {
     "hash": "ab20af7e1fe590b036d70f91be1adb9b84428cfb90df7cbb20bd00e19380e574",
@@ -520,12 +432,12 @@
     "updated_at": "2026-12-04T22:27:29Z"
   },
   "1500012522362": {
-    "hash": "caaa293dcf68066790e1b7274c28a412ab4166d887351ff81585dbf8e32206bd",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/1500012522362howtousetheweb-i158gknwbefx",
+    "hash": "717b9dd4ddbf205b0e62dce58f31e0ca598c1269b4f3eb4e5fa08e52e1b5ec57",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/1500012522362howtousetheweb-0oi5c844pc2q",
     "path": "articles/How-to-Use-the-Web-Scripting-App.md",
     "slug": "How-to-Use-the-Web-Scripting-App",
     "source_url": "https://support.optisigns.com/hc/en-us/articles/1500012522362-How-to-Use-the-Web-Scripting-App",
-    "updated_at": "2026-12-03T20:41:16Z"
+    "updated_at": "2026-12-09T16:45:04Z"
   },
   "18823504383891": {
     "hash": "e560d40c005ee606362b5ad127e7a50df86f6dbee8977862636aaed682b72df0",
@@ -744,12 +656,12 @@
     "updated_at": "2026-12-08T23:31:51Z"
   },
   "13097501958291": {
-    "hash": "3895a81b44861e9b5cb3135f6c96dfc2ba46abdcdb91581a5f4f80397deace65",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/13097501958291optisignsiots-krubc44ha3f0",
+    "hash": "4b6079297a36fad15a622a523726cd42f42ace1d054ac547214b8942027c8d29",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/13097501958291optisignsiots-76c9iopqh43e",
     "path": "articles/OptiSigns-IoT-Sensor-Add-on-Quick-Start.md",
     "slug": "OptiSigns-IoT-Sensor-Add-on-Quick-Start",
     "source_url": "https://support.optisigns.com/hc/en-us/articles/13097501958291-OptiSigns-IoT-Sensor-Add-on-Quick-Start",
-    "updated_at": "2026-12-07T21:30:16Z"
+    "updated_at": "2026-12-09T17:17:19Z"
   },
   "1500000493782": {
     "hash": "d280438ade3808072b11257f213bf7790bac25ec79e4e41441089403301cb09e",
@@ -798,5 +710,93 @@
     "slug": "Connect-ChatGPT-Claude-and-Grok-to-OptiSigns-Digital-Signage-with-AI-Connector",
     "source_url": "https://support.optisigns.com/hc/en-us/articles/56987330525587-Connect-ChatGPT-Claude-and-Grok-to-OptiSigns-Digital-Signage-with-AI-Connector",
     "updated_at": "2026-12-08T20:02:36Z"
+  },
+  "1500002383502": {
+    "hash": "22b49ab1aa893c0c7560a45a01d3d676c54d199d4e261c771c5f0cea2aff77b7",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/1500002383502howtoinstallop-djf3rj4ib869",
+    "path": "articles/How-to-install-OptiSigns-as-Screensaver-on-Roku.md",
+    "slug": "How-to-install-OptiSigns-as-Screensaver-on-Roku",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/1500002383502-How-to-install-OptiSigns-as-Screensaver-on-Roku",
+    "updated_at": "2026-12-10T17:19:36Z"
+  },
+  "360016484473": {
+    "hash": "12c0cee91711346d86cb37d2b711d2b78c647360967db9980120f7c5a4c6bc90",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360016484473whydoesmyscreen-2psly8rt6thg",
+    "path": "articles/Why-Does-My-Screen-Show-as-Offline-on-the-Web-Portal.md",
+    "slug": "Why-Does-My-Screen-Show-as-Offline-on-the-Web-Portal",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/360016484473-Why-Does-My-Screen-Show-as-Offline-on-the-Web-Portal",
+    "updated_at": "2026-12-10T16:56:50Z"
+  },
+  "28421615261971": {
+    "hash": "0317229aacc2809069d45f8a035f06d412ce5a8615f2a935d7b5f836e29f5066",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/28421615261971rokutroublesh-a8ucuddezm96",
+    "path": "articles/Roku-Troubleshooting-guide.md",
+    "slug": "Roku-Troubleshooting-guide",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/28421615261971-Roku-Troubleshooting-guide",
+    "updated_at": "2026-12-10T16:36:12Z"
+  },
+  "360016376793": {
+    "hash": "75c202f22a1a5268dcf207677c00224ca6d3fcce4da6737861934a31ebdb08c2",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360016376793whathappenifint-d6oozfh0k0xf",
+    "path": "articles/What-happen-if-internet-connection-is-lost.md",
+    "slug": "What-happen-if-internet-connection-is-lost",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/360016376793-What-happen-if-internet-connection-is-lost",
+    "updated_at": "2026-12-10T14:31:15Z"
+  },
+  "360042143333": {
+    "hash": "ea252794b61cf3cf373d788b32b5757adb3486eda76522057d7546f38cafc065",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360042143333rokureleasenote-2etyawuhs4bo",
+    "path": "articles/Roku-Release-Notes-Limitation.md",
+    "slug": "Roku-Release-Notes-Limitation",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/360042143333-Roku-Release-Notes-Limitation",
+    "updated_at": "2026-12-10T12:26:44Z"
+  },
+  "360016388733": {
+    "hash": "0e202d718149b5ca38ab8a7faf51fa3a127822da2a416ee192be3ea707a64bd4",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360016388733howtousetheinst-i5sy9ym4qdmw",
+    "path": "articles/How-to-Use-the-Instagram-App.md",
+    "slug": "How-to-Use-the-Instagram-App",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/360016388733-How-to-Use-the-Instagram-App",
+    "updated_at": "2026-12-10T00:52:38Z"
+  },
+  "8098889840531": {
+    "hash": "01ff9f17dc54487163d06ccc40d8f1f95080e5186acc64f13cdcc3c7e2c4c140",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/8098889840531howtousertspst-aplrairuadn7",
+    "path": "articles/How-to-Use-RTSP-Streams-on-OptiSigns-Devices.md",
+    "slug": "How-to-Use-RTSP-Streams-on-OptiSigns-Devices",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/8098889840531-How-to-Use-RTSP-Streams-on-OptiSigns-Devices",
+    "updated_at": "2026-12-09T17:44:19Z"
+  },
+  "360016174554": {
+    "hash": "7258792eb57adf7ce8402fdf9b1265c3ba892e8fca73693d4dd2ff742ccfa950",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360016174554howtosetupandma-nkwpaqhr3hwm",
+    "path": "articles/How-to-Set-Up-and-Manage-OptiSigns-on-Amazon-FireTV-and-Firesticks.md",
+    "slug": "How-to-Set-Up-and-Manage-OptiSigns-on-Amazon-FireTV-and-Firesticks",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/360016174554-How-to-Set-Up-and-Manage-OptiSigns-on-Amazon-FireTV-and-Firesticks",
+    "updated_at": "2026-12-09T17:39:58Z"
+  },
+  "28026588373139": {
+    "hash": "f919fb43c17864e374709c04a2d0cb540c6620a9530e5e9717cdc0cdd28e3c3e",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/28026588373139howtofixthesc-duxhhdbfg3xo",
+    "path": "articles/How-to-Fix-the-Scaling-Issue-on-OptiSigns-Android-Devices.md",
+    "slug": "How-to-Fix-the-Scaling-Issue-on-OptiSigns-Android-Devices",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/28026588373139-How-to-Fix-the-Scaling-Issue-on-OptiSigns-Android-Devices",
+    "updated_at": "2026-12-09T17:33:15Z"
+  },
+  "1500002042241": {
+    "hash": "241b24d9dfcd9701935bc20167cea6dfb842715b495a35fd284ebdb82b1a6c38",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/1500002042241howtousehdmiot-ok2pfcpg5ug7",
+    "path": "articles/How-to-use-HDMI-Other-Video-Input-Sources-in-with-OptiSigns.md",
+    "slug": "How-to-use-HDMI-Other-Video-Input-Sources-in-with-OptiSigns",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/1500002042241-How-to-use-HDMI-Other-Video-Input-Sources-in-with-OptiSigns",
+    "updated_at": "2026-12-09T17:31:29Z"
+  },
+  "40671590645651": {
+    "hash": "2830a825354faedc1c94680a505ef96b633a15271757823ff5c0e10737fb6888",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/40671590645651howtoplaylice-je6cltl0yzoz",
+    "path": "articles/How-to-Play-Licensed-Background-Music-on-Digital-Signs-with-OptiSound.md",
+    "slug": "How-to-Play-Licensed-Background-Music-on-Digital-Signs-with-OptiSound",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/40671590645651-How-to-Play-Licensed-Background-Music-on-Digital-Signs-with-OptiSound",
+    "updated_at": "2026-12-09T16:45:02Z"
   }
 }
