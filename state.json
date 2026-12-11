@@ -367,14 +367,6 @@
     "source_url": "https://support.optisigns.com/hc/en-us/articles/360044619014-How-to-Use-the-Facebook-Counter-App",
     "updated_at": "2026-11-25T18:08:29Z"
   },
-  "360046859534": {
-    "hash": "c2e216252b46497335f1cef4aab2de8d86c01d9138da70a65e9edcaaf799d1a5",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360046859534howtousethetwit-kytjicb50ydc",
-    "path": "articles/How-to-Use-the-Twitch-App.md",
-    "slug": "How-to-Use-the-Twitch-App",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/360046859534-How-to-Use-the-Twitch-App",
-    "updated_at": "2026-11-25T18:08:25Z"
-  },
   "360052827713": {
     "hash": "9c48bffb96bd757ee341525e29193eaa00c415abd45f31a15c55949ab99ac17d",
     "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360052827713howtousetheflas-hkao2q1akp93",
@@ -504,28 +496,28 @@
     "updated_at": "2026-12-04T20:40:08Z"
   },
   "360048914673": {
-    "hash": "6741ada497baa902c3835e5e77b035dec64ae627bcb477ae145c1507fff20fda",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360048914673editscreenwhatd-1viv1kja1vvp",
-    "path": "articles/Edit-Screen-What-does-each-option-do.md",
-    "slug": "Edit-Screen-What-does-each-option-do",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/360048914673-Edit-Screen-What-does-each-option-do",
-    "updated_at": "2026-12-04T20:39:58Z"
+    "hash": "2f36ae99edc3d10358d7413ae00d7ec44b59a1aa83b958423e9aaf23d485b538",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360048914673editscreenwhatd-rejqz8imn8b0",
+    "path": "articles/Edit-Screen-What-Does-Each-Option-Do.md",
+    "slug": "Edit-Screen-What-Does-Each-Option-Do",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/360048914673-Edit-Screen-What-Does-Each-Option-Do",
+    "updated_at": "2026-12-10T21:10:18Z"
   },
   "360037391854": {
-    "hash": "81eb10e797bb9050b1abe85643e687f1d49d5f90569d62959a6d100437cfefb7",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360037391854howtodisplaycon-hpllimbd2w95",
+    "hash": "f35e48eb83e24491f2444b9e0fd81e04526bb15ccce82bb67693ab1c066e91c2",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360037391854howtodisplaycon-37w977adjc9q",
     "path": "articles/How-to-Display-Content-From-Websites-That-Require-a-Login.md",
     "slug": "How-to-Display-Content-From-Websites-That-Require-a-Login",
     "source_url": "https://support.optisigns.com/hc/en-us/articles/360037391854-How-to-Display-Content-From-Websites-That-Require-a-Login",
-    "updated_at": "2026-12-04T20:39:56Z"
+    "updated_at": "2026-12-10T17:55:16Z"
   },
   "360026559573": {
-    "hash": "cfaa175b6ccdc182d23637665254b3d6d62c274f385ed592f8c68fe9001575cf",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360026559573howtocreateandu-0u42o98a5gql",
+    "hash": "4f7e1552278e2fe230e762e573fbb4ea0580bfae5d588a369d364dd311f1e2ff",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360026559573howtocreateandu-blapk4bftjo5",
     "path": "articles/How-to-Create-and-Use-the-Split-Screen-App.md",
     "slug": "How-to-Create-and-Use-the-Split-Screen-App",
     "source_url": "https://support.optisigns.com/hc/en-us/articles/360026559573-How-to-Create-and-Use-the-Split-Screen-App",
-    "updated_at": "2026-12-04T20:39:54Z"
+    "updated_at": "2026-12-10T22:25:30Z"
   },
   "360021855653": {
     "hash": "612b606d77e473e70e6f4347eadbf02a8988fb12c5830bcbea62465aebd3b9c5",
@@ -552,12 +544,12 @@
     "updated_at": "2026-12-04T20:39:47Z"
   },
   "27463953562899": {
-    "hash": "c9a3b1bbac827980f4063bf67bd9cd22f728a7ee869b402815f3f0d4e0d26fc9",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/27463953562899amazontvfires-fogyjqll6z2l",
+    "hash": "6775648a52b5a76eb5063f0751cca6af5919980beb7b08ab1a7f74de7803da7c",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/27463953562899amazontvfires-nvo4zypuvm6q",
     "path": "articles/Amazon-TV-FireStick-Troubleshooting-Guide.md",
     "slug": "Amazon-TV-FireStick-Troubleshooting-Guide",
     "source_url": "https://support.optisigns.com/hc/en-us/articles/27463953562899-Amazon-TV-FireStick-Troubleshooting-Guide",
-    "updated_at": "2026-12-04T20:39:45Z"
+    "updated_at": "2026-12-10T17:44:41Z"
   },
   "25607930101907": {
     "hash": "d16ad75579bedceb13821b9320d547426756616ec345bf2729dc2dd296094727",
@@ -632,12 +624,12 @@
     "updated_at": "2026-12-07T23:07:06Z"
   },
   "58353855836307": {
-    "hash": "c490c629b4456887fbd9852207515118c45e60af7c82ac5ea6337a833a2f21e8",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/58353855836307howtousetrash-lcvcpbdz77dm",
+    "hash": "3ef72a0402ade8acda7e8602705ea95d91404be220774bfc54218815027b4183",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/58353855836307howtousetrash-pd2pm5ryjtkm",
     "path": "articles/How-to-Use-Trash-to-Restore-Deleted-Content.md",
     "slug": "How-to-Use-Trash-to-Restore-Deleted-Content",
     "source_url": "https://support.optisigns.com/hc/en-us/articles/58353855836307-How-to-Use-Trash-to-Restore-Deleted-Content",
-    "updated_at": "2026-12-07T23:06:29Z"
+    "updated_at": "2026-12-11T18:06:45Z"
   },
   "360055486554": {
     "hash": "362f8aad3befdcbf8fb59799d4049837daa6ebad7d8e1c91ab631a51535930ec",
@@ -704,12 +696,12 @@
     "updated_at": "2026-12-08T23:09:28Z"
   },
   "56987330525587": {
-    "hash": "75403aafd120ed193c0582deaafc3a1788b661b69c9bea55bcafec75fdfcc54f",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/56987330525587connectchatgp-1kcezn725bm2",
+    "hash": "fe9513a02cf752a2f40fb16f35fa83ae7a610179e5d928868f8d93aaec190b0b",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/56987330525587connectchatgp-9zybwsy2n7wl",
     "path": "articles/Connect-ChatGPT-Claude-and-Grok-to-OptiSigns-Digital-Signage-with-AI-Connector.md",
     "slug": "Connect-ChatGPT-Claude-and-Grok-to-OptiSigns-Digital-Signage-with-AI-Connector",
     "source_url": "https://support.optisigns.com/hc/en-us/articles/56987330525587-Connect-ChatGPT-Claude-and-Grok-to-OptiSigns-Digital-Signage-with-AI-Connector",
-    "updated_at": "2026-12-08T20:02:36Z"
+    "updated_at": "2026-12-11T17:41:37Z"
   },
   "1500002383502": {
     "hash": "22b49ab1aa893c0c7560a45a01d3d676c54d199d4e261c771c5f0cea2aff77b7",
@@ -798,5 +790,13 @@
     "slug": "How-to-Play-Licensed-Background-Music-on-Digital-Signs-with-OptiSound",
     "source_url": "https://support.optisigns.com/hc/en-us/articles/40671590645651-How-to-Play-Licensed-Background-Music-on-Digital-Signs-with-OptiSound",
     "updated_at": "2026-12-09T16:45:02Z"
+  },
+  "29465595849235": {
+    "hash": "dc771728f43a2d7912a90e7043ea143db3ca7fc02a49a7f1d16503e283911691",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/29465595849235listofsupport-0qn7dcwo8dom",
+    "path": "articles/List-of-Supported-Cities-for-Weather-Wall-City-Themes.md",
+    "slug": "List-of-Supported-Cities-for-Weather-Wall-City-Themes",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/29465595849235-List-of-Supported-Cities-for-Weather-Wall-City-Themes",
+    "updated_at": "2026-12-11T17:03:14Z"
   }
 }

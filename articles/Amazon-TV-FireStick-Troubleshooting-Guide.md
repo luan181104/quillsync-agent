@@ -2,7 +2,7 @@
 title: "Amazon TV / FireStick Troubleshooting Guide"
 article_id: 27463953562899
 source_url: https://support.optisigns.com/hc/en-us/articles/27463953562899-Amazon-TV-FireStick-Troubleshooting-Guide
-updated_at: 2026-12-04T20:39:45Z
+updated_at: 2026-12-10T17:44:41Z
 ---
 
 # Amazon TV / FireStick Troubleshooting Guide

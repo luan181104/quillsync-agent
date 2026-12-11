@@ -2,7 +2,7 @@
 title: "How to Display Content From Websites That Require a Login"
 article_id: 360037391854
 source_url: https://support.optisigns.com/hc/en-us/articles/360037391854-How-to-Display-Content-From-Websites-That-Require-a-Login
-updated_at: 2026-12-04T20:39:56Z
+updated_at: 2026-12-10T17:55:16Z
 ---
 
 # How to Display Content From Websites That Require a Login

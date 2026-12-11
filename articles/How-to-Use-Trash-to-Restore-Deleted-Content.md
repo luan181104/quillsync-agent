@@ -2,7 +2,7 @@
 title: "How to Use Trash to Restore Deleted Content"
 article_id: 58353855836307
 source_url: https://support.optisigns.com/hc/en-us/articles/58353855836307-How-to-Use-Trash-to-Restore-Deleted-Content
-updated_at: 2026-12-07T23:06:29Z
+updated_at: 2026-12-11T18:06:45Z
 ---
 
 # How to Use Trash to Restore Deleted Content
