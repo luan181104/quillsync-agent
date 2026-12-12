@@ -359,14 +359,6 @@
     "source_url": "https://support.optisigns.com/hc/en-us/articles/360045121233-How-to-Use-the-New-York-Times-app",
     "updated_at": "2026-11-25T18:08:33Z"
   },
-  "360044619014": {
-    "hash": "c5806cd32ede4a764d1826d00a463a2124d39a27342fe1a9e426df0490e4cf9e",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360044619014howtousetheface-i5zbvefpt7ir",
-    "path": "articles/How-to-Use-the-Facebook-Counter-App.md",
-    "slug": "How-to-Use-the-Facebook-Counter-App",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/360044619014-How-to-Use-the-Facebook-Counter-App",
-    "updated_at": "2026-11-25T18:08:29Z"
-  },
   "360052827713": {
     "hash": "9c48bffb96bd757ee341525e29193eaa00c415abd45f31a15c55949ab99ac17d",
     "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360052827713howtousetheflas-hkao2q1akp93",
@@ -798,5 +790,13 @@
     "slug": "List-of-Supported-Cities-for-Weather-Wall-City-Themes",
     "source_url": "https://support.optisigns.com/hc/en-us/articles/29465595849235-List-of-Supported-Cities-for-Weather-Wall-City-Themes",
     "updated_at": "2026-12-11T17:03:14Z"
+  },
+  "11784310183571": {
+    "hash": "56aed27c96428e3230ce46c77625c7ebc1265b96c3619d8b4acce86a5ea0d5e4",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/11784310183571howtousethewa-304jc9pph9re",
+    "path": "articles/How-to-Use-the-Waitwhile-App.md",
+    "slug": "How-to-Use-the-Waitwhile-App",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/11784310183571-How-to-Use-the-Waitwhile-App",
+    "updated_at": "2026-12-11T19:12:40Z"
   }
 }
