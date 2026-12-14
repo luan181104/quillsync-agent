@@ -2,7 +2,7 @@
 title: "How to Use the Waitwhile App"
 article_id: 11784310183571
 source_url: https://support.optisigns.com/hc/en-us/articles/11784310183571-How-to-Use-the-Waitwhile-App
-updated_at: 2026-12-11T19:12:40Z
+updated_at: 2026-12-14T15:43:25Z
 ---
 
 # How to Use the Waitwhile App
