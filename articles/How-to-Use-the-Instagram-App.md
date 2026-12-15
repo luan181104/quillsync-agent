@@ -2,7 +2,7 @@
 title: "How to Use the Instagram App"
 article_id: 360016388733
 source_url: https://support.optisigns.com/hc/en-us/articles/360016388733-How-to-Use-the-Instagram-App
-updated_at: 2026-12-10T00:52:38Z
+updated_at: 2026-12-15T18:58:45Z
 ---
 
 # How to Use the Instagram App

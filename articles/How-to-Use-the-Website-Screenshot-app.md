@@ -2,7 +2,7 @@
 title: "How to Use the Website Screenshot app"
 article_id: 10259143299219
 source_url: https://support.optisigns.com/hc/en-us/articles/10259143299219-How-to-Use-the-Website-Screenshot-app
-updated_at: 2026-09-08T21:51:42Z
+updated_at: 2026-12-15T20:43:24Z
 ---
 
 # How to Use the Website Screenshot app
@@ -35,6 +35,16 @@ Enter your Website Screenshot app information:
 - Delay: in second. The delay will be applied to allow to take the screenshot.
 
 Click **Save**.
+
+---
+
+## Related Articles
+
+- [How to Use the Advanced Website App](https://support.optisigns.com/hc/en-us/articles/5149077938835?ref=related)
+- [How to use the Web Scripting App](https://support.optisigns.com/hc/en-us/articles/1500012522362?ref=related)
+- [How to Use the Website App and Display URLs on OptiSigns](https://support.optisigns.com/hc/en-us/articles/360016382473?ref=related)
+- [How to use OptiSigns Screen Capture app](https://support.optisigns.com/hc/en-us/articles/6086986017299?ref=related)
+- [How to use Embed App](https://support.optisigns.com/hc/en-us/articles/360035815114?ref=related)
 
 ### **That's all!**
 

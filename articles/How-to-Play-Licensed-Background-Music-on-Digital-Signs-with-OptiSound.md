@@ -2,7 +2,7 @@
 title: "How to Play Licensed Background Music on Digital Signs with OptiSound"
 article_id: 40671590645651
 source_url: https://support.optisigns.com/hc/en-us/articles/40671590645651-How-to-Play-Licensed-Background-Music-on-Digital-Signs-with-OptiSound
-updated_at: 2026-12-09T16:45:02Z
+updated_at: 2026-12-15T16:13:56Z
 ---
 
 # How to Play Licensed Background Music on Digital Signs with OptiSound

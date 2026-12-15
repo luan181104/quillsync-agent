@@ -2,7 +2,7 @@
 title: "How to Use Coordinate-Based Positioning and Sizing of Elements in OptiSigns' Designer"
 article_id: 20428606424723
 source_url: https://support.optisigns.com/hc/en-us/articles/20428606424723-How-to-Use-Coordinate-Based-Positioning-and-Sizing-of-Elements-in-OptiSigns-Designer
-updated_at: 2026-09-10T09:50:08Z
+updated_at: 2026-12-15T17:20:08Z
 ---
 
 # How to Use Coordinate-Based Positioning and Sizing of Elements in OptiSigns' Designer
@@ -50,6 +50,15 @@ Under the **Advanced** section, you will see the following options:
 	- This ensures that the element doesn't become distorted when resized.
 
  
+
+---
+
+## Related Articles
+
+- [Getting Started with Designer](https://support.optisigns.com/hc/en-us/articles/42087942047379?ref=related)
+- [How to Use OptiSigns' Template \& Designer to Make Your Digital Signs in Minutes](https://support.optisigns.com/hc/en-us/articles/4404151402899?ref=related)
+- [Widgets in Designer](https://support.optisigns.com/hc/en-us/articles/42436941395475?ref=related)
+- [The New Designer: Complete Feature Guide](https://support.optisigns.com/hc/en-us/articles/57645638683411?ref=related)
 
 ## **That's all!**
 

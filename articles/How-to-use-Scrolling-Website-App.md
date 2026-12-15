@@ -2,7 +2,7 @@
 title: "How to use Scrolling Website App"
 article_id: 360056356414
 source_url: https://support.optisigns.com/hc/en-us/articles/360056356414-How-to-use-Scrolling-Website-App
-updated_at: 2026-09-11T16:16:33Z
+updated_at: 2026-12-15T21:03:10Z
 ---
 
 # How to use Scrolling Website App
@@ -39,6 +39,16 @@ Set up your Scrolling Web App:
 Click **Save** to save your asset.
 
 You can preview how it looks on the right, and change between **Landscape** and **Portrait**.
+
+---
+
+## Related Articles
+
+- [How to Use the Advanced Website App](https://support.optisigns.com/hc/en-us/articles/5149077938835?ref=related)
+- [How to Use the Website App and Display URLs on OptiSigns](https://support.optisigns.com/hc/en-us/articles/360016382473?ref=related)
+- [How to Create a Scrolling Strip or Bar](https://support.optisigns.com/hc/en-us/articles/360026559613?ref=related)
+- [How to use Embed App](https://support.optisigns.com/hc/en-us/articles/360035815114?ref=related)
+- [How to Use the Website Screenshot app](https://support.optisigns.com/hc/en-us/articles/10259143299219?ref=related)
 
 ---
 

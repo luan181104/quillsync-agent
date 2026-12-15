@@ -2,7 +2,7 @@
 title: "How to add a QR Code in designs using OptiSigns’ Designer"
 article_id: 25127398699667
 source_url: https://support.optisigns.com/hc/en-us/articles/25127398699667-How-to-add-a-QR-Code-in-designs-using-OptiSigns-Designer
-updated_at: 2026-09-10T21:45:48Z
+updated_at: 2026-12-15T17:57:59Z
 ---
 
 # How to add a QR Code in designs using OptiSigns’ Designer
@@ -35,6 +35,15 @@ Choose the QR code style for your design, input the necessary information, and c
 ![QR Code panel with Email type selected showing Email and Subject fields and Update QR Code](https://support.optisigns.com/hc/article_attachments/55302414649363)
 
 Finally, don’t forget to click on the save button before closing the design. 
+
+---
+
+## Related Articles
+
+- [Navigating Through OptiSigns' Template Library](https://support.optisigns.com/hc/en-us/articles/20425113117459?ref=related)
+- [Getting Started with Designer](https://support.optisigns.com/hc/en-us/articles/42087942047379?ref=related)
+- [How to Use OptiSigns' Template \& Designer to Make Your Digital Signs in Minutes](https://support.optisigns.com/hc/en-us/articles/4404151402899?ref=related)
+- [How to create and use QR Code, Call To Action app](https://support.optisigns.com/hc/en-us/articles/360039264133?ref=related)
 
 ### That's all!
 

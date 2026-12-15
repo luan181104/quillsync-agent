@@ -2,7 +2,7 @@
 title: "How to Use the Currency Exchange App"
 article_id: 360049156234
 source_url: https://support.optisigns.com/hc/en-us/articles/360049156234-How-to-Use-the-Currency-Exchange-App
-updated_at: 2026-11-25T18:07:58Z
+updated_at: 2026-12-15T21:19:09Z
 ---
 
 # How to Use the Currency Exchange App

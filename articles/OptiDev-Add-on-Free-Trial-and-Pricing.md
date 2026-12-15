@@ -2,7 +2,7 @@
 title: "OptiDev Add-on - Free Trial and Pricing"
 article_id: 54095075680275
 source_url: https://support.optisigns.com/hc/en-us/articles/54095075680275-OptiDev-Add-on-Free-Trial-and-Pricing
-updated_at: 2026-12-07T21:27:07Z
+updated_at: 2026-12-15T17:56:15Z
 ---
 
 # OptiDev Add-on - Free Trial and Pricing

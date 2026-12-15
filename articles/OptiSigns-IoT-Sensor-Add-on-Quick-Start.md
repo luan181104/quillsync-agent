@@ -2,7 +2,7 @@
 title: "OptiSigns IoT Sensor Add-on - Quick Start"
 article_id: 13097501958291
 source_url: https://support.optisigns.com/hc/en-us/articles/13097501958291-OptiSigns-IoT-Sensor-Add-on-Quick-Start
-updated_at: 2026-12-09T17:17:19Z
+updated_at: 2026-12-15T17:20:40Z
 ---
 
 # OptiSigns IoT Sensor Add-on - Quick Start
