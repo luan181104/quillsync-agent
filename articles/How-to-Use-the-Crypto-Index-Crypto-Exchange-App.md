@@ -2,7 +2,7 @@
 title: "How to Use the Crypto Index & Crypto Exchange App"
 article_id: 360049919933
 source_url: https://support.optisigns.com/hc/en-us/articles/360049919933-How-to-Use-the-Crypto-Index-Crypto-Exchange-App
-updated_at: 2026-12-15T21:26:22Z
+updated_at: 2026-12-16T16:51:28Z
 ---
 
 # How to Use the Crypto Index & Crypto Exchange App

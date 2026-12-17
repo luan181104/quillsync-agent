@@ -2,7 +2,7 @@
 title: "How to use Scrolling Website App"
 article_id: 360056356414
 source_url: https://support.optisigns.com/hc/en-us/articles/360056356414-How-to-use-Scrolling-Website-App
-updated_at: 2026-12-15T21:03:10Z
+updated_at: 2026-12-16T16:50:06Z
 ---
 
 # How to use Scrolling Website App

@@ -2,7 +2,7 @@
 title: "How to Use the Website Screenshot app"
 article_id: 10259143299219
 source_url: https://support.optisigns.com/hc/en-us/articles/10259143299219-How-to-Use-the-Website-Screenshot-app
-updated_at: 2026-12-15T20:43:24Z
+updated_at: 2026-12-16T16:44:38Z
 ---
 
 # How to Use the Website Screenshot app
