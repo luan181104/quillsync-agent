@@ -1,27 +1,11 @@
 {
   "360061576673": {
-    "hash": "1ff1b02d44b7b969ae1eede51b1857a0f964b10110defce06250cafbcec801a6",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360061576673advancedenforce-aa0ye25hd1qe",
+    "hash": "1377b2f56c101d4f457df4994c7eac3684b9deda16fd7fbcdfaf4f174af46e18",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360061576673advancedenforce-wvlyxgitm70h",
     "path": "articles/Advanced-Enforce-SSO-login-for-your-account.md",
     "slug": "Advanced-Enforce-SSO-login-for-your-account",
     "source_url": "https://support.optisigns.com/hc/en-us/articles/360061576673-Advanced-Enforce-SSO-login-for-your-account",
-    "updated_at": "2026-11-25T20:20:52Z"
-  },
-  "360050665253": {
-    "hash": "dc39a0e365ee69d921bc939dec5431cbc0a21f3638242378d1e560304cbdd518",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360050665253howtousetheoned-v31ckwe8n4q6",
-    "path": "articles/How-to-Use-the-OneDrive-App.md",
-    "slug": "How-to-Use-the-OneDrive-App",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/360050665253-How-to-Use-the-OneDrive-App",
-    "updated_at": "2026-12-04T20:40:01Z"
-  },
-  "360050665413": {
-    "hash": "de77b6ea5afe772694691db9c153c2eecd183fe8d7352dd3e695b9afb5a80b50",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360050665413howtousethedrop-8fpyhpqyql5b",
-    "path": "articles/How-to-Use-the-Dropbox-App.md",
-    "slug": "How-to-Use-the-Dropbox-App",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/360050665413-How-to-Use-the-Dropbox-App",
-    "updated_at": "2026-12-04T20:40:03Z"
+    "updated_at": "2026-12-17T20:43:50Z"
   },
   "360041222994": {
     "hash": "dfe1cb31186916fe2a8ccb92449f55921ceabfa9466f5364d9ae0da4484d1de0",
@@ -39,14 +23,6 @@
     "source_url": "https://support.optisigns.com/hc/en-us/articles/28295104605843-How-to-Create-Use-Playlists",
     "updated_at": "2026-12-15T17:49:16Z"
   },
-  "360016254994": {
-    "hash": "b7a587e86a50b1dcc5b6fd7030ca2a3cb3bb0043e62167bc5009afc151b18875",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360016254994howtodisplayvim-h1dwqvu3db8t",
-    "path": "articles/How-to-Display-Vimeo-Videos-with-OptiSigns.md",
-    "slug": "How-to-Display-Vimeo-Videos-with-OptiSigns",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/360016254994-How-to-Display-Vimeo-Videos-with-OptiSigns",
-    "updated_at": "2026-11-25T18:10:02Z"
-  },
   "360041638433": {
     "hash": "833cbee9624d79c901f6574d74a0a86b1dd9619c46b6b228a09523044ec048a2",
     "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360041638433howtousethecoun-vqf8mbx9mq89",
@@ -54,22 +30,6 @@
     "slug": "How-to-Use-the-CountDown-App",
     "source_url": "https://support.optisigns.com/hc/en-us/articles/360041638433-How-to-Use-the-CountDown-App",
     "updated_at": "2026-12-15T17:44:30Z"
-  },
-  "360041587014": {
-    "hash": "b4631874749e06a7dd9433aa2a1e7c0ca9d045915f15c4277ba979b118db69e9",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360041587014billingdetailsf-5klow7kkl6az",
-    "path": "articles/Billing-Details-Failed-Payments-Receipts.md",
-    "slug": "Billing-Details-Failed-Payments-Receipts",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/360041587014-Billing-Details-Failed-Payments-Receipts",
-    "updated_at": "2026-11-25T20:26:20Z"
-  },
-  "360024859713": {
-    "hash": "0160c18df1c661074bd14b391dff2c9f066a3a615332d5b8dca0d80a967bb6e4",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360024859713howtodisplaymic-c4k4gv1o0ein",
-    "path": "articles/How-to-Display-Microsoft-Power-BI-Dashboards-Reports-with-OptiSigns.md",
-    "slug": "How-to-Display-Microsoft-Power-BI-Dashboards-Reports-with-OptiSigns",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/360024859713-How-to-Display-Microsoft-Power-BI-Dashboards-Reports-with-OptiSigns",
-    "updated_at": "2026-11-25T18:09:41Z"
   },
   "54095075680275": {
     "hash": "29ae6103d32badf3e48bab19ec96bd5171c5916818acc536614928027407e8e6",
@@ -79,86 +39,6 @@
     "source_url": "https://support.optisigns.com/hc/en-us/articles/54095075680275-OptiDev-Add-on-Free-Trial-and-Pricing",
     "updated_at": "2026-12-15T17:56:15Z"
   },
-  "4407128433299": {
-    "hash": "137a87959b43d2849cd7effa62b9181fd403226ff601a9708c4766f6c34bffa5",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/4407128433299samlintegratio-j9qz9ukva9d0",
-    "path": "articles/SAML-Integration-Strategies-Best-Practices.md",
-    "slug": "SAML-Integration-Strategies-Best-Practices",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/4407128433299-SAML-Integration-Strategies-Best-Practices",
-    "updated_at": "2026-11-25T20:20:48Z"
-  },
-  "4407252213395": {
-    "hash": "fab1840b66138dc97c9a8d445f3d3d841e5873bd398031854feedc621c0a1534",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/4407252213395howtosetupsaml-qjenkv6am5m2",
-    "path": "articles/How-to-Set-Up-SAML-2-0-with-OptiSigns-and-MS-Entra-ID-formerly-Azure-AD.md",
-    "slug": "How-to-Set-Up-SAML-2-0-with-OptiSigns-and-MS-Entra-ID-formerly-Azure-AD",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/4407252213395-How-to-Set-Up-SAML-2-0-with-OptiSigns-and-MS-Entra-ID-formerly-Azure-AD",
-    "updated_at": "2026-11-25T20:20:43Z"
-  },
-  "4407493404307": {
-    "hash": "d57bd909dbe0013a850cb5a9fedcd80d41ed37f47f266b05bbb27f2105526641",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/4407493404307howtosetupsaml-qtj464j840ns",
-    "path": "articles/How-to-set-up-SAML-2-0-with-OptiSigns-and-Google-Workspace.md",
-    "slug": "How-to-set-up-SAML-2-0-with-OptiSigns-and-Google-Workspace",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/4407493404307-How-to-set-up-SAML-2-0-with-OptiSigns-and-Google-Workspace",
-    "updated_at": "2026-11-25T20:20:38Z"
-  },
-  "4404590815635": {
-    "hash": "0c978a7ab35eb851f4f29a45b7ac2a88bc9e7619a44eaf123a0b506384f77834",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/4404590815635howtosetupsaml-39llqpjmhi15",
-    "path": "articles/How-to-Set-Up-SAML-2-0-with-OptiSigns-and-Okta.md",
-    "slug": "How-to-Set-Up-SAML-2-0-with-OptiSigns-and-Okta",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/4404590815635-How-to-Set-Up-SAML-2-0-with-OptiSigns-and-Okta",
-    "updated_at": "2026-11-25T20:19:55Z"
-  },
-  "35337746613139": {
-    "hash": "833150b6bae23bdf12f989876446654362e99244e95559a94a217830809e297c",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/35337746613139howtocreatecu-qesow02cccd0",
-    "path": "articles/How-to-Create-Custom-News-Feeds-with-OptiSync.md",
-    "slug": "How-to-Create-Custom-News-Feeds-with-OptiSync",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/35337746613139-How-to-Create-Custom-News-Feeds-with-OptiSync",
-    "updated_at": "2026-11-25T20:19:52Z"
-  },
-  "1500005467601": {
-    "hash": "49109cdeebcf1619e58a0c7cf939606b648eb07280c290f26527b52cac043a3a",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/1500005467601cleaninstallof-8rp7owc5utcx",
-    "path": "articles/Clean-install-of-OptiSigns-Player-on-Windows.md",
-    "slug": "Clean-install-of-OptiSigns-Player-on-Windows",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/1500005467601-Clean-install-of-OptiSigns-Player-on-Windows",
-    "updated_at": "2026-11-25T20:02:43Z"
-  },
-  "360039264133": {
-    "hash": "afe92d3a481ce80b655cec700aeb25d52a61fdad544233258151cbbbb02cbdfc",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360039264133howtocreateandu-fkxzdnnge9g3",
-    "path": "articles/How-to-create-and-use-QR-Code-Call-To-Action-app.md",
-    "slug": "How-to-create-and-use-QR-Code-Call-To-Action-app",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/360039264133-How-to-create-and-use-QR-Code-Call-To-Action-app",
-    "updated_at": "2026-11-25T18:12:36Z"
-  },
-  "1500006130902": {
-    "hash": "e9e596d2ef091e155ccad119c4cf26191cc5125d24b37a1c130cdb6b451d4252",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/1500006130902howtousetheliv-npto4r0g8k2j",
-    "path": "articles/How-to-Use-the-Live-TV-with-Ads-App.md",
-    "slug": "How-to-Use-the-Live-TV-with-Ads-App",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/1500006130902-How-to-Use-the-Live-TV-with-Ads-App",
-    "updated_at": "2026-12-04T20:39:28Z"
-  },
-  "4417940565139": {
-    "hash": "3cf1ab8d6a728dfce6aa86f0332dacba61862afe48438cac7c3f22888807f261",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/4417940565139howtodisplaymi-aba49fvaf4ix",
-    "path": "articles/How-to-Display-Microsoft-Teams-Chat-on-OptiSigns.md",
-    "slug": "How-to-Display-Microsoft-Teams-Chat-on-OptiSigns",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/4417940565139-How-to-Display-Microsoft-Teams-Chat-on-OptiSigns",
-    "updated_at": "2026-11-25T18:12:25Z"
-  },
-  "4409673381011": {
-    "hash": "3f0b6e528fae6d38b6313e1c71d9a0299591cae12caf7f174b4ec324bf8d9618",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/4409673381011howtousetheeme-8ghiwedhrktw",
-    "path": "articles/How-to-Use-the-Emergency-Feed-App.md",
-    "slug": "How-to-Use-the-Emergency-Feed-App",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/4409673381011-How-to-Use-the-Emergency-Feed-App",
-    "updated_at": "2026-11-25T18:12:20Z"
-  },
   "6604468198291": {
     "hash": "2214a7ef938d12472a0a3f6a0c98488cd689d60a86c6241df041bbe45c87f978",
     "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/6604468198291howtousethecap-7iukbn7ndeks",
@@ -167,85 +47,13 @@
     "source_url": "https://support.optisigns.com/hc/en-us/articles/6604468198291-How-to-Use-the-CAP-Alert-App",
     "updated_at": "2026-12-15T17:41:34Z"
   },
-  "19171222981523": {
-    "hash": "706a4a1abfc1c327182e48cdd2b577d65a674d8d6b8de4f87b06230309f7617b",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/19171222981523howtousethevi-k9hzlh2ic1n0",
-    "path": "articles/How-to-Use-the-Viva-Engage-app-formerly-Yammer-on-OptiSigns.md",
-    "slug": "How-to-Use-the-Viva-Engage-app-formerly-Yammer-on-OptiSigns",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/19171222981523-How-to-Use-the-Viva-Engage-app-formerly-Yammer-on-OptiSigns",
-    "updated_at": "2026-11-25T18:12:10Z"
-  },
-  "1500001985341": {
-    "hash": "cfbaf53ca043bcb62b9b55e4a6c38ef1b2a828d34616bbb60a844c50ae9efbbd",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/1500001985341howtousetheloc-pmijozkufzs7",
-    "path": "articles/How-to-Use-the-Local-Folder-App-in-OptiSigns.md",
-    "slug": "How-to-Use-the-Local-Folder-App-in-OptiSigns",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/1500001985341-How-to-Use-the-Local-Folder-App-in-OptiSigns",
-    "updated_at": "2026-11-25T18:12:04Z"
-  },
-  "8399990754195": {
-    "hash": "491e7365cd0966d2c34a742695f5bafa1c404671c537c190cb1be4a34c6bf010",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/8399990754195howtodisplayas-tdczc5bre7b9",
-    "path": "articles/How-to-Display-a-Smartsheet-Report-on-OptiSigns.md",
-    "slug": "How-to-Display-a-Smartsheet-Report-on-OptiSigns",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/8399990754195-How-to-Display-a-Smartsheet-Report-on-OptiSigns",
-    "updated_at": "2026-11-25T18:11:59Z"
-  },
-  "4416542923667": {
-    "hash": "0e6ddcbe2122255152135a001182a0381e267d3dba67daf9d585ddc38c997698",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/4416542923667howtoperformma-efswxsfub9ce",
-    "path": "articles/How-to-Perform-Mass-Provisioning-with-OptiSigns.md",
-    "slug": "How-to-Perform-Mass-Provisioning-with-OptiSigns",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/4416542923667-How-to-Perform-Mass-Provisioning-with-OptiSigns",
-    "updated_at": "2026-12-04T20:13:44Z"
-  },
   "360016382473": {
-    "hash": "132607d9fcbe59cca7418d363c17bb9fe5b3b4fbf625415bd7f5641327811add",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360016382473howtousethewebs-ffvy94knywif",
+    "hash": "e3ffab8913b926107e3e288f4de225e0b0c74cd46a36e2a55a2a9caab35b483b",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360016382473howtousethewebs-d0kw01mgq0wv",
     "path": "articles/How-to-Use-the-Website-App-and-Display-URLs-on-OptiSigns.md",
     "slug": "How-to-Use-the-Website-App-and-Display-URLs-on-OptiSigns",
     "source_url": "https://support.optisigns.com/hc/en-us/articles/360016382473-How-to-Use-the-Website-App-and-Display-URLs-on-OptiSigns",
-    "updated_at": "2026-11-25T18:10:05Z"
-  },
-  "360019517953": {
-    "hash": "6ac74bef72a472c64e631844dbf468d9b3b4784916aac48a45885cbc417eab1c",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360019517953howtousegooglec-cbq449nf2h3x",
-    "path": "articles/How-to-use-Google-Calendar-with-OptiSigns.md",
-    "slug": "How-to-use-Google-Calendar-with-OptiSigns",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/360019517953-How-to-use-Google-Calendar-with-OptiSigns",
-    "updated_at": "2026-11-25T18:09:57Z"
-  },
-  "360022393473": {
-    "hash": "2785a6114d9ce1c6f34eeec3eaaa135b418698ddef7e3dbfbe659261c4663d95",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360022393473howtousethenews-zylq5y97af33",
-    "path": "articles/How-to-Use-the-News-App.md",
-    "slug": "How-to-Use-the-News-App",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/360022393473-How-to-Use-the-News-App",
-    "updated_at": "2026-11-25T18:09:54Z"
-  },
-  "360016375573": {
-    "hash": "520037acb43c56183fb9a98bca1a27d56abfe97245165a9f4e182ae10e8c02be",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360016375573howtousepublish-wfm5eh5617b5",
-    "path": "articles/How-to-use-published-Google-Slides-with-OptiSigns-old-way.md",
-    "slug": "How-to-use-published-Google-Slides-with-OptiSigns-old-way",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/360016375573-How-to-use-published-Google-Slides-with-OptiSigns-old-way",
-    "updated_at": "2026-11-25T18:09:50Z"
-  },
-  "360023848334": {
-    "hash": "591f6dde73bee26c21601515aa9be41e3ce08d79d94230c38a196555e0767960",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360023848334howtousetheface-m0it6p06z3zt",
-    "path": "articles/How-to-Use-the-Facebook-Page-App.md",
-    "slug": "How-to-Use-the-Facebook-Page-App",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/360023848334-How-to-Use-the-Facebook-Page-App",
-    "updated_at": "2026-11-25T18:09:45Z"
-  },
-  "360035815114": {
-    "hash": "259656a7c0912fc6a7fc9482a7f9a3d9dba2e7e58b79f08ee4f8e874dc330886",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360035815114howtouseembedap-06xuiyj07m17",
-    "path": "articles/How-to-use-Embed-App.md",
-    "slug": "How-to-use-Embed-App",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/360035815114-How-to-use-Embed-App",
-    "updated_at": "2026-11-25T18:09:38Z"
+    "updated_at": "2026-12-17T20:43:13Z"
   },
   "360037965133": {
     "hash": "706e0cbf7ccf69da9773f43b3bc3097b461fbef76e85e8fc15e0229e1ade20bf",
@@ -255,22 +63,6 @@
     "source_url": "https://support.optisigns.com/hc/en-us/articles/360037965133-How-to-Use-RSS-feeds-with-OptiSigns",
     "updated_at": "2026-12-15T15:54:46Z"
   },
-  "360052827713": {
-    "hash": "9c48bffb96bd757ee341525e29193eaa00c415abd45f31a15c55949ab99ac17d",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360052827713howtousetheflas-hkao2q1akp93",
-    "path": "articles/How-to-Use-the-Flash-Message-App.md",
-    "slug": "How-to-Use-the-Flash-Message-App",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/360052827713-How-to-Use-the-Flash-Message-App",
-    "updated_at": "2026-12-04T20:40:06Z"
-  },
-  "56493703696659": {
-    "hash": "57552b0c97365c1dbf53e25be732a64d7a5c712565335c768f57b89d117d4891",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/56493703696659howtodisplayd-orfn5lndyk1f",
-    "path": "articles/How-to-Display-Datadog-Dashboards-on-OptiSigns.md",
-    "slug": "How-to-Display-Datadog-Dashboards-on-OptiSigns",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/56493703696659-How-to-Display-Datadog-Dashboards-on-OptiSigns",
-    "updated_at": "2026-12-01T04:08:56Z"
-  },
   "58092679349907": {
     "hash": "fb20387669d77d9a37ed716f71ca8626cfba281839e80b1e58ab78a1ed007c95",
     "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/58092679349907howtousethe25-mbugvz7l80q8",
@@ -278,38 +70,6 @@
     "slug": "How-to-Use-the-25Live-App",
     "source_url": "https://support.optisigns.com/hc/en-us/articles/58092679349907-How-to-Use-the-25Live-App",
     "updated_at": "2026-12-09T18:21:27Z"
-  },
-  "57946980891027": {
-    "hash": "ab20af7e1fe590b036d70f91be1adb9b84428cfb90df7cbb20bd00e19380e574",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/57946980891027optisignsmeet-0sd358059ze1",
-    "path": "articles/OptiSigns-Meeting-Viewer-for-Zoom.md",
-    "slug": "OptiSigns-Meeting-Viewer-for-Zoom",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/57946980891027-OptiSigns-Meeting-Viewer-for-Zoom",
-    "updated_at": "2026-11-30T17:51:01Z"
-  },
-  "360042736794": {
-    "hash": "a927a6e0bff8b8e61eb889261e519efb86f2b9f1360479b16f34c3e1477b872b",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360042736794howtosetanasset-n4tp2nawy5ca",
-    "path": "articles/How-to-Set-an-Asset-to-Go-Live-or-Expire-at-a-Specific-Time.md",
-    "slug": "How-to-Set-an-Asset-to-Go-Live-or-Expire-at-a-Specific-Time",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/360042736794-How-to-Set-an-Asset-to-Go-Live-or-Expire-at-a-Specific-Time",
-    "updated_at": "2026-12-02T23:02:29Z"
-  },
-  "35626165056787": {
-    "hash": "82cdf63cd463bb36d0bf712ef427e1a9fb3c5b125032327ffdaf0f7810106120",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/35626165056787howtocontacto-uwv7xjbd42fw",
-    "path": "articles/How-to-Contact-OptiSigns-Support.md",
-    "slug": "How-to-Contact-OptiSigns-Support",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/35626165056787-How-to-Contact-OptiSigns-Support",
-    "updated_at": "2026-12-07T18:21:48Z"
-  },
-  "360016981853": {
-    "hash": "f48c7bc1263c4a21afe46fc06322bbf749ce85b155997bd1ffa9f118ce92fbe7",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360016981853creatingandusin-oufceqp5cxze",
-    "path": "articles/Creating-and-Using-Schedules-with-OptiSigns.md",
-    "slug": "Creating-and-Using-Schedules-with-OptiSigns",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/360016981853-Creating-and-Using-Schedules-with-OptiSigns",
-    "updated_at": "2026-12-04T22:27:29Z"
   },
   "1500012522362": {
     "hash": "717b9dd4ddbf205b0e62dce58f31e0ca598c1269b4f3eb4e5fa08e52e1b5ec57",
@@ -343,46 +103,6 @@
     "source_url": "https://support.optisigns.com/hc/en-us/articles/360047275934-Whitelist-OptiSigns-IP-Addresses-Ports",
     "updated_at": "2026-12-15T15:58:53Z"
   },
-  "42436941395475": {
-    "hash": "40f80633eb18160c72cb2dde1d9dd1ba6f242ea6490e29af4e9016718b76e038",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/42436941395475widgetsindesi-587xkmdaz2yo",
-    "path": "articles/Widgets-in-Designer.md",
-    "slug": "Widgets-in-Designer",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/42436941395475-Widgets-in-Designer",
-    "updated_at": "2026-12-07T20:01:44Z"
-  },
-  "40736654972563": {
-    "hash": "a0c89d41dfe85fef8b6f91903b5bb2af6127c45fe7f858b58788df564a851a0f",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/40736654972563optisignsprop-fsydl891l6zf",
-    "path": "articles/OptiSigns-Pro-ProMax-Player-Troubleshooting-Guide.md",
-    "slug": "OptiSigns-Pro-ProMax-Player-Troubleshooting-Guide",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/40736654972563-OptiSigns-Pro-ProMax-Player-Troubleshooting-Guide",
-    "updated_at": "2026-12-04T20:40:15Z"
-  },
-  "40147900639891": {
-    "hash": "536084293501d6f111795f43ff47e14dc27828413ed0bfd30511459e3d24a0ea",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/40147900639891optisticktrou-n00kljifnnvu",
-    "path": "articles/OptiStick-Troubleshooting-Guide.md",
-    "slug": "OptiStick-Troubleshooting-Guide",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/40147900639891-OptiStick-Troubleshooting-Guide",
-    "updated_at": "2026-12-04T20:40:12Z"
-  },
-  "38062664690195": {
-    "hash": "558b9861ecd30ab133da1caa61995b18362d3fc64d0211f841106e5fab095497",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/38062664690195tagginginopti-7sjldqxhxvh3",
-    "path": "articles/Tagging-in-OptiSigns.md",
-    "slug": "Tagging-in-OptiSigns",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/38062664690195-Tagging-in-OptiSigns",
-    "updated_at": "2026-12-04T20:40:10Z"
-  },
-  "360058936513": {
-    "hash": "671b7d04fdf08f76e945d2ae1e8a637536402298abdf767311e5834558a53481",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360058936513advancedproofof-vt5knljwd9gu",
-    "path": "articles/Advanced-Proof-of-Play-or-Playback-report.md",
-    "slug": "Advanced-Proof-of-Play-or-Playback-report",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/360058936513-Advanced-Proof-of-Play-or-Playback-report",
-    "updated_at": "2026-12-04T20:40:08Z"
-  },
   "360048914673": {
     "hash": "2f36ae99edc3d10358d7413ae00d7ec44b59a1aa83b958423e9aaf23d485b538",
     "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360048914673editscreenwhatd-rejqz8imn8b0",
@@ -407,29 +127,13 @@
     "source_url": "https://support.optisigns.com/hc/en-us/articles/360026559573-How-to-Create-and-Use-the-Split-Screen-App",
     "updated_at": "2026-12-10T22:25:30Z"
   },
-  "360021855653": {
-    "hash": "612b606d77e473e70e6f4347eadbf02a8988fb12c5830bcbea62465aebd3b9c5",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360021855653whathardwareand-mn91m0a6rgh0",
-    "path": "articles/What-hardware-and-devices-are-supported.md",
-    "slug": "What-hardware-and-devices-are-supported",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/360021855653-What-hardware-and-devices-are-supported",
-    "updated_at": "2026-12-07T17:10:39Z"
-  },
   "360016342373": {
-    "hash": "049d8ae7c4b228e31e8b09cb264455b02b493682aa6d65bb557a3f51e6282a77",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360016342373whattypesoffile-glrqqfibbd3j",
+    "hash": "fddc17d6371e6480c013dc55f72da6ec27a71b76458d186440c95cd453a90f0f",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360016342373whattypesoffile-folnppocklgt",
     "path": "articles/What-types-of-files-are-supported.md",
     "slug": "What-types-of-files-are-supported",
     "source_url": "https://support.optisigns.com/hc/en-us/articles/360016342373-What-types-of-files-are-supported",
-    "updated_at": "2026-12-04T20:39:49Z"
-  },
-  "27690296225555": {
-    "hash": "c30c91cb23d81587b802d82cb98190ae7f91c7e2f33713b32164489ea9dc1c31",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/27690296225555aicameraappqu-9s5dilaelfa5",
-    "path": "articles/AI-Camera-App-Quick-Start.md",
-    "slug": "AI-Camera-App-Quick-Start",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/27690296225555-AI-Camera-App-Quick-Start",
-    "updated_at": "2026-12-04T20:39:47Z"
+    "updated_at": "2026-12-17T15:34:44Z"
   },
   "27463953562899": {
     "hash": "6775648a52b5a76eb5063f0751cca6af5919980beb7b08ab1a7f74de7803da7c",
@@ -440,20 +144,12 @@
     "updated_at": "2026-12-10T17:44:41Z"
   },
   "25607930101907": {
-    "hash": "d16ad75579bedceb13821b9320d547426756616ec345bf2729dc2dd296094727",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/25607930101907howtogetthemo-psr7kvi6t06j",
+    "hash": "98486137b46d6e0dedd9d374ebc55ee6e4c0777ef80182380bf06bbe94f2bd69",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/25607930101907howtogetthemo-2q6fhyhtwayq",
     "path": "articles/How-to-get-the-most-out-of-your-Digital-Signs.md",
     "slug": "How-to-get-the-most-out-of-your-Digital-Signs",
     "source_url": "https://support.optisigns.com/hc/en-us/articles/25607930101907-How-to-get-the-most-out-of-your-Digital-Signs",
-    "updated_at": "2026-12-04T20:39:42Z"
-  },
-  "23030445716883": {
-    "hash": "b8984ba911502f8b927e932a5ee1e0916b4c96e7e544c97977ab15ec8325a855",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/23030445716883howtosetupaer-pk98e6ge2abs",
-    "path": "articles/How-to-setup-AeriCast-Meet-Wireless-Video-Conferencing.md",
-    "slug": "How-to-setup-AeriCast-Meet-Wireless-Video-Conferencing",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/23030445716883-How-to-setup-AeriCast-Meet-Wireless-Video-Conferencing",
-    "updated_at": "2026-12-04T20:39:40Z"
+    "updated_at": "2026-12-17T15:37:23Z"
   },
   "22875592994195": {
     "hash": "85b5056be178cf95098a3396060349c895ad46f7f1393d3ebff90d508accb264",
@@ -462,46 +158,6 @@
     "slug": "How-to-Integrate-API-and-Publish-API-Data-via-OptiSync",
     "source_url": "https://support.optisigns.com/hc/en-us/articles/22875592994195-How-to-Integrate-API-and-Publish-API-Data-via-OptiSync",
     "updated_at": "2026-12-15T15:54:47Z"
-  },
-  "21449362442003": {
-    "hash": "2a4ff9784c5fcc43b769792c6c5adf72e0a53132439bfc3040eb372344aac71b",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/21449362442003updateoptisig-hasfgqzbl8cf",
-    "path": "articles/Update-OptiSigns-player-on-OptiSigns-Pro-Player-Gen-2-via-script.md",
-    "slug": "Update-OptiSigns-player-on-OptiSigns-Pro-Player-Gen-2-via-script",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/21449362442003-Update-OptiSigns-player-on-OptiSigns-Pro-Player-Gen-2-via-script",
-    "updated_at": "2026-12-04T20:39:35Z"
-  },
-  "20879903340947": {
-    "hash": "8bb9c56adba7dcc07e74ba4dccb9090ba7222be58da6de33edd0613d06d7f71d",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/20879903340947howtouseconte-1f96wnx3enbd",
-    "path": "articles/How-to-Use-Content-Tags-in-The-Playlist.md",
-    "slug": "How-to-Use-Content-Tags-in-The-Playlist",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/20879903340947-How-to-Use-Content-Tags-in-The-Playlist",
-    "updated_at": "2026-12-04T20:39:33Z"
-  },
-  "19589190970771": {
-    "hash": "7aeeabcf452fff0bee8023fc0381566a001025c013392caeaab14cbb3ee55180",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/19589190970771howtousesecur-jyyt65mioly5",
-    "path": "articles/How-to-use-Secured-Dashboard-App.md",
-    "slug": "How-to-use-Secured-Dashboard-App",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/19589190970771-How-to-use-Secured-Dashboard-App",
-    "updated_at": "2026-12-04T20:39:30Z"
-  },
-  "14502723487379": {
-    "hash": "c9c2e9c8724b72417d2c0a20d2367a4e51075bc5a43923d2a32b245f6fbbffde",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/14502723487379howtouseaeric-vgzzic4qtq8t",
-    "path": "articles/How-to-use-AeriCast-Add-on-for-Wireless-Presentation-and-Video-Conferencing.md",
-    "slug": "How-to-use-AeriCast-Add-on-for-Wireless-Presentation-and-Video-Conferencing",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/14502723487379-How-to-use-AeriCast-Add-on-for-Wireless-Presentation-and-Video-Conferencing",
-    "updated_at": "2026-12-04T20:39:26Z"
-  },
-  "20062273670163": {
-    "hash": "13e011392b08c0f367e31a8b1932c477b8ffe1fc6449eaf1fd836da8396f76a7",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/20062273670163howtocontrola-gkqazjlsq3kv",
-    "path": "articles/How-to-Control-and-Schedule-Playlist-Items.md",
-    "slug": "How-to-Control-and-Schedule-Playlist-Items",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/20062273670163-How-to-Control-and-Schedule-Playlist-Items",
-    "updated_at": "2026-12-04T14:34:18Z"
   },
   "360025661053": {
     "hash": "591d24a61b111104d7d0fdba894c9934d7b760b8dd70984acf3a8c0fb26bfc69",
@@ -559,14 +215,6 @@
     "source_url": "https://support.optisigns.com/hc/en-us/articles/17639078588691-Cancel-Pause-or-Downgrade-Your-Subscription",
     "updated_at": "2026-12-08T23:28:29Z"
   },
-  "17129313173395": {
-    "hash": "13d0f5835074a8c77592a6da43e35875031a2aab1cc04e73b0a4b51b1d89fc00",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/17129313173395billingformul-egh03lbxmuwg",
-    "path": "articles/Billing-for-Multiple-Locations-Sub-Accounts-and-Team-Billing.md",
-    "slug": "Billing-for-Multiple-Locations-Sub-Accounts-and-Team-Billing",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/17129313173395-Billing-for-Multiple-Locations-Sub-Accounts-and-Team-Billing",
-    "updated_at": "2026-12-07T18:55:03Z"
-  },
   "32129032857875": {
     "hash": "307522c3a4ed8ba62f9721ea3d6e28c03667baecb61509707cba00ccf2f17adb",
     "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/32129032857875wheretobuyopt-3z3qb924lkik",
@@ -600,12 +248,12 @@
     "updated_at": "2026-12-10T17:19:36Z"
   },
   "360016484473": {
-    "hash": "12c0cee91711346d86cb37d2b711d2b78c647360967db9980120f7c5a4c6bc90",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360016484473whydoesmyscreen-2psly8rt6thg",
+    "hash": "cac047882a305f3ed370343a59fb0e67fed9a9c0a73dce0ecdd41474f066d30d",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360016484473whydoesmyscreen-d2d4sxi0u7ru",
     "path": "articles/Why-Does-My-Screen-Show-as-Offline-on-the-Web-Portal.md",
     "slug": "Why-Does-My-Screen-Show-as-Offline-on-the-Web-Portal",
     "source_url": "https://support.optisigns.com/hc/en-us/articles/360016484473-Why-Does-My-Screen-Show-as-Offline-on-the-Web-Portal",
-    "updated_at": "2026-12-10T16:56:50Z"
+    "updated_at": "2026-12-17T15:35:05Z"
   },
   "28421615261971": {
     "hash": "3e148aa5180e60050a76d1b6325189f5028649b1dd89303b7e0659bde6b7fe08",
@@ -616,12 +264,12 @@
     "updated_at": "2026-12-14T18:23:22Z"
   },
   "360016376793": {
-    "hash": "75c202f22a1a5268dcf207677c00224ca6d3fcce4da6737861934a31ebdb08c2",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360016376793whathappenifint-d6oozfh0k0xf",
+    "hash": "8dc3598da5ec6e0f17d48470f3a0b24fe130ff0acf4f87ab5af82d47ed975240",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360016376793whathappenifint-beelq6c2bbbc",
     "path": "articles/What-happen-if-internet-connection-is-lost.md",
     "slug": "What-happen-if-internet-connection-is-lost",
     "source_url": "https://support.optisigns.com/hc/en-us/articles/360016376793-What-happen-if-internet-connection-is-lost",
-    "updated_at": "2026-12-10T14:31:15Z"
+    "updated_at": "2026-12-17T15:40:44Z"
   },
   "360042143333": {
     "hash": "ea252794b61cf3cf373d788b32b5757adb3486eda76522057d7546f38cafc065",
@@ -736,12 +384,12 @@
     "updated_at": "2026-12-16T16:44:38Z"
   },
   "25127398699667": {
-    "hash": "f59284fc4cf75cf6614ea93b1bdc1d91f5b2de0f3b68d3f127651497f821dff1",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/25127398699667howtoaddaqrco-e5zvqna0ouf7",
+    "hash": "bfbfeea8098fbaaed260c21e9d2e98ac9d364adffdc6f9d60024d61af747cac3",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/25127398699667howtoaddaqrco-4km8czs9golu",
     "path": "articles/How-to-add-a-QR-Code-in-designs-using-OptiSigns-Designer.md",
     "slug": "How-to-add-a-QR-Code-in-designs-using-OptiSigns-Designer",
     "source_url": "https://support.optisigns.com/hc/en-us/articles/25127398699667-How-to-add-a-QR-Code-in-designs-using-OptiSigns-Designer",
-    "updated_at": "2026-12-15T17:57:59Z"
+    "updated_at": "2026-12-17T20:43:11Z"
   },
   "360044614514": {
     "hash": "a763dcce6a9aaf23fef73b3de1d09a32d618a301c2225827aeba75a51fd74daf",
@@ -798,5 +446,357 @@
     "slug": "How-to-Use-Coordinate-Based-Positioning-and-Sizing-of-Elements-in-OptiSigns-Designer",
     "source_url": "https://support.optisigns.com/hc/en-us/articles/20428606424723-How-to-Use-Coordinate-Based-Positioning-and-Sizing-of-Elements-in-OptiSigns-Designer",
     "updated_at": "2026-12-15T17:20:08Z"
+  },
+  "4414553099667": {
+    "hash": "ff26174c4c31c76485c7cb78461a9941db9c712685478b426cf94ae93331065b",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/4414553099667graphqlapituto-cgcqp95w9v0g",
+    "path": "articles/GraphQL-API-Tutorial-Pair-and-Assign-Content-to-Screen.md",
+    "slug": "GraphQL-API-Tutorial-Pair-and-Assign-Content-to-Screen",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/4414553099667-GraphQL-API-Tutorial-Pair-and-Assign-Content-to-Screen",
+    "updated_at": "2026-12-17T22:29:34Z"
+  },
+  "8099928867475": {
+    "hash": "f75ce50e8cb366620d80b3dc079e4ee1ee3320c44bbc651f2c1b6980eb6b5283",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/8099928867475howtogetthemac-58qj7x2vlkch",
+    "path": "articles/How-to-get-the-MAC-Address-on-your-media-player.md",
+    "slug": "How-to-get-the-MAC-Address-on-your-media-player",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/8099928867475-How-to-get-the-MAC-Address-on-your-media-player",
+    "updated_at": "2026-12-17T20:44:09Z"
+  },
+  "4404827608467": {
+    "hash": "36f25daa7ca34b96fb446e72fd6097c4339ef79a7265f34d26bc46130e58eac9",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/4404827608467howtounpinopti-hxjqjpjxfdts",
+    "path": "articles/How-to-unpin-OptiSigns-app-on-your-Managed-Android-Stick-Player.md",
+    "slug": "How-to-unpin-OptiSigns-app-on-your-Managed-Android-Stick-Player",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/4404827608467-How-to-unpin-OptiSigns-app-on-your-Managed-Android-Stick-Player",
+    "updated_at": "2026-12-17T20:44:08Z"
+  },
+  "4404608957075": {
+    "hash": "3da6585e0e69b976b89622eb9d6a93b2940bbed57f6ce213200bcf498e99ac21",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/4404608957075howtodeleteyou-y4me85k8d8yg",
+    "path": "articles/How-to-Delete-Your-Account-from-OptiSigns.md",
+    "slug": "How-to-Delete-Your-Account-from-OptiSigns",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/4404608957075-How-to-Delete-Your-Account-from-OptiSigns",
+    "updated_at": "2026-12-17T20:44:07Z"
+  },
+  "4403332894867": {
+    "hash": "bfff2e3195b11d2ab520c84fc44d2a3bf79c0c3c2254f96efc8cfe1f39494028",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/4403332894867settingupaudit-1ibngld5uw04",
+    "path": "articles/Setting-Up-Audit-Logging.md",
+    "slug": "Setting-Up-Audit-Logging",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/4403332894867-Setting-Up-Audit-Logging",
+    "updated_at": "2026-12-17T20:44:06Z"
+  },
+  "4403015887763": {
+    "hash": "43d11f20321383e8013860314df35d1181dc4a9d5276a8be48ffb455dea0a756",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/4403015887763howtomoderatey-sdnebip7fhxs",
+    "path": "articles/How-to-Moderate-Your-Social-Media-Feeds.md",
+    "slug": "How-to-Moderate-Your-Social-Media-Feeds",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/4403015887763-How-to-Moderate-Your-Social-Media-Feeds",
+    "updated_at": "2026-12-17T20:44:06Z"
+  },
+  "42830652820115": {
+    "hash": "11369d324ca30157116e845ad571e7df7f99520663570f730a7d5135a42eb86f",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/42830652820115yourtemplates-t74wdzn4b83g",
+    "path": "articles/Your-Templates.md",
+    "slug": "Your-Templates",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/42830652820115-Your-Templates",
+    "updated_at": "2026-12-17T20:44:05Z"
+  },
+  "360056655633": {
+    "hash": "54045dcc0440b74bb07fbf71c06ec0065947f130c38dff477b74fa68c610a85e",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360056655633howtochangetime-92706u7q76cg",
+    "path": "articles/How-to-Change-Time-Zone-on-Your-Raspberry-Pi-device.md",
+    "slug": "How-to-Change-Time-Zone-on-Your-Raspberry-Pi-device",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/360056655633-How-to-Change-Time-Zone-on-Your-Raspberry-Pi-device",
+    "updated_at": "2026-12-17T20:43:49Z"
+  },
+  "360016990233": {
+    "hash": "cba403b8dec31abd0db5fdc38c59ca5750bac36abefaac828e100a06aa1815a1",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360016990233multiusersinvit-ycq4s3pnhulq",
+    "path": "articles/Multi-users-Invite-your-team-members-to-your-account.md",
+    "slug": "Multi-users-Invite-your-team-members-to-your-account",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/360016990233-Multi-users-Invite-your-team-members-to-your-account",
+    "updated_at": "2026-12-17T20:43:49Z"
+  },
+  "360016375153": {
+    "hash": "64b93920d58f23d0dba576cdc5ba977b55063c17cb9d1193cdb127c590a766ea",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360016375153assigncontentto-0tpglikwocp9",
+    "path": "articles/Assign-content-to-your-screens.md",
+    "slug": "Assign-content-to-your-screens",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/360016375153-Assign-content-to-your-screens",
+    "updated_at": "2026-12-17T20:43:46Z"
+  },
+  "29232460955539": {
+    "hash": "70eabafd6b458b5d987a80dca84c20a1a325dc441ae074f5b1d9d1adcc20cd31",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/29232460955539howtocreatean-t0w0zy3uxel8",
+    "path": "articles/How-to-Create-an-Attract-Screen-for-Your-Kiosk.md",
+    "slug": "How-to-Create-an-Attract-Screen-for-Your-Kiosk",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/29232460955539-How-to-Create-an-Attract-Screen-for-Your-Kiosk",
+    "updated_at": "2026-12-17T20:43:45Z"
+  },
+  "28295074995859": {
+    "hash": "473ea1aae00093a135a96f291c2b557e01387ed42d5f58816df8e03fbc984f1f",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/28295074995859howtomanagean-qqmptemvp99z",
+    "path": "articles/How-to-Manage-and-Edit-Your-Playlist-Settings.md",
+    "slug": "How-to-Manage-and-Edit-Your-Playlist-Settings",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/28295074995859-How-to-Manage-and-Edit-Your-Playlist-Settings",
+    "updated_at": "2026-12-17T20:43:44Z"
+  },
+  "20750060900883": {
+    "hash": "2937bf855493781626e264d9acff6c3adf70602c451433869e4a48285dedc487",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/20750060900883yourfacebookp-0hxy1ljomabp",
+    "path": "articles/Your-Facebook-Page-Doesn-t-Show-in-The-Dropdown-List.md",
+    "slug": "Your-Facebook-Page-Doesn-t-Show-in-The-Dropdown-List",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/20750060900883-Your-Facebook-Page-Doesn-t-Show-in-The-Dropdown-List",
+    "updated_at": "2026-12-17T20:43:43Z"
+  },
+  "18381542133779": {
+    "hash": "4be6fa644b2b795604a1e13e04c39893ca75a487cfab8be9117b3aab64aba06b",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/18381542133779howtoconfigur-pvfc6qxk48ud",
+    "path": "articles/How-to-Configure-Multi-Factor-Authentication-with-your-OptiSigns-account.md",
+    "slug": "How-to-Configure-Multi-Factor-Authentication-with-your-OptiSigns-account",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/18381542133779-How-to-Configure-Multi-Factor-Authentication-with-your-OptiSigns-account",
+    "updated_at": "2026-12-17T20:43:42Z"
+  },
+  "15268811715347": {
+    "hash": "7b6f16820d4948a19d98d08166ea56b78d68b6d0ea140bd46664f94cf15cb811",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/15268811715347cannotfindthe-yxattk9r5z45",
+    "path": "articles/Cannot-find-the-OptiSigns-app-on-Your-Samsung-Smart-TV.md",
+    "slug": "Cannot-find-the-OptiSigns-app-on-Your-Samsung-Smart-TV",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/15268811715347-Cannot-find-the-OptiSigns-app-on-Your-Samsung-Smart-TV",
+    "updated_at": "2026-12-17T20:43:41Z"
+  },
+  "1500009937122": {
+    "hash": "ffac8e4aa7bb9b2a0bb116c9b8bdd09c1d6ffce640b957976361b060d61aee48",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/1500009937122resolveautosta-r5nxx8fnr0ca",
+    "path": "articles/Resolve-Autostart-issues-on-your-Android-TV-devices.md",
+    "slug": "Resolve-Autostart-issues-on-your-Android-TV-devices",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/1500009937122-Resolve-Autostart-issues-on-your-Android-TV-devices",
+    "updated_at": "2026-12-17T20:43:40Z"
+  },
+  "1500008008981": {
+    "hash": "e0e53857e094bc9dd387448efb7833e079f2fba8a947800b2e7ecb322c1a4dfb",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/1500008008981howtoenablessh-6hrq79u43akf",
+    "path": "articles/How-to-enable-SSH-for-your-Raspberry-Pi.md",
+    "slug": "How-to-enable-SSH-for-your-Raspberry-Pi",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/1500008008981-How-to-enable-SSH-for-your-Raspberry-Pi",
+    "updated_at": "2026-12-17T20:43:39Z"
+  },
+  "12947300131731": {
+    "hash": "e56775b3e385458b29cddb7b45294391c32d02ae7db09123c2c1ec22ccfc6275",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/12947300131731showhidedownl-6cxaaej8azr6",
+    "path": "articles/Show-Hide-downloading-status-on-your-Player.md",
+    "slug": "Show-Hide-downloading-status-on-your-Player",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/12947300131731-Show-Hide-downloading-status-on-your-Player",
+    "updated_at": "2026-12-17T20:43:38Z"
+  },
+  "10159088954387": {
+    "hash": "c8eb4f0c5436b0c09813abaa9274878508b761b78cc03f77f582023fb0185284",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/10159088954387howtoputlivet-izgiinpmay13",
+    "path": "articles/How-to-put-Live-TV-on-your-screens-with-OptiSigns.md",
+    "slug": "How-to-put-Live-TV-on-your-screens-with-OptiSigns",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/10159088954387-How-to-put-Live-TV-on-your-screens-with-OptiSigns",
+    "updated_at": "2026-12-17T20:43:37Z"
+  },
+  "7592123111699": {
+    "hash": "0fb05cfa6d1e7713f9a99f9844e7a6e38d26c404ec57e63ee1bd367631a7ff1e",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/7592123111699hostyourhtmljs-anx9sm7rt8pj",
+    "path": "articles/Host-your-HTML-JS-or-Create-your-own-Web-App-with-Hosted-Website.md",
+    "slug": "Host-your-HTML-JS-or-Create-your-own-Web-App-with-Hosted-Website",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/7592123111699-Host-your-HTML-JS-or-Create-your-own-Web-App-with-Hosted-Website",
+    "updated_at": "2026-12-17T20:43:37Z"
+  },
+  "8369526604435": {
+    "hash": "1eeb293ab273c2eafe4b008a3adafd99712495653d2422a668cd05e0fba099ee",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/8369526604435howtousethevid-m1publ158oz8",
+    "path": "articles/How-to-use-the-Video-Stream-app.md",
+    "slug": "How-to-use-the-Video-Stream-app",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/8369526604435-How-to-use-the-Video-Stream-app",
+    "updated_at": "2026-12-17T20:43:27Z"
+  },
+  "6091289267475": {
+    "hash": "c870f70d5b9c6473e1cd0105fe053207a1539ba519341aa7338704c8485702c9",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/6091289267475howtousethemat-x5if6mxj3rt1",
+    "path": "articles/How-to-Use-the-Matterport-App.md",
+    "slug": "How-to-Use-the-Matterport-App",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/6091289267475-How-to-Use-the-Matterport-App",
+    "updated_at": "2026-12-17T20:43:26Z"
+  },
+  "4472060158355": {
+    "hash": "b922d7923e24a99c8c98dde3e9765c09937263b9e65c59f903d9fedb9f826b90",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/4472060158355howtogetthelis-4nm8de7eq8b5",
+    "path": "articles/How-to-get-the-list-of-playlists-where-the-asset-is-used.md",
+    "slug": "How-to-get-the-list-of-playlists-where-the-asset-is-used",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/4472060158355-How-to-get-the-list-of-playlists-where-the-asset-is-used",
+    "updated_at": "2026-12-17T20:43:25Z"
+  },
+  "4408052029587": {
+    "hash": "2abfc28cc8343b7988cfd2fdd39fdd1463c24b4f2d6f25550bd3373262ebcb23",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/4408052029587howtouseweathe-a37es3ren3mt",
+    "path": "articles/How-to-Use-Weather-Apps-Based-on-Device-Location.md",
+    "slug": "How-to-Use-Weather-Apps-Based-on-Device-Location",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/4408052029587-How-to-Use-Weather-Apps-Based-on-Device-Location",
+    "updated_at": "2026-12-17T20:43:24Z"
+  },
+  "360063693093": {
+    "hash": "7290da6daf2040189d5d71f4d436d4c61bb44ba13baf363252f86bfa572d1ff9",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360063693093howtouseapprova-9his5abzv34n",
+    "path": "articles/How-to-use-Approval-Workflow-feature.md",
+    "slug": "How-to-use-Approval-Workflow-feature",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/360063693093-How-to-use-Approval-Workflow-feature",
+    "updated_at": "2026-12-17T20:43:23Z"
+  },
+  "360060919453": {
+    "hash": "a41fa3321e307d24575385283b19139e1a4832edbb1b656930d60ec27725a8d3",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360060919453howtousethezend-ffwh783mx0tq",
+    "path": "articles/How-to-Use-the-Zendesk-App.md",
+    "slug": "How-to-Use-the-Zendesk-App",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/360060919453-How-to-Use-the-Zendesk-App",
+    "updated_at": "2026-12-17T20:43:22Z"
+  },
+  "360059386254": {
+    "hash": "4300fb8d911ab9a3a93d5cd8674208b1a3465bc250b7ca52d52e6689c80e4762",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360059386254howtousetheyout-8ams4vqa97bz",
+    "path": "articles/How-to-Use-the-YouTube-Playlist-App-with-OptiSigns.md",
+    "slug": "How-to-Use-the-YouTube-Playlist-App-with-OptiSigns",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/360059386254-How-to-Use-the-YouTube-Playlist-App-with-OptiSigns",
+    "updated_at": "2026-12-17T20:43:21Z"
+  },
+  "360050855313": {
+    "hash": "d9bc924f879fe78da7fc142d2fb0bdc4c4c0648f78aaa568d1f61cdbe2465aed",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360050855313howtolinkinstag-ja13dhdipjly",
+    "path": "articles/How-to-link-Instagram-Business-or-Creator-Account-to-Facebook-Account.md",
+    "slug": "How-to-link-Instagram-Business-or-Creator-Account-to-Facebook-Account",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/360050855313-How-to-link-Instagram-Business-or-Creator-Account-to-Facebook-Account",
+    "updated_at": "2026-12-17T20:43:20Z"
+  },
+  "360049159814": {
+    "hash": "ef095f67f16661094ac6bcff57a231d5b59544a6b3b0a01ffef9fe9b6b6040b0",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360049159814howtousethewall-4zpr2sifmcph",
+    "path": "articles/How-to-Use-the-Walls-io-App.md",
+    "slug": "How-to-Use-the-Walls-io-App",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/360049159814-How-to-Use-the-Walls-io-App",
+    "updated_at": "2026-12-17T20:43:19Z"
+  },
+  "360044619014": {
+    "hash": "5a1d5fccd27cdf31d6cb79b76a547ddd6f17812ca8f3274edd53789af0760b17",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360044619014howtousetheface-otpupv95obcl",
+    "path": "articles/How-to-Use-the-Facebook-Counter-App.md",
+    "slug": "How-to-Use-the-Facebook-Counter-App",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/360044619014-How-to-Use-the-Facebook-Counter-App",
+    "updated_at": "2026-12-17T20:43:18Z"
+  },
+  "360041476213": {
+    "hash": "e18fe197c57d1102acab6886985991ddc761296fd23b4cdd693b2b7e4b484ae1",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360041476213howtousethecnnw-w70ger6p2t4x",
+    "path": "articles/How-to-use-the-CNN-Wall-App.md",
+    "slug": "How-to-use-the-CNN-Wall-App",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/360041476213-How-to-use-the-CNN-Wall-App",
+    "updated_at": "2026-12-17T20:43:17Z"
+  },
+  "360040991534": {
+    "hash": "a2b54019c5ceffa91ada8b615c02c4eecc43341d43df23bb64265b377e0f8c7f",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360040991534howtousethetech-thhs8bqdeo2d",
+    "path": "articles/How-to-use-the-TechCrunch-News-App.md",
+    "slug": "How-to-use-the-TechCrunch-News-App",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/360040991534-How-to-use-the-TechCrunch-News-App",
+    "updated_at": "2026-12-17T20:43:16Z"
+  },
+  "360038769394": {
+    "hash": "6504568765092e20e4b2ca087c9cf189fd6fcfe022a40bd55074196838dfb23a",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360038769394howtocreateandu-zfoqiiit86oq",
+    "path": "articles/How-to-Create-and-Use-the-Yelp-App.md",
+    "slug": "How-to-Create-and-Use-the-Yelp-App",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/360038769394-How-to-Create-and-Use-the-Yelp-App",
+    "updated_at": "2026-12-17T20:43:15Z"
+  },
+  "31960461758611": {
+    "hash": "f9af5bd6ab164c8f75043be3258bcd6d23d86b5f641107c5a8c465d7aff147ba",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/31960461758611howtoorderapr-a9cm9z6ma89u",
+    "path": "articles/How-to-Order-a-Preconfigured-OptiSigns-Android-Stick.md",
+    "slug": "How-to-Order-a-Preconfigured-OptiSigns-Android-Stick",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/31960461758611-How-to-Order-a-Preconfigured-OptiSigns-Android-Stick",
+    "updated_at": "2026-12-17T20:43:12Z"
+  },
+  "24338756617747": {
+    "hash": "43a3c9a64e73bb68216edc8a2f5fd5efac3cfa0fa76c9c136e42ba220d6f76a8",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/24338756617747feedsandhowto-ysjjrfu3ikqy",
+    "path": "articles/Feeds-and-How-to-Use-Them.md",
+    "slug": "Feeds-and-How-to-Use-Them",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/24338756617747-Feeds-and-How-to-Use-Them",
+    "updated_at": "2026-12-17T20:43:10Z"
+  },
+  "21708242980755": {
+    "hash": "c0b81a8dcea0ab704898fa10a76fb16bd787fa796e97f4f51708b5046afb321d",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/21708242980755sharingplayli-gflfhx2vy1dz",
+    "path": "articles/Sharing-Playlists-and-Folders-with-External-Users.md",
+    "slug": "Sharing-Playlists-and-Folders-with-External-Users",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/21708242980755-Sharing-Playlists-and-Folders-with-External-Users",
+    "updated_at": "2026-12-17T20:43:09Z"
+  },
+  "1500011611322": {
+    "hash": "00f057d3ae2161df0e807df14ca4ec44aa79aef98d9f71119616f0b7d2a599d5",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/1500011611322howtousethecbc-rjsyu5m4dukl",
+    "path": "articles/How-to-use-the-CBC-News-App.md",
+    "slug": "How-to-use-the-CBC-News-App",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/1500011611322-How-to-use-the-CBC-News-App",
+    "updated_at": "2026-12-17T20:43:08Z"
+  },
+  "360016252654": {
+    "hash": "3ba2fb042d801f6873974dc15042db4438731125d0315c21f3d4fcd331702b3f",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360016252654doesoptisignsof-h5wd7wr8y7nh",
+    "path": "articles/Does-OptiSigns-offer-Non-profit-Education-discount.md",
+    "slug": "Does-OptiSigns-offer-Non-profit-Education-discount",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/360016252654-Does-OptiSigns-offer-Non-profit-Education-discount",
+    "updated_at": "2026-12-17T15:40:57Z"
+  },
+  "29838866920211": {
+    "hash": "b9fba9ae385b6c5d89123f55df75d0016041e6ba20d8c7baec3426783685a3ea",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/29838866920211howtoaddgoogl-hyra3pevikmt",
+    "path": "articles/How-to-add-Google-Sheets-as-a-DataSource-for-OptiSync.md",
+    "slug": "How-to-add-Google-Sheets-as-a-DataSource-for-OptiSync",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/29838866920211-How-to-add-Google-Sheets-as-a-DataSource-for-OptiSync",
+    "updated_at": "2026-12-17T15:40:06Z"
+  },
+  "44650391786131": {
+    "hash": "d6f9a4dbdb94c5d32a5e6c82bad34449988f5542716550086d979c3664dd2973",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/44650391786131kiosksetuphub-m30rkwnofpxh",
+    "path": "articles/Kiosk-Setup-Hub.md",
+    "slug": "Kiosk-Setup-Hub",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/44650391786131-Kiosk-Setup-Hub",
+    "updated_at": "2026-12-17T15:39:05Z"
+  },
+  "360016252394": {
+    "hash": "7bbfe424598761a881835a7abbec6fa97a0f301736f64e5dd410f53f293c1cf6",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360016252394webbrowserasopt-bm1bflwrw8ay",
+    "path": "articles/Web-browser-as-OptiSigns-player.md",
+    "slug": "Web-browser-as-OptiSigns-player",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/360016252394-Web-browser-as-OptiSigns-player",
+    "updated_at": "2026-12-17T15:38:43Z"
+  },
+  "29863080711059": {
+    "hash": "20bcb15ce91dcb270a25ddbe9b0347ad85ae2e9c71fca0e43da2ca709b1e5ec3",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/29863080711059howtoaddamicr-ovjncyll4g9y",
+    "path": "articles/How-to-add-a-Microsoft-365-Excel-Spreadsheet-as-a-DataSource-for-OptiSync.md",
+    "slug": "How-to-add-a-Microsoft-365-Excel-Spreadsheet-as-a-DataSource-for-OptiSync",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/29863080711059-How-to-add-a-Microsoft-365-Excel-Spreadsheet-as-a-DataSource-for-OptiSync",
+    "updated_at": "2026-12-17T15:38:25Z"
+  },
+  "360021856013": {
+    "hash": "ce508aa28944d9b364d2791aef99238baeca238a82e5ea77d1b3ee26861bc0dd",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360021856013useyourmacwindo-1zs04xa67aa7",
+    "path": "articles/Use-Your-Mac-Windows-Device-as-a-Test-Screen.md",
+    "slug": "Use-Your-Mac-Windows-Device-as-a-Test-Screen",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/360021856013-Use-Your-Mac-Windows-Device-as-a-Test-Screen",
+    "updated_at": "2026-12-17T15:36:09Z"
+  },
+  "17882306279315": {
+    "hash": "448ec07db3b1116c2a3be3aa4f38f98754dbd48e5159c876179b141af8a62697",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/17882306279315samsungsmarts-tedyrxuio681",
+    "path": "articles/Samsung-Smart-Signage-Platform-SSSP-Supported-Model-List.md",
+    "slug": "Samsung-Smart-Signage-Platform-SSSP-Supported-Model-List",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/17882306279315-Samsung-Smart-Signage-Platform-SSSP-Supported-Model-List",
+    "updated_at": "2026-12-17T15:35:08Z"
   }
 }

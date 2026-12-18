@@ -2,7 +2,7 @@
 title: "How to use the Video Stream app"
 article_id: 8369526604435
 source_url: https://support.optisigns.com/hc/en-us/articles/8369526604435-How-to-use-the-Video-Stream-app
-updated_at: 2026-11-25T18:04:34Z
+updated_at: 2026-12-17T20:43:27Z
 ---
 
 # How to use the Video Stream app

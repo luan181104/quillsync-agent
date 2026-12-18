@@ -2,7 +2,7 @@
 title: "How to Use the Walls.io App"
 article_id: 360049159814
 source_url: https://support.optisigns.com/hc/en-us/articles/360049159814-How-to-Use-the-Walls-io-App
-updated_at: 2026-11-25T18:07:55Z
+updated_at: 2026-12-17T20:43:19Z
 ---
 
 # How to Use the Walls.io App

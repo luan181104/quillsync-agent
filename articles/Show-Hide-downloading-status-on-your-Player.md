@@ -2,7 +2,7 @@
 title: "Show/Hide downloading status on your Player"
 article_id: 12947300131731
 source_url: https://support.optisigns.com/hc/en-us/articles/12947300131731-Show-Hide-downloading-status-on-your-Player
-updated_at: 2026-09-08T08:53:05Z
+updated_at: 2026-12-17T20:43:38Z
 ---
 
 # Show/Hide downloading status on your Player
@@ -34,3 +34,12 @@ Or on the player, you can open Side Menu \-\> Advanced Options \-\> and uncheck 
 That's it!
 
 If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at[support@optisigns.com](mailto:support@optisigns.com)
+
+---
+
+## Related Articles
+
+- [Show Offline Indicator Feature](https://support.optisigns.com/hc/en-us/articles/12498801963027?ref=related)
+- [OptiSigns Pro Player Advanced Features](https://support.optisigns.com/hc/en-us/articles/35577511423635?ref=related)
+- [Edit Screen: What does each option do?](https://support.optisigns.com/hc/en-us/articles/360048914673?ref=related)
+- [Why Does My Screen Show as "Offline" on the Web Portal?](https://support.optisigns.com/hc/en-us/articles/360016484473?ref=related)

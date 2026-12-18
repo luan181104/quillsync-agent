@@ -2,7 +2,7 @@
 title: "Cannot find the OptiSigns app on Your Samsung Smart TV"
 article_id: 15268811715347
 source_url: https://support.optisigns.com/hc/en-us/articles/15268811715347-Cannot-find-the-OptiSigns-app-on-Your-Samsung-Smart-TV
-updated_at: 2026-10-21T09:26:59Z
+updated_at: 2026-12-17T20:43:41Z
 ---
 
 # Cannot find the OptiSigns app on Your Samsung Smart TV
@@ -32,3 +32,12 @@ Note: Altering the region or country on your Samsung Smart TV may affect certain
 After changing the region or country, you may need to restart your Samsung Smart TV for the modifications to take effect.
 
 We hope this guide assists you in changing the region on your Samsung Smart TV. If you require any further assistance or have additional questions, please don't hesitate to reach out to our customer support team for help.
+
+---
+
+## Related Articles
+
+- [Installing OptiSigns on Samsung Tizen Smart TVs](https://support.optisigns.com/hc/en-us/articles/14726570281875?ref=related)
+- [Samsung Smart Signage Platform (SSSP) Supported Model List](https://support.optisigns.com/hc/en-us/articles/17882306279315?ref=related)
+- [Samsung Tizen TVs Troubleshooting Guide](https://support.optisigns.com/hc/en-us/articles/28424138317971?ref=related)
+- [Setting Up Your Samsung Smart Signage Platform (SSSP \- Commercial Grade)](https://support.optisigns.com/hc/en-us/articles/11116333259283?ref=related)

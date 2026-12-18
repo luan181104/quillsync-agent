@@ -2,7 +2,7 @@
 title: "How to add a QR Code in designs using OptiSigns’ Designer"
 article_id: 25127398699667
 source_url: https://support.optisigns.com/hc/en-us/articles/25127398699667-How-to-add-a-QR-Code-in-designs-using-OptiSigns-Designer
-updated_at: 2026-12-15T17:57:59Z
+updated_at: 2026-12-17T20:43:11Z
 ---
 
 # How to add a QR Code in designs using OptiSigns’ Designer

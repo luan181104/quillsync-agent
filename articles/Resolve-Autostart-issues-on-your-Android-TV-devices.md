@@ -2,7 +2,7 @@
 title: "Resolve Autostart issues on your Android TV devices"
 article_id: 1500009937122
 source_url: https://support.optisigns.com/hc/en-us/articles/1500009937122-Resolve-Autostart-issues-on-your-Android-TV-devices
-updated_at: 2026-08-24T21:20:19Z
+updated_at: 2026-12-17T20:43:40Z
 ---
 
 # Resolve Autostart issues on your Android TV devices

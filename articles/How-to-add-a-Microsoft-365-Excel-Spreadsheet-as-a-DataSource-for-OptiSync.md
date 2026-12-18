@@ -2,7 +2,7 @@
 title: "How to add a Microsoft 365 Excel Spreadsheet as a DataSource for OptiSync"
 article_id: 29863080711059
 source_url: https://support.optisigns.com/hc/en-us/articles/29863080711059-How-to-add-a-Microsoft-365-Excel-Spreadsheet-as-a-DataSource-for-OptiSync
-updated_at: 2026-09-10T09:51:23Z
+updated_at: 2026-12-17T15:38:25Z
 ---
 
 # How to add a Microsoft 365 Excel Spreadsheet as a DataSource for OptiSync
@@ -77,3 +77,15 @@ The duration of time between updates if you chose "Periodic direct access" or "P
 ## That's it!
 
 Now you've successfully added your Excel spreadsheet as a DataSource to be used for data mapping with OptiSync!
+
+ 
+
+---
+
+## Related Articles
+
+- [How to Set Up Dynamic Data Mapping with OptiSync](https://support.optisigns.com/hc/en-us/articles/29217646663187?ref=related)
+- [How to add Google Sheets as a DataSource for OptiSync](https://support.optisigns.com/hc/en-us/articles/29838866920211?ref=related)
+- [How to Display Birthday Lists with OptiSync Data Mapping and Google Sheets](https://support.optisigns.com/hc/en-us/articles/29979283289235?ref=related)
+- [Widgets in Designer](https://support.optisigns.com/hc/en-us/articles/42436941395475?ref=related)
+- [How to Use Microsoft Excel Online with OptiSigns](https://support.optisigns.com/hc/en-us/articles/4529298306963?ref=related)

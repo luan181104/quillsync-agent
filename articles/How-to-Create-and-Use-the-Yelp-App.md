@@ -2,7 +2,7 @@
 title: "How to Create and Use the Yelp App"
 article_id: 360038769394
 source_url: https://support.optisigns.com/hc/en-us/articles/360038769394-How-to-Create-and-Use-the-Yelp-App
-updated_at: 2026-11-25T18:09:21Z
+updated_at: 2026-12-17T20:43:15Z
 ---
 
 # How to Create and Use the Yelp App

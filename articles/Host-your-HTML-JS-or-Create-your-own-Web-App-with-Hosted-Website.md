@@ -2,7 +2,7 @@
 title: "Host your HTML/JS or Create your own Web App with Hosted Website"
 article_id: 7592123111699
 source_url: https://support.optisigns.com/hc/en-us/articles/7592123111699-Host-your-HTML-JS-or-Create-your-own-Web-App-with-Hosted-Website
-updated_at: 2026-09-09T19:14:29Z
+updated_at: 2026-12-17T20:43:37Z
 ---
 
 # Host your HTML/JS or Create your own Web App with Hosted Website
@@ -74,3 +74,13 @@ To use this editor, you will need to either Import your project Zip file (not th
 ![Import Project(Zip), Blank (HTML5/JS), Blank React and Template 1 highlighted on the start page](https://support.optisigns.com/hc/article_attachments/55258724817043)
 
 If you need API to push data to device level and use your web app to consume this data, or if you further questions on how to use a Hosted Website please contact us at [support@optisigns.com](mailto:support@optisigns.com).
+
+---
+
+## Related Articles
+
+- [How to Use the Website App and Display URLs on OptiSigns](https://support.optisigns.com/hc/en-us/articles/360016382473?ref=related)
+- [How to use the Web Scripting App](https://support.optisigns.com/hc/en-us/articles/1500012522362?ref=related)
+- [How to use Embed App](https://support.optisigns.com/hc/en-us/articles/360035815114?ref=related)
+- [How to Use the Advanced Website App](https://support.optisigns.com/hc/en-us/articles/5149077938835?ref=related)
+- [Build Integrations Using the OptiSigns Enterprise App](https://support.optisigns.com/hc/en-us/articles/13320135306515?ref=related)

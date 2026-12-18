@@ -2,7 +2,7 @@
 title: "How to put Live TV on your screens with OptiSigns"
 article_id: 10159088954387
 source_url: https://support.optisigns.com/hc/en-us/articles/10159088954387-How-to-put-Live-TV-on-your-screens-with-OptiSigns
-updated_at: 2026-09-17T05:00:57Z
+updated_at: 2026-12-17T20:43:37Z
 ---
 
 # How to put Live TV on your screens with OptiSigns
@@ -55,6 +55,16 @@ You can also put it in the splitscreen app, then you will be able to have other 
 ![A TV playing the Live TV stream in a split screen beside a social feed and a stock ticker.](https://support.optisigns.com/hc/article_attachments/10159027869971)
 
  
+
+---
+
+## Related Articles
+
+- [How to use HDMI \& other video input sources in with OptiSigns](https://support.optisigns.com/hc/en-us/articles/1500002042241?ref=related)
+- [How to Use the Live TV with Ads App](https://support.optisigns.com/hc/en-us/articles/1500006130902?ref=related)
+- [How to use the Video Stream app](https://support.optisigns.com/hc/en-us/articles/8369526604435?ref=related)
+- [How to use Streaming App with OptiSigns](https://support.optisigns.com/hc/en-us/articles/16364134190355?ref=related)
+- [How to use livestream.com app](https://support.optisigns.com/hc/en-us/articles/4410655948563?ref=related)
 
 ### **That's all! Congratulation!**
 

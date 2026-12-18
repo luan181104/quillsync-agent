@@ -2,7 +2,7 @@
 title: "How to Use the Zendesk App"
 article_id: 360060919453
 source_url: https://support.optisigns.com/hc/en-us/articles/360060919453-How-to-Use-the-Zendesk-App
-updated_at: 2026-11-25T18:06:49Z
+updated_at: 2026-12-17T20:43:22Z
 ---
 
 # How to Use the Zendesk App

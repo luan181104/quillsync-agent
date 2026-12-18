@@ -2,7 +2,7 @@
 title: "What happen if internet connection is lost?"
 article_id: 360016376793
 source_url: https://support.optisigns.com/hc/en-us/articles/360016376793-What-happen-if-internet-connection-is-lost
-updated_at: 2026-12-10T14:31:15Z
+updated_at: 2026-12-17T15:40:44Z
 ---
 
 # What happen if internet connection is lost?

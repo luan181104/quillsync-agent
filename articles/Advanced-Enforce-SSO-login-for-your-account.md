@@ -2,7 +2,7 @@
 title: "Advanced: Enforce SSO login for your account"
 article_id: 360061576673
 source_url: https://support.optisigns.com/hc/en-us/articles/360061576673-Advanced-Enforce-SSO-login-for-your-account
-updated_at: 2026-11-25T20:20:52Z
+updated_at: 2026-12-17T20:43:50Z
 ---
 
 # Advanced: Enforce SSO login for your account

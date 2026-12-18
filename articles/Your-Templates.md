@@ -2,7 +2,7 @@
 title: "Your Templates"
 article_id: 42830652820115
 source_url: https://support.optisigns.com/hc/en-us/articles/42830652820115-Your-Templates
-updated_at: 2026-09-10T11:36:56Z
+updated_at: 2026-12-17T20:44:05Z
 ---
 
 # Your Templates
@@ -77,6 +77,16 @@ This component can then be moved around and placed as needed. It will be present
 To delete a Custom Component, hover over it and click the trash can:
 
 ![custom component how to delete](https://support.optisigns.com/hc/article_attachments/42830684546067)
+
+---
+
+## Related Articles
+
+- [Getting Started with Designer](https://support.optisigns.com/hc/en-us/articles/42087942047379?ref=related)
+- [Widgets in Designer](https://support.optisigns.com/hc/en-us/articles/42436941395475?ref=related)
+- [Photos, GIFs, and QR Codes in Designer](https://support.optisigns.com/hc/en-us/articles/42526907045651?ref=related)
+- [Brand Kit and Enforcing Brand Guidelines](https://support.optisigns.com/hc/en-us/articles/42313875427859?ref=related)
+- [How to organize templates and share across teams](https://support.optisigns.com/hc/en-us/articles/4428997257491?ref=related)
 
 ### **That’s all!**
 

@@ -2,7 +2,7 @@
 title: "Setting Up Audit Logging"
 article_id: 4403332894867
 source_url: https://support.optisigns.com/hc/en-us/articles/4403332894867-Setting-Up-Audit-Logging
-updated_at: 2026-09-21T20:44:11Z
+updated_at: 2026-12-17T20:44:06Z
 ---
 
 # Setting Up Audit Logging
@@ -65,3 +65,13 @@ You can also export the data out to CSV, Excel or PDF:
 You have activated and learned how to use the Audit Log feature.
 
 If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com).
+
+---
+
+## Related Articles
+
+- [Advanced: Proof of Play (or Playback report)](https://support.optisigns.com/hc/en-us/articles/360058936513?ref=related)
+- [Data Residency and OptiSigns](https://support.optisigns.com/hc/en-us/articles/9169378546195?ref=related)
+- [How to set up Monitoring Alert feature](https://support.optisigns.com/hc/en-us/articles/4403306341523?ref=related)
+- [Advanced Security: Managing User Roles](https://support.optisigns.com/hc/en-us/articles/360046356113?ref=related)
+- [Get Started with OptiSigns API](https://support.optisigns.com/hc/en-us/articles/4414563863827?ref=related)

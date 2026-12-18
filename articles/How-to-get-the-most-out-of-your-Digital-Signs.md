@@ -2,7 +2,7 @@
 title: "How to get the most out of your Digital Signs"
 article_id: 25607930101907
 source_url: https://support.optisigns.com/hc/en-us/articles/25607930101907-How-to-get-the-most-out-of-your-Digital-Signs
-updated_at: 2026-12-04T20:39:42Z
+updated_at: 2026-12-17T15:37:23Z
 ---
 
 # How to get the most out of your Digital Signs

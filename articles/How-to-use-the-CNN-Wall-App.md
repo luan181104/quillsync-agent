@@ -2,7 +2,7 @@
 title: "How to use the CNN Wall App"
 article_id: 360041476213
 source_url: https://support.optisigns.com/hc/en-us/articles/360041476213-How-to-use-the-CNN-Wall-App
-updated_at: 2026-11-25T18:09:14Z
+updated_at: 2026-12-17T20:43:17Z
 ---
 
 # How to use the CNN Wall App

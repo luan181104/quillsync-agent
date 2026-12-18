@@ -2,7 +2,7 @@
 title: "How to Manage and Edit Your Playlist Settings"
 article_id: 28295074995859
 source_url: https://support.optisigns.com/hc/en-us/articles/28295074995859-How-to-Manage-and-Edit-Your-Playlist-Settings
-updated_at: 2026-10-14T18:00:33Z
+updated_at: 2026-12-17T20:43:44Z
 ---
 
 # How to Manage and Edit Your Playlist Settings
@@ -212,6 +212,16 @@ The available colors are shown below:
 ![One playlist selected with the Share Link icon in the selection bar](https://support.optisigns.com/hc/article_attachments/55401188541459)
 
 To learn more about this feature, click [here](https://support.optisigns.com/hc/en-us/articles/21708242980755-How-to-Share-Playlist-and-Folder-with-External-Users)
+
+---
+
+## Related Articles
+
+- [How to Create \& Use Playlists](https://support.optisigns.com/hc/en-us/articles/28295104605843?ref=related)
+- [How to Create and Use Nested Playlists](https://support.optisigns.com/hc/en-us/articles/360043621953?ref=related)
+- [Advanced Playlist Item Playback Control \& Campaign Management](https://support.optisigns.com/hc/en-us/articles/22474034993043?ref=related)
+- [How to set an asset to Live or Expire at specific time](https://support.optisigns.com/hc/en-us/articles/360042736794?ref=related)
+- [How to Use Content Tags in The Playlist](https://support.optisigns.com/hc/en-us/articles/20879903340947?ref=related)
 
 ---
 

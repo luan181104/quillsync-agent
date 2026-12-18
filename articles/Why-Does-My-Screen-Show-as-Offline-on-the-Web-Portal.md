@@ -2,7 +2,7 @@
 title: "Why Does My Screen Show as 'Offline' on the Web Portal?"
 article_id: 360016484473
 source_url: https://support.optisigns.com/hc/en-us/articles/360016484473-Why-Does-My-Screen-Show-as-Offline-on-the-Web-Portal
-updated_at: 2026-12-10T16:56:50Z
+updated_at: 2026-12-17T15:35:05Z
 ---
 
 # Why Does My Screen Show as "Offline" on the Web Portal?

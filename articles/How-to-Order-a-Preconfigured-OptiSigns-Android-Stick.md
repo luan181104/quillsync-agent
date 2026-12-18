@@ -2,7 +2,7 @@
 title: "How to Order a Preconfigured OptiSigns Android Stick"
 article_id: 31960461758611
 source_url: https://support.optisigns.com/hc/en-us/articles/31960461758611-How-to-Order-a-Preconfigured-OptiSigns-Android-Stick
-updated_at: 2026-09-10T09:51:37Z
+updated_at: 2026-12-17T20:43:12Z
 ---
 
 # How to Order a Preconfigured OptiSigns Android Stick
@@ -49,3 +49,13 @@ You can also order devices through other channels:
 - Buy from [Amazon.com](https://links.optisigns.com/optistick-amazon-us) ([CA](https://links.optisigns.com/optistick-amazon-ca), [UK](https://links.optisigns.com/optistick-amazon-uk), [DE](https://links.optisigns.com/optistick-amazon-de))
 
 #### That's it! Now, you can bring your screens to life with OptiSigns!
+
+---
+
+## Related Articles
+
+- [Where to Buy OptiSigns Devices](https://support.optisigns.com/hc/en-us/articles/32129032857875?ref=related)
+- [Pre\-configure Wi\-Fi with OptiSigns devices](https://support.optisigns.com/hc/en-us/articles/360055549854?ref=related)
+- [How does pre\-configured devices labeled in shipping package?](https://support.optisigns.com/hc/en-us/articles/360055546594?ref=related)
+- [How to Perform Mass Provisioning with OptiSigns](https://support.optisigns.com/hc/en-us/articles/4416542923667?ref=related)
+- [OptiStick Troubleshooting Guide](https://support.optisigns.com/hc/en-us/articles/40147900639891?ref=related)

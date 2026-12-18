@@ -2,7 +2,7 @@
 title: "How to get the list of playlists where the asset is used"
 article_id: 4472060158355
 source_url: https://support.optisigns.com/hc/en-us/articles/4472060158355-How-to-get-the-list-of-playlists-where-the-asset-is-used
-updated_at: 2026-09-04T11:19:07Z
+updated_at: 2026-12-17T20:43:25Z
 ---
 
 # How to get the list of playlists where the asset is used
@@ -24,6 +24,15 @@ When there are a lot of assets and playlists to manage, especially the assets ar
 You can see all the playlists in the popup window, and the playlist name is clickable, it will redirect you to the playlist editor of the chosen playlist. You can manage the playlist content there.
 
  
+
+---
+
+## Related Articles
+
+- [How to replace/update an existing asset (image, video, documents)](https://support.optisigns.com/hc/en-us/articles/1500009498782?ref=related)
+- [How to Create \& Use Playlists](https://support.optisigns.com/hc/en-us/articles/28295104605843?ref=related)
+- [Add 1 or multiple assets to many playlists at the same time](https://support.optisigns.com/hc/en-us/articles/4404616139411?ref=related)
+- [How Can I Remove/Delete Uploaded Files or Assets?](https://support.optisigns.com/hc/en-us/articles/360025661053?ref=related)
 
 ### **That's all!**
 

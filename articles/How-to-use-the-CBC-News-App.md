@@ -2,7 +2,7 @@
 title: "How to use the CBC News App"
 article_id: 1500011611322
 source_url: https://support.optisigns.com/hc/en-us/articles/1500011611322-How-to-use-the-CBC-News-App
-updated_at: 2026-11-25T18:06:05Z
+updated_at: 2026-12-17T20:43:08Z
 ---
 
 # How to use the CBC News App
