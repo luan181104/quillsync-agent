@@ -175,14 +175,6 @@
     "source_url": "https://support.optisigns.com/hc/en-us/articles/58353855836307-How-to-Use-Trash-to-Restore-Deleted-Content",
     "updated_at": "2026-12-11T18:06:45Z"
   },
-  "360055486554": {
-    "hash": "362f8aad3befdcbf8fb59799d4049837daa6ebad7d8e1c91ab631a51535930ec",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360055486554remotelycontrol-fmnr90ttmbvd",
-    "path": "articles/Remotely-Control-and-Command-OptiSigns-Devices.md",
-    "slug": "Remotely-Control-and-Command-OptiSigns-Devices",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/360055486554-Remotely-Control-and-Command-OptiSigns-Devices",
-    "updated_at": "2026-12-07T21:34:27Z"
-  },
   "35577511423635": {
     "hash": "3133250e7f8e7fb6ee4ec0aabaff08a97b26711c399bccc961e7b1934683ce6c",
     "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/35577511423635optisignsprop-4syd360diyji",
@@ -198,14 +190,6 @@
     "slug": "OptiSigns-IoT-Sensor-Add-on-Quick-Start",
     "source_url": "https://support.optisigns.com/hc/en-us/articles/13097501958291-OptiSigns-IoT-Sensor-Add-on-Quick-Start",
     "updated_at": "2026-12-15T17:20:40Z"
-  },
-  "1500000493782": {
-    "hash": "d280438ade3808072b11257f213bf7790bac25ec79e4e41441089403301cb09e",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/1500000493782billingchangin-8ra5i0rxxqoo",
-    "path": "articles/Billing-Changing-Plans-or-Screen-Counts.md",
-    "slug": "Billing-Changing-Plans-or-Screen-Counts",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/1500000493782-Billing-Changing-Plans-or-Screen-Counts",
-    "updated_at": "2026-12-07T21:28:22Z"
   },
   "17639078588691": {
     "hash": "edc66074ab46657f47f2ea353d14f835ff14f599d93404d4bce79afc5ed2a9ac",
@@ -448,12 +432,12 @@
     "updated_at": "2026-12-15T17:20:08Z"
   },
   "4414553099667": {
-    "hash": "ff26174c4c31c76485c7cb78461a9941db9c712685478b426cf94ae93331065b",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/4414553099667graphqlapituto-cgcqp95w9v0g",
+    "hash": "9aef2f1c9a1269105662c29e84f3ac7ca9fd0895ae5e59285b728b22cbeb5bf7",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/4414553099667graphqlapituto-kfl30h7vusrf",
     "path": "articles/GraphQL-API-Tutorial-Pair-and-Assign-Content-to-Screen.md",
     "slug": "GraphQL-API-Tutorial-Pair-and-Assign-Content-to-Screen",
     "source_url": "https://support.optisigns.com/hc/en-us/articles/4414553099667-GraphQL-API-Tutorial-Pair-and-Assign-Content-to-Screen",
-    "updated_at": "2026-12-17T22:29:34Z"
+    "updated_at": "2026-12-18T17:38:45Z"
   },
   "8099928867475": {
     "hash": "f75ce50e8cb366620d80b3dc079e4ee1ee3320c44bbc651f2c1b6980eb6b5283",
@@ -616,12 +600,12 @@
     "updated_at": "2026-12-17T20:43:27Z"
   },
   "6091289267475": {
-    "hash": "c870f70d5b9c6473e1cd0105fe053207a1539ba519341aa7338704c8485702c9",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/6091289267475howtousethemat-x5if6mxj3rt1",
+    "hash": "2d17be86e8ae110173e421bf12c37fd37a1d5682ef68b4e0a0245c589d2e8690",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/6091289267475howtousethemat-018upqdfom67",
     "path": "articles/How-to-Use-the-Matterport-App.md",
     "slug": "How-to-Use-the-Matterport-App",
     "source_url": "https://support.optisigns.com/hc/en-us/articles/6091289267475-How-to-Use-the-Matterport-App",
-    "updated_at": "2026-12-17T20:43:26Z"
+    "updated_at": "2026-12-18T19:38:29Z"
   },
   "4472060158355": {
     "hash": "b922d7923e24a99c8c98dde3e9765c09937263b9e65c59f903d9fedb9f826b90",
@@ -648,12 +632,12 @@
     "updated_at": "2026-12-17T20:43:23Z"
   },
   "360060919453": {
-    "hash": "a41fa3321e307d24575385283b19139e1a4832edbb1b656930d60ec27725a8d3",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360060919453howtousethezend-ffwh783mx0tq",
+    "hash": "2ca2333dc0a83bfd6272ec27746f7c80ac70e3c37d9fa8046df7c2bddedb6c72",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360060919453howtousethezend-234nqui27fru",
     "path": "articles/How-to-Use-the-Zendesk-App.md",
     "slug": "How-to-Use-the-Zendesk-App",
     "source_url": "https://support.optisigns.com/hc/en-us/articles/360060919453-How-to-Use-the-Zendesk-App",
-    "updated_at": "2026-12-17T20:43:22Z"
+    "updated_at": "2026-12-18T19:36:50Z"
   },
   "360059386254": {
     "hash": "4300fb8d911ab9a3a93d5cd8674208b1a3465bc250b7ca52d52e6689c80e4762",
@@ -672,12 +656,12 @@
     "updated_at": "2026-12-17T20:43:20Z"
   },
   "360049159814": {
-    "hash": "ef095f67f16661094ac6bcff57a231d5b59544a6b3b0a01ffef9fe9b6b6040b0",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360049159814howtousethewall-4zpr2sifmcph",
+    "hash": "7742033cff3f8b6456870891e862df2dd7e68af145c6bcc417ed9b3f35822d56",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360049159814howtousethewall-n9q1yt6klp5g",
     "path": "articles/How-to-Use-the-Walls-io-App.md",
     "slug": "How-to-Use-the-Walls-io-App",
     "source_url": "https://support.optisigns.com/hc/en-us/articles/360049159814-How-to-Use-the-Walls-io-App",
-    "updated_at": "2026-12-17T20:43:19Z"
+    "updated_at": "2026-12-18T19:33:22Z"
   },
   "360044619014": {
     "hash": "5a1d5fccd27cdf31d6cb79b76a547ddd6f17812ca8f3274edd53789af0760b17",
@@ -798,5 +782,21 @@
     "slug": "Samsung-Smart-Signage-Platform-SSSP-Supported-Model-List",
     "source_url": "https://support.optisigns.com/hc/en-us/articles/17882306279315-Samsung-Smart-Signage-Platform-SSSP-Supported-Model-List",
     "updated_at": "2026-12-17T15:35:08Z"
+  },
+  "360046859534": {
+    "hash": "445b4aa52a7323dc62a0e17c7245474930e6e6a56457539f51cbcdd2fda635e2",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360046859534howtousethetwit-dyn9i3w1e0na",
+    "path": "articles/How-to-Use-the-Twitch-App.md",
+    "slug": "How-to-Use-the-Twitch-App",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/360046859534-How-to-Use-the-Twitch-App",
+    "updated_at": "2026-12-18T19:35:06Z"
+  },
+  "360046356113": {
+    "hash": "ed9b8a74ae9d3fcd765d0e3b9a41770b730e6a3b97ae991ba9d7ff272dcf71a0",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360046356113advancedsecurit-imzrn0zwb3z5",
+    "path": "articles/Advanced-Security-Managing-User-Roles.md",
+    "slug": "Advanced-Security-Managing-User-Roles",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/360046356113-Advanced-Security-Managing-User-Roles",
+    "updated_at": "2026-12-18T17:07:20Z"
   }
 }

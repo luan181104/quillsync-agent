@@ -2,7 +2,7 @@
 title: "How to Use the Twitch App"
 article_id: 360046859534
 source_url: https://support.optisigns.com/hc/en-us/articles/360046859534-How-to-Use-the-Twitch-App
-updated_at: 2026-11-25T18:08:25Z
+updated_at: 2026-12-18T19:35:06Z
 ---
 
 # How to Use the Twitch App

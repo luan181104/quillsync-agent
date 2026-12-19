@@ -2,7 +2,7 @@
 title: "GraphQL API Tutorial: Pair and Assign Content to Screen"
 article_id: 4414553099667
 source_url: https://support.optisigns.com/hc/en-us/articles/4414553099667-GraphQL-API-Tutorial-Pair-and-Assign-Content-to-Screen
-updated_at: 2026-12-17T22:29:34Z
+updated_at: 2026-12-18T17:38:45Z
 ---
 
 # GraphQL API Tutorial: Pair and Assign Content to Screen
