@@ -2,7 +2,7 @@
 title: "How to Manage and Edit Your Playlist Settings"
 article_id: 28295074995859
 source_url: https://support.optisigns.com/hc/en-us/articles/28295074995859-How-to-Manage-and-Edit-Your-Playlist-Settings
-updated_at: 2026-12-17T20:43:44Z
+updated_at: 2026-12-23T01:43:13Z
 ---
 
 # How to Manage and Edit Your Playlist Settings
