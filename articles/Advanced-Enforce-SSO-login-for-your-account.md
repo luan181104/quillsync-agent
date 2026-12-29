@@ -2,7 +2,7 @@
 title: "Advanced: Enforce SSO login for your account"
 article_id: 360061576673
 source_url: https://support.optisigns.com/hc/en-us/articles/360061576673-Advanced-Enforce-SSO-login-for-your-account
-updated_at: 2026-12-17T20:43:50Z
+updated_at: 2026-12-28T17:02:24Z
 ---
 
 # Advanced: Enforce SSO login for your account
@@ -45,6 +45,8 @@ Selecting either option will require any users logging on to OptiSigns to do so 
 ![Sign-up page error saying the organization only allows new accounts through Microsoft log in](https://support.optisigns.com/hc/article_attachments/1500001233801)
 
 For more information, see our guide on [**User Management**](https://support.optisigns.com/hc/en-us/articles/360046356113-Advanced-Security-Managing-User-Roles#AddingorInviting).
+
+While SSO is enforced, team members can't sign in with a password or an email link, and they can't reset their password. If they use **Forgot Password?**, we email them instructions for signing in with SSO instead of a reset link. Admins can't reset a member's password in **Account Members** either. The account Owner can still sign in with a password and reset it. For more sign\-in help, see [Forgot Your Password or Didn't Get the Reset Email](https://support.optisigns.com/hc/en-us/articles/59039625496211#CompanySSO).
 
 **Notes:** You will have to use the official <https://app.optisigns.com/> to log in to enforce SSO. You cannot use a custom domain with Enforce SSO, as the custom domain URL does not have an SSO login.
 

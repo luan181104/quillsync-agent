@@ -2,7 +2,7 @@
 title: "Working with Teams and Security Levels"
 article_id: 360034883113
 source_url: https://support.optisigns.com/hc/en-us/articles/360034883113-Working-with-Teams-and-Security-Levels
-updated_at: 2026-11-03T15:01:24Z
+updated_at: 2026-12-28T16:27:26Z
 ---
 
 # Working with Teams and Security Levels
@@ -58,6 +58,8 @@ Notice the team is created.
 
 You can edit the team any time by clicking the ... menu and select Update Team.  
 There you can change team's Name, \# of screens allocation.
+
+The screens you give a team are reserved for that team, even before it pairs them. If you see "You have reached the maximum number of screens" but you have fewer screens paired than your plan allows, look for a team that isn't using all of its screens. Select **Update Team** and lower its **Number of screens limit** to free them up.
 
 ![mceclip4.png](https://support.optisigns.com/hc/article_attachments/360045401853)
 
@@ -119,3 +121,23 @@ If you belong to more than 1 team, you can switch between teams to manage screen
 To do so, simply click on your name on the top right, then in the drop\-down click the team name to expand and select the team you want to switch to.
 
 ![mceclip6.png](https://support.optisigns.com/hc/article_attachments/360045728873)
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+---
+
+## Related Articles
+
+- [Folder Level Permissions](https://support.optisigns.com/hc/en-us/articles/360044600474?ref=related)
+- [Advanced Security: Managing User Roles](https://support.optisigns.com/hc/en-us/articles/360046356113?ref=related)
+- [Multi\-users: Invite your team members to your account](https://support.optisigns.com/hc/en-us/articles/360016990233?ref=related)
+- [How to Share Contents with Other Users/Teams](https://support.optisigns.com/hc/en-us/articles/18986181635859?ref=related)
+- [User Management Example \- Chain Restaurant or Retail Store with Multiple Locations](https://support.optisigns.com/hc/en-us/articles/43657735780627?ref=related)

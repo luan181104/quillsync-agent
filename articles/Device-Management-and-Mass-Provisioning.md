@@ -2,7 +2,7 @@
 title: "Device Management and Mass Provisioning"
 article_id: 53497007807251
 source_url: https://support.optisigns.com/hc/en-us/articles/53497007807251-Device-Management-and-Mass-Provisioning
-updated_at: 2026-10-15T16:10:20Z
+updated_at: 2026-12-28T22:04:49Z
 ---
 
 # Device Management and Mass Provisioning
@@ -87,7 +87,7 @@ Next to these is the **More** option, which will expand to encompass numerous ad
 
 ![View Device Info dialog showing network, memory and storage details](https://support.optisigns.com/hc/article_attachments/53510275339283)
 - **Remote Command History \-** Displays the Remote Command history. This information can also be found on the **Activity** tab.
-- **Execute Remote Commands** \- Lets you execute remote commands via a direct input command.
+- **Execute Remote Commands** \- Lets you execute remote commands via a direct input command. Our support team needs to enable this for your account first. To request it, contact [support@optisigns.com](mailto:support@optisigns.com).
 - **Enable/Disable Auto Update** \- Lets you enable or disable the ability of this device to receive automatic updates from OptiSigns.
 - **Install APK \-** Allows you to install an APK remotely.
 
@@ -245,6 +245,16 @@ To do this, click **Add Network**.
 ![Add Network dialog for entering Wi-Fi details](https://support.optisigns.com/hc/article_attachments/53507223301651)
 
 Here, put in your Wi\-Fi information. These networks can then be pre\-assigned to new devices you add, or plan to add, and assigned as tags to Fleets.
+
+---
+
+## Related Articles
+
+- [How to Perform Mass Provisioning with OptiSigns](https://support.optisigns.com/hc/en-us/articles/4416542923667?ref=related)
+- [Remotely Control and Command OptiSigns Devices](https://support.optisigns.com/hc/en-us/articles/360055486554?ref=related)
+- [Configuring Mass Deployment with Jamf Pro MDM on Apple Devices](https://support.optisigns.com/hc/en-us/articles/31695220475283?ref=related)
+- [Set Up, Add, or Unpair a Screen](https://support.optisigns.com/hc/en-us/articles/360016374813?ref=related)
+- [How to mass deploy OptiSigns on Raspberry Pi devices](https://support.optisigns.com/hc/en-us/articles/360063098753?ref=related)
 
 ### That's all!
 

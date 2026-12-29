@@ -2,7 +2,7 @@
 title: "Generate & Manage an OptiSigns API Key"
 article_id: 4414563797139
 source_url: https://support.optisigns.com/hc/en-us/articles/4414563797139-Generate-Manage-an-OptiSigns-API-Key
-updated_at: 2026-09-09T21:49:12Z
+updated_at: 2026-12-28T19:53:42Z
 ---
 
 # Generate & Manage an OptiSigns API Key
@@ -13,7 +13,7 @@ In order to use the API, you will need first get an API key. To get an API key, 
 
 | **NOTE** |
 | --- |
-| In order to generate an API Key, you must:- Be on the OptiSigns [**Pro Plus plan or above**](https://www.optisigns.com/pricing) - Be the **Account Owner** or **Super Admin** - Not be using a white\-labeled portal |
+| In order to generate an API Key, you must:- Be on the OptiSigns [**Pro Plus plan or above**](https://www.optisigns.com/pricing) - Not be on a free trial - Be the **Account Owner** or **Super Admin** - Not be using a white\-labeled portal |
 
 To get an Within OptiSigns, click the profile menu on the top right, go to **More**, then **API Keys**.
 
@@ -48,3 +48,13 @@ In the OptiSigns GraphQL playground, you will be able to query your data if the 
 **Previous Article \-** [**Introduction**](https://support.optisigns.com/hc/en-us/articles/4414552808467-Introduction)
 
 **Next Article \-** [**Get Started**](https://support.optisigns.com/hc/en-us/articles/4414563863827-Get-Started)
+
+---
+
+## Related Articles
+
+- [Get Started with OptiSigns API](https://support.optisigns.com/hc/en-us/articles/4414563863827?ref=related)
+- [GraphQL API Tutorial: Pair and Assign Content to Screen](https://support.optisigns.com/hc/en-us/articles/4414553099667?ref=related)
+- [API Reference](https://support.optisigns.com/hc/en-us/articles/4414558392339?ref=related)
+- [Introduction](https://support.optisigns.com/hc/en-us/articles/4414552808467?ref=related)
+- [Error Handling](https://support.optisigns.com/hc/en-us/articles/4414564078995?ref=related)
