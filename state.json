@@ -7,14 +7,6 @@
     "source_url": "https://support.optisigns.com/hc/en-us/articles/360061576673-Advanced-Enforce-SSO-login-for-your-account",
     "updated_at": "2026-12-28T17:02:24Z"
   },
-  "360041222994": {
-    "hash": "dfe1cb31186916fe2a8ccb92449f55921ceabfa9466f5364d9ae0da4484d1de0",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360041222994howtousethecoun-9e9c4gty7j3t",
-    "path": "articles/How-to-Use-the-CountUp-App.md",
-    "slug": "How-to-Use-the-CountUp-App",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/360041222994-How-to-Use-the-CountUp-App",
-    "updated_at": "2026-12-15T17:44:20Z"
-  },
   "28295104605843": {
     "hash": "fd36bce81910079eaaf4673461231adcd1c588320e6314fece27394c2c41696e",
     "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/28295104605843howtocreateus-3jg6w1eshbqi",
@@ -38,14 +30,6 @@
     "slug": "OptiDev-Add-on-Free-Trial-and-Pricing",
     "source_url": "https://support.optisigns.com/hc/en-us/articles/54095075680275-OptiDev-Add-on-Free-Trial-and-Pricing",
     "updated_at": "2026-12-15T17:56:15Z"
-  },
-  "6604468198291": {
-    "hash": "2214a7ef938d12472a0a3f6a0c98488cd689d60a86c6241df041bbe45c87f978",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/6604468198291howtousethecap-7iukbn7ndeks",
-    "path": "articles/How-to-Use-the-CAP-Alert-App.md",
-    "slug": "How-to-Use-the-CAP-Alert-App",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/6604468198291-How-to-Use-the-CAP-Alert-App",
-    "updated_at": "2026-12-15T17:41:34Z"
   },
   "360016382473": {
     "hash": "e3ffab8913b926107e3e288f4de225e0b0c74cd46a36e2a55a2a9caab35b483b",
@@ -110,14 +94,6 @@
     "slug": "OptiSigns-Pro-Player-Advanced-Features",
     "source_url": "https://support.optisigns.com/hc/en-us/articles/35577511423635-OptiSigns-Pro-Player-Advanced-Features",
     "updated_at": "2026-12-28T22:09:03Z"
-  },
-  "13097501958291": {
-    "hash": "368f2c6b41e1b72743e37deeea50da2792d1c9b32ea2d219d165fe4baad0980b",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/13097501958291optisignsiots-45nhejrkoww4",
-    "path": "articles/OptiSigns-IoT-Sensor-Add-on-Quick-Start.md",
-    "slug": "OptiSigns-IoT-Sensor-Add-on-Quick-Start",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/13097501958291-OptiSigns-IoT-Sensor-Add-on-Quick-Start",
-    "updated_at": "2026-12-15T17:20:40Z"
   },
   "56987330525587": {
     "hash": "13794a7d401e5fafcaf99c79a08b48175335c860aed240a758f1d5ba6957c368",
@@ -246,14 +222,6 @@
     "slug": "How-to-Change-Engage-Kiosk-Style-Preferences",
     "source_url": "https://support.optisigns.com/hc/en-us/articles/28115946505107-How-to-Change-Engage-Kiosk-Style-Preferences",
     "updated_at": "2026-12-15T17:46:25Z"
-  },
-  "42313875427859": {
-    "hash": "6205e0c9be40253fb1a11f0f5c3d11334117fae7767a0516750740059d480f9f",
-    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/42313875427859brandkitanden-qljtb0yd1eyy",
-    "path": "articles/Brand-Kit-and-Enforcing-Brand-Guidelines.md",
-    "slug": "Brand-Kit-and-Enforcing-Brand-Guidelines",
-    "source_url": "https://support.optisigns.com/hc/en-us/articles/42313875427859-Brand-Kit-and-Enforcing-Brand-Guidelines",
-    "updated_at": "2026-12-15T17:20:34Z"
   },
   "4414553099667": {
     "hash": "9aef2f1c9a1269105662c29e84f3ac7ca9fd0895ae5e59285b728b22cbeb5bf7",
@@ -798,5 +766,37 @@
     "slug": "Working-with-Teams-and-Security-Levels",
     "source_url": "https://support.optisigns.com/hc/en-us/articles/360034883113-Working-with-Teams-and-Security-Levels",
     "updated_at": "2026-12-28T16:27:26Z"
+  },
+  "59128338772755": {
+    "hash": "8a26c9bee5d61a7ca6e9882ffbf5e37387c575b989a0df45b005857c89dc9241",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/59128338772755contentapprov-brra3tqpfv9x",
+    "path": "articles/Content-Approval-with-Revue.md",
+    "slug": "Content-Approval-with-Revue",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/59128338772755-Content-Approval-with-Revue",
+    "updated_at": "2026-12-30T21:41:27Z"
+  },
+  "20062273670163": {
+    "hash": "6f1c3f83b792ade0c2c343a49538ef53724f3d0eb9a1ef900ac96430923ceeed",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/20062273670163howtocontrola-uydz41usv8st",
+    "path": "articles/How-to-Control-and-Schedule-Playlist-Items.md",
+    "slug": "How-to-Control-and-Schedule-Playlist-Items",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/20062273670163-How-to-Control-and-Schedule-Playlist-Items",
+    "updated_at": "2026-12-30T21:39:55Z"
+  },
+  "18988049363859": {
+    "hash": "9defc9c398b8ef18a61e218d2862145d4d51d7c511895a3a52ff8bfd75225c5e",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/18988049363859pushcontentst-wowjosf3lu9p",
+    "path": "articles/Push-Contents-to-your-Screens.md",
+    "slug": "Push-Contents-to-your-Screens",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/18988049363859-Push-Contents-to-your-Screens",
+    "updated_at": "2026-12-30T21:36:42Z"
+  },
+  "360016247974": {
+    "hash": "0aad1ade80388cd93d304ea50a1de0307338de5a198250c3b4a4bb01e6533d2a",
+    "document_name": "fileSearchStores/optibot-knowledge-base-o0evydxewuts/documents/360016247974howtouploadmana-herfvdagj8by",
+    "path": "articles/How-to-Upload-Manage-Your-Files-Assets.md",
+    "slug": "How-to-Upload-Manage-Your-Files-Assets",
+    "source_url": "https://support.optisigns.com/hc/en-us/articles/360016247974-How-to-Upload-Manage-Your-Files-Assets",
+    "updated_at": "2026-12-30T21:21:37Z"
   }
 }
